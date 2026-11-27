@@ -1,0 +1,161 @@
+<!-- Hand edited to put back the hyperlinks I lost -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-39QQYC7FTH"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+
+        function gtag() {
+            dataLayer.push(arguments);
+        }
+
+        gtag('js', new Date());
+
+        gtag('config', 'G-39QQYC7FTH');
+    </script>
+
+    <title>Friday Night Waltz - Strip the Willow</title>
+
+
+    <!--    <link rel="stylesheet"-->
+    <!--          type="text/css"-->
+    <!--          href="fnw.css">-->
+
+    <link rel="stylesheet"
+          type="text/css"
+          href="dances.css">
+
+    <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+
+</head>
+<body>
+
+<div class="dance_list">
+
+    <h1 style="color:red">Strip the Willow - First Draft</h1>
+
+    <hr>
+    <div class="image-wrapper">
+        <img alt="Overview" src="images/strip_nye.jpg">
+        <div class="text-wrapper">
+            <h2>Strip the Willow - Overview</h2>
+
+            <p><a href="https://www.youtube.com/watch?v=vboU2A59POs">Video of Strip the Willow</a></p>
+            <p><a href="https://www.youtube.com/watch?v=IfZHXhxDmZM">Video of Strip the Willow</a></p>
+
+            <p>Strip the Willow, is an old English Country Dance</p>
+            <p>The DJ usually announces this with "Please take partners and form five or six couple sets to learn and
+                dance Strip the Willow". If you have more couples than that, the last couples don't get to participate
+                fully.</p>
+            <p> This dance is usually taught by the top couple (nearest the DJ). After the DJ announces the song,
+                couples can start a set by placing themselves in the position of top couple and raising their right
+                hands.</p>
+            <p>The DJ may help by pointing out which sets need more people, and encouraging people on the sidelines to
+                join. They may also point out multiple sets in need of additional couples, which can be joined
+                together.</p>
+            <p>For those new to set dances, the lines of dancers are perpendicular to the front of the stage. Once you
+                have filled the horizontal space in front of the stage, you can start more sets further away from the
+                stage. These sets should line
+                up with a set in the first row of sets, and be far enough apart that there is room for couple to turn at
+                the bottom of the set.</p>
+            <pre>
+                       Stage
+                --------------------
+
+                | |     | |     | |
+                | |     | |     | |
+                | |     | |     | |
+                | |     | |     | |
+                
+
+                | |     | |     | |
+                | |     | |     | |
+                | |     | |     | |
+                | |     | |     | |
+            </pre>
+        </div>
+    </div>
+    <hr>
+    <div class="image-wrapper">
+        <img alt="step one" src="images/strip_start_gaskell.jpg">
+        <div class="text-wrapper">
+            <h2>Strip the Willow - Starting Position</h2>
+            <p>To begin, form a line of five or six couples facing each other.</p>
+            <p>The couple nearest the band/DJ is the "top couple". They will lead the dance, and teach it, if
+                necessary.</p>
+            <p>The couple furthest from the band/DJ is the "bottom couple". </p>
+            <p>Make sure to leave enough space between the lines to accommodate two people in the center turning around
+                each other.</p>
+        </div>
+    </div>
+    <hr>
+    <div class="image-wrapper">
+        <img alt="step one" src="images/strip_grip.jpg">
+        <div class="text-wrapper">
+            <h2>Strip the Willow - Hand Position</h2>
+
+            <p>When taking hands with another person, we use the hand-to-elbow grip pictured.</p>
+            <p><em>Please avoid pressing your thumb into the inside of their elbow!</em>. Your thumb should be next to
+                your fingers.</p>
+        </div>
+    </div>
+    <hr>
+
+    <div class="image-wrapper" id="main">
+        <img alt="main section" src="images/strip_fnw_turn.jpg">
+        <div class="text-wrapper">
+            <h2>Strip the Willow - Main</h2>
+
+            <ul id="steps_in_sir_roger">
+                <li class="sli">The top couple advance towards each other, taking right arms, in hand-to-elbow grip, and
+                    turn each other
+                    around once.
+                </li>
+                <li>After one full turn, the lady takes left arms with the second man, and does a U-turn around
+                    him.<br>
+                    The second man stays basically in place as he turns, but he may step slightly down as she crosses
+                    above him, and slight up as she crosses below. This makes it easier for the lady to pass.<br>
+                    The top man may proceed slightly down the set to meet her, as she comes around the second man.
+                </li>
+                <li>The lady takes right hands with her partner, again, and does a U-turn around
+                    him.
+                </li>
+                <li>The above pattern continues, until they reach the bottom of the set. They turn around once, and
+                    the lady then leads the man up the set, just as the man did on the way down, but this time
+                    with the man going around each lady on the way up.
+                </li>
+                <li>When they reach the top, the couple once again turns fully around once, they then proceed down the
+                    set again.
+                </li>
+                <li>This time, <em>both</em> the man and the lady go around their counterparts, simultaneously (Lady
+                    around men, man around
+                    ladies), returning to and turning around each other before moving down the set.<br>
+                    Note that the man's turn takes him *up* the set, so he will need to move down the set, after his
+                    turn, to meet the lady.
+                </li>
+                <li>This continues until
+                    the top couple reaches the bottom. At that point, they turn around each other once more, then join
+                    the set at the bottom. Other dancers move up as the couple passes them.
+                </li>
+                <li>Once the first top-couple has reached the bottom of the set, the new top couple can start <a
+                        href="#main">this section</a> from beginning.<br>
+                    In practice, they frequently don't wait until the first couple is at the bottom. They give them a
+                    head start, such as "two couples ahead" and then go. Use your judgement, if the couple ahead of you
+                    is slow, give them more time.
+                </li>
+
+
+            </ul>
+        </div>
+    </div>
+</div>
+
+<hr>
+Copyright &copy; 2001-2024 Scott Gamble
+<hr>
+
+</body>
+</html>

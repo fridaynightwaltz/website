@@ -1,0 +1,20 @@
+<div id="navbar" style="background-color: #333; width:100%">
+<nav>
+<ul>
+  <li style="padding:5px;"><a href="index.shtml">Home</a></li>
+  <li style="padding:5px;"><a href="faq.shtml">FAQ</a></li>
+  <li style="padding:5px;"><a href="people.shtml">People</a></li>
+  <li style="padding:5px;"><a href="gallery.shtml">Gallery</a></li>
+  <li style="padding:5px;"><a href="dances.shtml">Dances</a></li>
+  <li style="padding:5px;"><a href="history.shtml">History</a></li>
+  <li style="padding:5px;"><a href="AI_free_FNW.pdf">AI-Free FNW</a></li>
+  <li style="padding:5px;"><a href="scott.shtml">Scott Gamble</a></li>
+</ul>
+</nav>
+</div>
+
+
+
+
+
+

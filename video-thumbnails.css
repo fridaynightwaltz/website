@@ -1,0 +1,42 @@
+.video-thumbnails {
+  text-align: center;
+}
+
+.video-link {
+  position: relative;
+  display: inline-block;
+  width: 24%;
+  vertical-align: top;
+  border-radius: 6px;
+  box-shadow: var(--card-shadow);
+  overflow: hidden;
+  background: #222;
+}
+.video-link img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+.video-link::after {
+  content: "";
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  border-top: 0.6rem solid transparent;
+  border-bottom: 0.6rem solid transparent;
+  border-left: 1rem solid white;
+  filter: drop-shadow(0 1px 3px #222);
+}
+.video-title {
+  position: absolute;
+  inset: auto 0 0;
+  padding: 0.2rem 0.4rem;
+  text-shadow: 0 1px 2px #000, 0 0 4px #000;
+  color: white;
+  text-align: center;
+  font: 0.8125rem/1.25 Arial, Helvetica, sans-serif;
+}
+@media (max-width: 600px) {
+  .video-link { width: 48%; }
+}

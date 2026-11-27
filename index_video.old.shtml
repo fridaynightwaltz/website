@@ -1,0 +1,19 @@
+ 
+<div class="video-thumbnails">
+<a class="video-link" href="https://www.youtube.com/watch?v=SBs-VsiUFIw">
+  <img src="https://i.ytimg.com/vi/SBs-VsiUFIw/mqdefault.jpg" width="320" height="180" loading="lazy" alt="Watch Cross Step Waltz Mixer on YouTube">
+  <span class="video-title" aria-hidden="true">Cross-Step Waltz Mixer</span>
+</a>
+<a class="video-link" href="https://www.youtube.com/watch?v=LJ4-GqrXvMc">
+  <img src="https://i.ytimg.com/vi/LJ4-GqrXvMc/mqdefault.jpg" width="320" height="180" loading="lazy" alt="Watch Chaos Mixer on YouTube">
+  <span class="video-title" aria-hidden="true">Chaos Mixer</span>
+</a>
+<a class="video-link" href="https://www.youtube.com/watch?v=H_P1tOhgHHE">
+  <img src="https://i.ytimg.com/vi/H_P1tOhgHHE/mqdefault.jpg" width="320" height="180" loading="lazy" alt="Watch Bohemian National Polka, at Friday Night Waltz, Palo Alto, CA, Sept 2009 on YouTube">
+  <span class="video-title" aria-hidden="true">Bohemian National Polka</span>
+</a>
+<a class="video-link" href="https://www.youtube.com/watch?v=S97T3hqlSnA">
+  <img src="https://i.ytimg.com/vi/S97T3hqlSnA/mqdefault.jpg" width="320" height="180" loading="lazy" alt="Watch Rotary Waltz Mixer on YouTube">
+  <span class="video-title" aria-hidden="true">Rotary Waltz Mixer</span>
+</a>
+</div>

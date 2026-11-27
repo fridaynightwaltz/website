@@ -1,0 +1,39 @@
+/*This is CSS for hiding and displaying the details of each event*/
+.hidden-section {
+    display: none; /* Initially hide the section "block" for default to showing, "none" to default to hidden */
+    padding-left: 3em; /* Adjust the value as needed */
+}
+
+.btn {
+    float: left;
+    background-color: transparent;
+    background-repeat: no-repeat;
+    border: none;
+    cursor: pointer;
+    overflow: hidden;
+    outline: none;
+}
+
+.title {
+    clear: left; /* This is not working (yet). The style="clear:left" on the BR tag is doing it. */
+}
+
+
+.tm-triangle-right:before {
+    content: "\25B6";
+}
+.tm-triangle-down:before {
+    content: "\25BC";
+}
+
+#corner-photo {
+    float: right;
+    padding-left: 1em;
+}
+
+span.event_header {
+    font-size: large;
+}
+.br_clear {
+    clear:both
+}

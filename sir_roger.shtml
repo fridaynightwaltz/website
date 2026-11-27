@@ -1,0 +1,185 @@
+<!-- Hand edited to put back the hyperlinks I lost -->
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN">
+<html lang="en">
+<head>
+
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-39QQYC7FTH"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+
+        function gtag() {
+            dataLayer.push(arguments);
+        }
+
+        gtag('js', new Date());
+
+        gtag('config', 'G-39QQYC7FTH');
+    </script>
+
+    <title>Friday Night Waltz - Sir Roger de Coverley</title>
+
+
+    <!--    <link rel="stylesheet"-->
+    <!--          type="text/css"-->
+    <!--          href="fnw.css">-->
+
+    <link rel="stylesheet"
+          type="text/css"
+          href="dances.css">
+
+    <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+
+</head>
+<body>
+
+<div class="dance_list">
+
+    <h1>Sir Roger de Coverley</h1>
+
+    <hr>
+    <div class="image-wrapper">
+        <img alt="Overview" src="images/sir_roger_fnw.jpg"/>
+        <div class="text-wrapper">
+            <h2>Sir Roger De Coverley - Overview</h2>
+
+            <p><a href="https://www.youtube.com/watch?v=iye3JoD5LUo">Video of Sir Roger de Coverley</a></p>
+
+            <p>Sir Roger de Coverley, is a very old (1695) but still popular dance. It's even mentioned in Charles
+                Dickens
+                "A Christmas Carol".</p>
+            <p> This dance is usually taught by the top couple (nearest the DJ). After the DJ announces the song,
+                couples can start a set by placing themselves in the position of top couple and raising their right
+                hands.</p>
+            <p>After the DJ announces the song, couples can start a set by placing themselves in the position of top
+                couple and raising their right hands. </p>
+            <p>The DJ usually announces this with "Please take partners and form five or six couple sets to learn and
+                dance Sir Roger de
+                Coverley". If you have more couples than that, the last couples don't get to participate fully.</p>
+            <p>The DJ may help by pointing out which sets need more people, and encouraging people on the sidelines to
+                join. They may also point out multiple sets in need of additional couples, which can be joined
+                together.</p>
+        </div>
+    </div>
+    <hr>
+    <div class="image-wrapper">
+        <img alt="step one" src="images/sir_roger.jpg"/>
+        <div class="text-wrapper">
+            <h2>Sir Roger De Coverley - Starting Position</h2>
+            <p>To begin, form a line of 5-6 couples facing each other.</p>
+            <p>The couple nearest the band/DJ is the "top couple". They will lead the dance, and teach it, if
+                necessary.</p>
+            <p>The couple furthest from the band/DJ is the "bottom couple". They will dance the main section with the
+                top couple.</p>
+        </div>
+    </div>
+    <hr>
+
+    <div class="image-wrapper">
+        <a name="mbnowain"><img alt="bow section" src="images/sir_roger_hands.jpg"/></a>
+        <div class="text-wrapper">
+            <h2>Sir Roger De Coverley - Bow</h2>
+
+            <ul id="steps_in_sir_roger">
+                <li class="sli">Both lines take hands and walk toward each other, bow/curtsy, and return to place. This
+                    only occurs once, at the start of the dance.
+                </li>
+
+            </ul>
+        </div>
+    </div>
+    <hr>
+
+    <div class="image-wrapper">
+        <a name="main"><img alt="main section" src="images/sir_roger_hands.jpg"/></a>
+        <div class="text-wrapper">
+            <h2>Sir Roger De Coverley - Main Section</h2>
+            <p>This section is danced by the top and bottom couple. Each member of the top couple will dance with their
+                opposite corner from the bottom couple.</p>
+            <p>It can start with either the top man, or top lady.</p>
+
+            <ul id="bow_in_sir_roger">
+                <li>Bow</li>
+                <ul>
+                    <li class="sli">Next the top man and bottom lady advance and bow to each other, and retire</li>
+                    <li class="sli">Next the top lady and bottom man advance and bow to each other, and retire</li>
+                </ul>
+                <li>Right Hands</li>
+                <ul>
+                    <li class="sli">Next the top man and bottom lady advance and take right hands, and turn around
+                        each
+                        other
+                    </li>
+                    <li class="sli">Next the top lady and bottom man advance and take right hands, and turn around
+                        each
+                        other
+                    </li>
+                </ul>
+                <li>Left Hands</li>
+                <ul>
+                    <li class="sli">Next the top man and bottom lady advance and take left hands, and turn around
+                        each
+                        other
+                    </li>
+                    <li class="sli">Next the top lady and bottom man advance and take left hands, and turn around
+                        each
+                        other
+                    </li>
+                </ul>
+                <li>Both Hands</li>
+                <ul>
+                    <li class="sli">Next the top man and bottom lady advance and take both hands, and turn around
+                        each
+                        other
+                    </li>
+                    <li class="sli">Next the top lady and bottom man advance and take both hands, and turn around
+                        each
+                        other
+                    </li>
+                </ul>
+                <li>No Hands</li>
+                <ul>
+                    <li class="sli">Next the top man and bottom lady advance, and turn around each other, using no
+                        hands
+                    </li>
+                    <li class="sli">Next the top lady and bottom man advance, and turn around each other, using no
+                        hands
+                    </li>
+                </ul>
+            </ul>
+        </div>
+    </div>
+    <hr>
+
+    <div class="image-wrapper">
+        <img alt="Lace the Boot" src="images/sir_roger_lace.jpg"/>
+        <div class="text-wrapper">
+            <h2>Sir Roger De Coverley - Lace The Boot</h2>
+            <p><a href="https://youtu.be/iye3JoD5LUo?t=73">video of this section</a></p>
+            <h3>Steps</h3>
+            <p>The top man and the top lady walk towards each other and pass right shoulder to right shoulder. Each goes
+                through the other line, and walks around the next person in line,
+                then heads back toward their own line, again passing their partner as they go, this continues until they
+                reach the bottom of the set. They dance/walk to back to the top. The man make a U-turn left and leads
+                the
+                men, in a line, down to the
+                bottom of
+                the set, while the lady does the mirror image on her side.</p>
+            <p>Once at the bottom, the current top couple meets and raises their hands to form a bridge, all others walk
+                under the
+                bridge, and back to the top of the set.
+                This leaves the former top couple as the new bottom couple, and the former second couple as the top
+                couple for
+                the next run through of the steps.</p>
+            <p>The top couple's hands need not meet when forming the bridge, as this can make it hard for tall or hatted
+                people to pass through.</p>
+            <p>The dance now repeats from the <a href="#main">main section</a></p>
+        </div>
+    </div>
+</div>
+<hr>
+Copyright &copy; 2001-2024 Scott Gamble
+<hr>
+
+</body>
+</html>

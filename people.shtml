@@ -1,0 +1,722 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+
+<title>Friday Night Waltz People</title>
+<link rel="stylesheet" href="fnw.css">
+    <style>
+        .teacher-entry {
+            background: #fff;
+            border-radius: 8px;
+            box-shadow: var(--card-shadow);
+            overflow: hidden;
+        }
+        .teacher-entry h1 { margin-top: 0; }
+    </style>
+</head>
+<body>
+<!--#include file="top_nav_bar.shtml" -->
+
+
+
+
+
+
+
+<section id="main">
+
+
+<p>
+<div class="teacher-entry">
+     <a id="scott"></a>
+
+  <img width="200" alt="scott at peers" class="teacher-pic" src="images/scott_200.jpg">
+  
+  <div class="teacher-content">
+    <h1>Scott Gamble</h1>
+Scott started Friday Night Waltz with co-founders Persephone and Tom Hill. Scott also produced the very popular and
+always sold out formal 17 times the "New Year's Eve Waltz Ball", "Waltz Workshop", "BayCeltic", "Bastille Day Waltz Ball", "Oakland
+Free Dance Festival", "ContraWaltz", and "Social Sampler".Scott has a very long familiarity with social dancing, starting in college with international folk dancing, leading years later to competitive ballroom dancing, and eventually starting Friday Night Waltz with Tom Hill and Persephone.
+  </div>
+</div>
+
+<p>
+<div class="teacher-entry">
+    <a id="tom"></a>
+    <img width="200"  alt="images/tom_200.jpg" class="teacher-pic"  src="images/tom_200.jpg">
+    <div class="teacher-content">
+    <h1>Tom Hill</h1>
+Tom Hill has been dancing vintage and modern
+social dance for over 20 years. He has taught at the <a href="http://gaskellball.com">Gaskell Ball</a>, the
+Dickens Fair, and has been teaching at Friday Night Waltz since its inception.
+A co-founder of Friday Night Waltz with Scott and Persephone. He has
+studied with Richard Powers, Joan Walton and with Diane Jarmolow,
+at the Ballroom Dance Teacher's College.
+He also organized the Dance Teaching Lab in Palo Alto, which gave aspiring social dance teachers a place to hone their
+teaching skills.
+<p>Tom is the Author of <a href="http://howtoteachballroomdancing.com">How to Teach Ballroom Dancing</a>, a book to help
+    you get started
+    teaching, or refine the skills you already have. This book is based on his years of teaching at Friday Night Waltz
+    and other dances.
+<p></p>
+    </div>
+</div>
+
+<p>
+<div class="teacher-entry">
+    <a id="richard"></a>
+    <img width="200" alt="richard powers head picture only.jpg" class="teacher-pic" src="images/richard_200.jpg">
+    <div class="teacher-content">
+    <h1>Richard Powers</h1>
+	<p><a href="http://richardpowers.com"></a>
+    <p>Richard Powers is one of the world's foremost experts in American social dance, noted for his choreographies for dozens of stage productions
+    and films, and his workshops around the world. Richard has taught dance in Paris, London, Rome, Venice, Spoleto, Prague, Vienna, Geneva, Seville, Edinburgh,
+    St. Petersburg, Krakow, Moscow, Kirov, Kyoto and Tokyo, including 22 workshops in Russia, 29 in France, and 28 in Japan. He has been researching and
+    reconstructing historic social dances for almost fifty years, and is currently a full-time instructor at Stanford's Dance Division. Selected
+    by the Centennial Issue of Stanford Magazine as one of Stanford University's most notable graduates of its first century, Richard was also
+    awarded the Lloyd W. Dinkelspiel Award for distinctive and exceptional contributions to education at Stanford University.
+ <p>Richard's books include <a href="https://www.amazon.com/Waltzing-Manual-Dancing-Richard-Powers/dp/0982799543">Waltzing: A Manual for Dancing and Living</a>,
+    <a href="https://www.amazon.com/Cross-Step-Waltz-Dancers-Richard-Powers/dp/0982799578">Cross-Step Waltz: A Dancer's Guide</a>, and
+    <a href="https://www.amazon.com/Book-Mixers-Easy-Teach-Getting-Acquainted/dp/B0BQ9R28MP">The Book of Mixers: 100 Easy-Teach Dances for Getting Acquainted</a>.
+    </div>
+</div>
+<hr>
+<div class="teacher-entry">
+    <a id="danse_libre"></a>
+    <img width="200" alt="danse libre" class="teacher-pic" src="images/danse_libre_200.jpg">
+    <div class="teacher-content">
+    <h1>Academy of Danse Libre</h1>
+Danse Libre, our namesake dance, was created by the students of the Latin Quarter of Paris in the 1840's. With liberated
+spirits, they took the intricate steps that they had learned as
+children in dancing school and "exploded" them into bounds, kicks and extravagant capers.
+<a href="http://www.danselibre.org/">The Academy of Danse Libre</a> is a not-for-profit organization dedicated to the
+lively
+of 19th and early 20th century social dances. We aspire to create a vivid picture
+of the mayhem and joyful passion of the Victorian ballroom, in the spirit of our namesakes.
+    </div>
+</div>
+
+<p>
+<div class="teacher-entry">
+    <a id="agastya"></a>
+    <img width="200" alt="agastya" class="teacher-pic" src="images/agastaya_200.jpg">
+    <div class="teacher-content">
+    <h1>Agastya Kalra (Gus)</h1>
+Agastya has been dancing since childhood and social dancing for 9 years, with a passion for Latin social dances. He began teaching in 2017 and joined the Friday Night Waltz community in 2019. With extensive travel for work, Agastya has attended social dance events worldwide, including in Switzerland, Uzbekistan, India, and Brazil, gaining diverse perspectives. He's excited to share his love of dance, his focus on fundamentals, and creating a humorous and welcoming environment for students of all levels.
+    </div>
+</div>
+
+<p>
+<div class="teacher-entry">
+    <a id="akash"></a>
+	    <img width="200" alt="akash" class="teacher-pic" src="images/akash_verma_200.jpg">
+    <div class="teacher-content">
+    <h1>Akash</h1>
+Akash discovered ballroom dancing in the Bay Area in 2017 and has been dancing ever since. He's drawn to dances where he's drawn to the music, and loves to explore and share both.
+    </div>
+</div>
+
+<div class="teacher-entry">
+    <a id="akshay-smit"></a>
+    <img width="200" alt="Akshay Smith" class="teacher-pic" src="images/akshay_smit_200.jpg">
+    <div class="teacher-content">
+    <h1>Akshay Smit</h1>
+    <p>Akshay Smit has been in love with dance since 2022, when he got started under Professor Richard Powers at Stanford University. Akshay was in the Stanford Viennese Ball Opening Committee from 2022 till 2025, and was choreographer of the 47th Stanford Viennese Ball in February 2025. Akshay considers his Viennese Ball choreography to be his life's greatest work thus far (Polka: https://youtu.be/ef7KNEIakik?si=j4WkANy1hfKvrY86) (Waltz: https://youtu.be/OecToTxPurk?si=oQ5FTxbkQ2nlC99w). Over several years, Akshay has taught numerous social dance workshops in and around Stanford and become deeply embedded in several other dance styles and dance-adjacent hobbies. Outside of dance, Akshay studied Computer Science at Stanford and works as a machine learning engineer. If you see Akshay on the dance floor, know that he will be super glad to dance with you!</p>
+    
+  </div>
+</div>
+<p>
+<p>
+<p>
+
+<div class="teacher-entry">
+    <a id="akshay"></a>
+    <img width="200" alt="akshay" class="teacher-pic" src="images/akshay_srivatsan_200.jpg">
+    <div class="teacher-content">
+    <h1>Akshay Srivatsan </h1>
+    <p>Akshay has been dancing since 2018, especially Waltz, Lindy Hop, and West Coast Swing. He has taught and DJed at Stanford Dancebreak, Stanford Swing Dancers, Stanford Big Dance, Stanford Viennese Ball, and Harvard Lindy Hop; and he has performed as a member of the 47th Stanford Viennese Ball Opening Committee and served as a tutor for the 48th. Outside of dance he researches distributed operating systems and programming languages as a Ph.D. student at Stanford.</p>
+</div>
+</div>
+<p>
+<p>
+<div class="teacher-entry">
+    <a id="alannah"></a>
+    <img width="200" alt="Alannah" class="teacher-pic" src="images/alannah_200.jpg">
+    <div class="teacher-content">
+    <h1>Alannah</h1>
+Alannah has been a dancer since the age of four, starting in ballet and   soon transitioned to theatrical dance, and eventually into social   dancing! Since she was introduced to Friday Night Waltz at the age of 15   she has become an active part of the Bay Area social dance scene. At   Friday Night Waltz, she has taken on roles as an assistant manager, DJ,   and teacher in introductory waltz! Alannah is enthusiastic about helping   newcomers to the social dance community and is happy to give &quot;pop up&quot;   lessons, even on nights when she is not officially teaching.
+</div>
+</div>
+<p><p>
+
+<div class="teacher-entry">
+    <a id="amelia"></a>
+    <img width="200" alt="amelia" class="teacher-pic" src="images/amelia%20thomas_200.jpg">
+    <div class="teacher-content">
+  <h1>Amelia Thomas</h1>
+Amelia has been dancing since 2013. Her first ballroom dance was a Peers Ball - one night, and she was hooked.
+Friday Night Waltz became her dance home, and attended FNW regularly, first taking classes, then assisting, and then
+moving to co-teaching at Friday Night Waltz and at the Gaskell Ball.
+    </div>
+</div>
+
+<p>
+<div class="teacher-entry">
+    <a id="angela"></a>
+    <img width="200" alt="angela" class="teacher-pic" src="images/richard%20and%20angela%20small.jpg">
+    <div class="teacher-content">
+
+    <h1>Angela Amarillas</h1>
+	<p>
+Angela, who has assisted Richard in his classes and workshops for the past ten years, was Stanford University's first
+Dance Minor. Angela is a graceful dancer
+who shares Richard's passion for historical and vernacular social dance. Richard and Angela have taught and performed in
+Rome, Prague, Venice, London, Paris, and St. Petersburg as well as across the
+U.S.  Angela offers instruction for all soon-to-be-newlyweds who would like to elegantly dance around the dance floor
+for the first time as husband and wife. If you are interested in receiving
+lessons, you may e-mail her at angela@waffle.net
+    </div>
+</div>
+
+<p>
+<div class="teacher-entry">
+    <a id="anna"></a>
+	    <img width="200" alt="anna" class="teacher-pic" src="images/anna_200.jpg">
+    <div class="teacher-content">
+    <h1>Anna</h1>
+Anna’s dance journey began at age 5 with traditional Chinese dance and ballet, and now includes hip-hop, K-pop, and C-pop. She discovered social dance in 2023 from Nick and Melissa Enge’s classes at UT Austin and has continued to pursue it under Richard Powers at Stanford, where she frequents Dancebreak and has joined the 49th Stanford Viennese Ball Opening Committee.
+
+Her years of TAing Electrical and Computer Engineering at UT and Stanford have fostered an appreciation for analogies and alternative explanations, and she delights in the “aha!” moment from helping students develop an intuitive understanding of the fundamentals. She’s always happy to ask or answer questions, experiment with a dance figure, or dance with someone new!
+    </div>
+</div>
+
+<p>
+<div class="teacher-entry">
+  <a id="anna-botelho"></a>
+  <img width="200" class="teacher-pic" src="images/AnnaBotelho_200.jpg" alt="Anna Botelho">
+  <div class="teacher-content">
+    <h1>Anna Botelho</h1>
+	<p><a href="http://annabotelho.com">Anna Botelho</a> has previously taught classes at Friday Night Waltz. Anne started
+	dancing at age 4, and has barely gotten off the floor since. She studied
+	jazz throughout her childhood, as well as learning tap and musical theater dance by performing in over 30 musical
+	theater productions. Anna double majored in English and Music at Yale University
+	- intending to become an orchestral and choral conductor. Anne frequently teaches at schools - she has been a guest
+	instructor at Yale University and Stanford University. Anna teaches at her home
+	studio, Starlite Dance Club, where she has been top teacher for the last 2 years and has won top solo performance
+	awards, and was placed with the top teacher award at the International Grand Ball
+in San Francisco! Anna is the choreographer for Waltz Madness.</p>
+  </div>
+</div>
+
+<p>
+<div class="teacher-entry">
+    <a id="ari"></a>
+    <img width="200" alt="ari levitt" class="teacher-pic" src="images/ari%20levitt_200.jpg">
+    <div class="teacher-content">
+    <h1>Ari Levitt</h1>
+<a href="http://www.rolluptherug.com/">Ari Levitt</a>
+has been partnering, teaching, and performing dance in the Greater Seattle area, nationally, and internationally for
+over 25 years. An award-winning dancer, teacher, and performer, his breadth of styles include Salsa, Tango, Latin, Lindy
+Hop, Swing, Balboa, Blues, and Ballroom. He is the creator of several innovative new dance styles: "Fusion Waltz",
+"Fusion Swing", & "Fusion Night Club 2-Step" which he has been busy introducing in workshops throughout the country.
+When off the floor, Ari works as a physician and entrepreneur..Ari has performed and taught social dances since 1990,
+first touring with Stanford's Dunai Dance Ensemble, at which time he also helped to start Stanford's first
+ballroom/swing dance club, and served as lead choreographer and dance instructor for the Stanford Viennese Ball. Ari was
+next involved in the creation of the Lindy Hop movement in Seattle, and actively taught and performed as a member of
+Seattle's first Savoy Swing Performance Troupe. In 1992 he introduced the first Night Club Two-Step classes to Seattle
+as a guest instructor with Living Traditions. During this time he also taught workshops in swing, salsa, ballroom and
+Latin dance around the USA and Canada. Ari also founded the Central Pennsylvania Swing Society; founded, choreographed,
+directed and performed with the Jumpcats swing ensemble; was commissioned to choreograph and perform various swing and
+salsa numbers for the One Broadway concert series two years running; and ran a swing week each Spring at Hershey Park,
+while continuing to travel throughout the US and Canada teaching swing, salsa, and social dance workshops.
+    </div>
+</div>
+
+<p>
+<div class="teacher-entry">
+    <a id="audrey"></a>
+    <img width="200" alt="Audrey Proulx" class="teacher-pic" src="images/audrey_200.jpg">
+    <div class="teacher-content">
+    <h1>Audrey Proulx</h1>
+Audrey Proulx, professionally known as Audriix, has been a member of the Stanford dance community since 2012, when she
+first attended the Stanford Viennese Ball. As a professional pop singer and dancer, Audrey has shared her talent on both
+national and international stages, opening for esteemed artists such as Madison Beer and Aly & AJ. Alongside her
+personal accomplishments, Audrey has contributed to the dance community, serving on the Stanford Viennese Ball Opening
+Committee and earning the title of the 45th Annual Stanford Viennese Ball Rotary Waltz Champion. Audrey's choreography
+has graced stages for various pop performers, for both others and herself, showcasing her dedication to the art form.
+Trained by Chantal Robson, who has worked with iconic artists like Britney Spears, One Direction, and NSYNC, Audrey
+brings a wealth of expertise in dancing, choreographing, teaching, and music to Friday Night Waltz.
+    </div>
+</div>
+<p>
+
+<div class="teacher-entry">
+    <a id="baguette"></a>
+    <img width="200" alt="baguette quartette" class="teacher-pic" src="images/baguette_200.jpg">
+    <div class="teacher-content">
+    <h1>Baguette Quartette</h1>
+<a href="http://www.baguettequartette.org">Baguette Quartette</a> is a San Francisco Bay Area group that plays music
+that was heard in Paris between 1920 and 1940 on street corners, in cafes, and in popular dance halls. Led by
+accordionist Odile Lavault, its repertoire consists of valses musettes, tangos, pasos
+dobles, fox trots, marches and realistic songs.
+Cin considers no dance style too outre. For 20 years, she has been dancing, costuming and performing with a number of
+Bay Area groups, including the Butterfly Bloomers
+Can-can troupe at San Juan Bautista, and Dickens Faire. Cin was a founding member of Danse Libre. She both danced and
+held comic roles Stanford Vintage Dance Ensemble. She choreographed a 20s styled
+"Trial By Jury" for Stanford Gilbert and Sullivan Society. Lately, she's spending lots of time with Rennaissance dance
+forms and currently translating her second 15th c Burgundian dance manual.
+    </div>
+</div>
+
+<p>
+<div class="teacher-entry">
+    <a id="bella"></a>
+    <img width="200" alt="bella" class="teacher-pic" src="images/bella_200.jpg">
+    <div class="teacher-content">
+    <h1>Bella</h1>
+    <p>Bella discovered social dance during her Ph.D. in Bioengineering at Stanford and quickly fell in love. She joined the Stanford Viennese Ball Opening Committee, where she has performed 3 times. At this year&rsquo;s 48th Viennese Ball, she was honored to win First Place in the Rotary Waltz Competition. Bella has also performed and choreographed for Cardinal West Coast Swing, which she helps run. Bella has taught more than 80 social dance workshops at Cardinal West Coast Swing, Stanford Swing Dancers, Dancebreak, and Austria Fortnight. She has truly become obsessed and cannot wait to dance with you soon!</p>
+  </div>
+</div>
+
+<p>
+<div class="teacher-entry">
+    <a id="brandon"></a>
+    <img width="200" alt="brandon" class="teacher-pic" src="images/brandon_200.jpg">
+  <div class="teacher-content">
+    <h1>Brandon Hoang </h1>
+
+    <p>Brandon                      is a former collegiate Dancesport competitor                      specializing in International Latin who competed at                      various competitions throughout California. He is                      also a social dance instructor and performer for                      FanimeCon's&nbsp;Black &amp; White Ball, North America's                      largest anime convention ball event, and has                      volunteered with them since 2013. He is experienced                      in most ballroom and nightclub partner dances and                      loves to share what he knows. Currently, he is                      working to grow the Latin Hustle community in the                      Bay Area and has participated in various global                      Latin Hustle events representing the Bay Area. His                      love for house, funk, and R&amp;B drives his love                      all things Latin Hustle!</p>
+    <p>Outside                      of dance, Brandon is a full-time Engineer and                      part-time professional photographer specializing in                      weddings, portraiture, and events.</p>
+
+	
+</div>
+</div>
+
+<p>
+<div class="teacher-entry">
+    <a id="brassworks"></a>
+    <img width="200" alt="brassworks" class="teacher-pic" src="images/brass_200.jpg">
+    <div class="teacher-content">
+    <h1>The Brassworks Band</h1>
+The <a href="http://www.brassworksmusic.us/bwband.html">Brassworks</a> performs a wide range of musical styles:
+renaissance, baroque, classical
+& romantic, folk & fiddle tunes, marches, ragtime, Dixieland, blues, swing, rock, Motown, Latin, Broadway show tunes and
+concert works. The Band's specialty--to which our first album is devoted--is
+period ballroom music from 18th and 19th century Europe and America. Frank Beau Davis director.
+    </div>
+</div>
+
+<p>
+<div class="teacher-entry">
+    <a id="caroline"></a>
+    <img width="200" alt="Caroline" class="teacher-pic" src="images/caroline_200.jpg">
+    <div class="teacher-content">
+    <h1>Caroline</h1>
+Caroline has been dancing for years and started her dance journey with Irish step dancing and attending Victorian balls to avoid those awkward middle and high-school dances! Caroline is a co-organizer of East Bay Waltz’s monthly dance in Berkeley and enjoys teaching and DJing. She both follows and leads so ask her for a dance for a waltz, west coast swing, fusion, any Latin dance, or a mix of all-in-one!
+    </div>
+</div>
+
+<p>
+<div class="teacher-entry">
+    <a id="casey"></a>
+    <img width="200" alt="casey" class="teacher-pic" src="images/casey_200.jpg">
+    <div class="teacher-content">
+    <h1>Casey Glick</h1>
+<p>Casey has been dancing since he first learned East Coast Swing in junior high, and standard ballroom since high school. As an undergrad he briefly competed before returning to dancing socially, including dancing at East Bay and Friday Night Waltz since 2010.</p>
+<p>Starting in college, Casey has taught East Coast and four-count swing, Viennese waltz, and polka. During his lessons, he emphasizes the fundamentals of frame and connection, helping leads and follows work together as they move. </p>
+<p>When he's not dancing, he likes to compose, sing classical music, and work as an engineer.</p>
+    </div>
+</div>
+<p>
+
+<div class="teacher-entry">
+    <a id="deanna"></a>
+    <img width="200" alt="deanna" class="teacher-pic" src="images/Deanna_and_Ken_200.jpg">
+    <div class="teacher-content">
+    <h1>Deanna and Ken</h1>
+<p>Deanna and Ken met at the Google ballroom dance club in the fall of 2013 and have been orchestrating dance shenanigans ever since.
+    In addition to DJing and teaching at Friday Night Waltz and East Bay Waltz, they also used to help run the Google
+    Contra dance and now semi-regularly call at contra dances in the Bay Area.
+    You can always count on them for playing offbeat fun music and running a ton of mixers, and
+    starting spontaneous salsa rueda circles.</p>
+    </div>
+</div>
+<p>
+
+<div class="teacher-entry">
+    <a id="edoardo"></a>
+    <img width="200" alt="Edoardo Maragliano" class="teacher-pic" src="images/edoardo_200.jpg">
+<div class="teacher-content">
+    <h1>Edoardo Maragliano</h1>
+Edoardo Maragliano is director for The Academy of Danse Libre, a not-for-profit organization dedicated to the lively
+exhibition of 19th and early 20th century social dances. He has appeared with
+many Bay Area dance troupes, including the Stanford Vintage Dance Ensemble, Danse Libre, Radical Vintage, Stanford
+Viennese Ball, and Decadance. Edoardo has choreographed many dances.
+  </div>
+</div>
+<p>
+<div class="teacher-entry">
+    <a id="james"></a>
+    <img width="200" alt="jk" class="teacher-pic" src="images/james%20kleinrath_200.jpg">
+    <div class="teacher-content">
+    <h1>James Kleinrath</h1>
+Jim started his dancing career at the Cubberley Pavilion and has been dancing for many years now.  During a long competition career he has won many top awards and is 16 time USA Dance National Champion in the Smooth and Standard divisions.  He is certified by the USISTD in International Style Ballroom dancing and DVIDA in American Style dancing.
+Jim was president of the USA Dance NorCal Chapter for 27 years, and he has been teaching Ballroom dancing at Peninsula Lively Arts in San Mateo, Starlite Ballroom in west San Jose, Friday Night Waltz and the Cubberley Pavilion in Palo Alto for 25 years.  He can be reached at 650-591-6757 or jameskleinrath@hotmail.com for private lessons.
+    </div>
+</div>
+
+
+<p>
+<div class="teacher-entry">
+    <a id="jason"></a>
+    <img width="200" alt="jason/" class="teacher-pic" src="images/jason_200.jpg">
+    <div class="teacher-content">
+    <h1>Jason Anderson</h1>
+<p>Jason is one of the most popular DJs at Friday Night Waltz. He is responsible for several of our
+most popular theme nights, like our Disney Night. He also is an excellent dancer, performing with
+    <a href="people.shtml#danse_libre">The Academy of Danse Libre</a>.</p>
+    </div>
+</div>
+
+
+
+<p>
+<div class="teacher-entry">
+    <a id="jenni"></a>
+    <img width="200" alt="jenni/" class="teacher-pic" src="images/jenni_200.jpg">
+    <div class="teacher-content">
+    <h1>Jennifer Jasperse</h1>
+<p>Jenni first discovered social dance through the University of Michigan Ballroom Dance Team in 2015. She stepped away during the pandemic, but returned to dancing in 2023 after moving to the Bay Area. As a classically trained pianist and violinist, Jenni originally met the waltz from the other side of the music stand — and her favorite waltzes are still the ones she played in orchestras.</p>
+    </div>
+</div>
+
+
+<div class="teacher-entry">
+    <a id="Jerry"></a>
+    <img width="200" alt="Jerry" class="teacher-pic" src="images/jerry_200.jpg">
+    <div class="teacher-content">
+    <h1>Jerry Wang</h1>
+Jerry first learned to waltz at Friday Night Waltz in late 2022 and has since become a regular at social dances in the Bay. In addition to social dancing, he also performs with the Academy of Danse Libre and volunteers at Fanime's annual Black & White Ball. He lives for the sweeping flair of a romantic, dramatic waltz. Catch him for a waltz, a redowa, and/or a light-hearted polka!
+
+</div>
+</div>
+<p>
+<div class="teacher-entry">
+    <a id="joan"></a>
+    <img width="200" alt="joan walton" class="teacher-pic" src="images/joan_walton_200.jpg">
+    <div class="teacher-content">
+    <h1>Joan Walton</h1>
+<p>Joan Walton is a Vintage Dance Teacher and Choreographer who has taught Vintage dance workshops across the
+    United States, Russia and Europe. Her high-energy, focused teaching, and choreographic style have become well known
+    to Vintage dancers over the past years. She has performed all over the United States, including at the Smithsonian,
+    on the TV mini-series North and South, and with the Vintage Dance Ensemble at Stanford University. Her
+    choreographies have been performed from coast to coast by Vintage and university dance companies. Joan is a graduate
+    of Stanford's Dance Education Master's degree program, and is currently teaching, choreographing and residing in the
+    San Francisco Bay Area.</p>
+    <p>Facebook at https://www.facebook.com/joan.walton.dance/ and email at jcwalton@gmail.com</p>
+    </div>
+</div>
+
+<p>
+<div class="teacher-entry">
+    <a id="bauer"></a>
+    <img width="200" alt="john bauer" class="teacher-pic" src="images/john%20bauer_200.jpg">
+    <div class="teacher-content">
+    <h1>John Bauer</h1>
+<p>John Bauer has been at Friday Night Waltz since the very beginning.  When he's not dancing, John enjoys Dance Dance Revolution, working at Stanford NLP, and driving his kids to the rink.</p>
+    </div>
+</div>
+<p>
+
+<div class="teacher-entry">
+    <a id="john-ruzicka"></a>
+    <img width="200" alt="john ruzicka" class="teacher-pic" src="images/john_ruzicka.jpg">
+    <div class="teacher-content">
+    <h1>John Ruzicka</h1>
+<p>John Ruzicka has been engaging in some form of dance for over 20 years, before finally coming to first PEERS and then FNW in 2024. He quickly became hooked on the social dance scene and is frequently found at FNW helping newer dancers learn the basics of his favorite dances, when he's not indulging in his flair for the dramatic in them.</p>
+    </div>
+</div>
+<p>
+
+<div class="teacher-entry">
+    <a id="joshua"></a>
+    <img width="200" alt="joshua" class="teacher-pic" src="images/joshua_200.jpg">
+    <div class="teacher-content">
+    <h1>Joshua</h1>
+<p>Joshua has been dancing for 20 years. He began learning at Stanford, under the tutelage of Richard Powers. He currently runs the social dance club at Adobe, where he offers weekly dance classes with his co-instructor and fellow Adobe employee, Flora Zhang.</p>
+    </div>
+</div>
+
+<p>
+
+<div class="teacher-entry">
+    <a id="karen"></a>
+    <img width="200" alt="karen tierney" class="teacher-pic" src="images/karen_tierney_200.jpg" >
+    <div class="teacher-content">
+<h1>Karen Tierney</h1>
+Karen has been involved with both social dancing and it's history for many years. First with Richard Powers, as student
+and performer
+in California, Paris, Karen TierPrague, St. Petersburg and Ireland and as an assistant in the organization and running
+Stanford Dance Weeks. She has held a board of directors position with Stanford's "Friends
+of Dance" and danced with Danse Libre for 4 years. Karen has studied dance in Paris and Argentina with several masters
+in both Vintage dance and Argentine Tango. She has taught French Tango with
+a visiting teacher from France and Argentine Tango with Fabian Salas at Stanford Danc e weeks. Karen now teaches private
+dance lessons as well as teaching design at a local University.
+<p>
+    Karen is an exceptionally talented seamstress, costumer, and wedding dress designer. She is a consultant to the
+    nation's most cherished vintage clothing store, <a href="http://lacis.com/">Lacis</a> in Berkeley, on wedding dress
+    restorations.
+    </div>
+</div>
+
+<p>
+<div class="teacher-entry">
+  <a id="karn"></a>
+  <img width="200" alt="karn verma" class="teacher-pic" src="images/karn_verma_200.jpg">
+  <div class="teacher-content">
+<h1>Karn Verma</h1>
+ <p>Karn  Verma is a passionate dance instructor specializing in Argentine tango  and Cross Step Waltz. His journey began at the age of seven, inspired by  Michael Jackson, and later expanded during his studies at Stanford  University, where he explored various social dances with Richard Powers'  classes. After performing Salsa and Bachata with a Los Angeles-based  company, he discovered Argentine tango in 2015, deepening his expertise  with training in Buenos Aires and Rome under Pablo Veron. Karn has  taught at Stanford's Bechtel International Center, Friday Night Waltz in  Palo Alto, Jikoji Zen Center, and the Oshman Family JCC.</p>
+ <p>In  2022, Karn founded Feeling Flow, a dance school dedicated to fostering  connection and mindfulness through movement. His teaching integrates  meditation, focusing on authenticity, flow, and musicality. With a  strong emphasis on community building, he has introduced innovative  events like live music milongas and structured tango series featuring  experienced local instructors. Beyond dance, Karn is also involved in  technology and healthcare innovation while practicing Zen and hosting  Japanese tea ceremonies.</p>
+  </div>
+</div>
+<p>
+
+<div class="teacher-entry">
+    <a id="lilliann"></a>
+    <img width="200" alt="lilliann" class="teacher-pic" src="images/LilliAnn_200.jpg">
+    <div class="teacher-content">
+    <h1>Lilli Ann Carey</h1>
+  <a href="http://www.danceforjoy.biz/">Lilli Ann Carey</a> began partner dancing as an adult when the draw of community,
+the music
+and of course the pure delight of dance made her a complete convert. She loves dancing a wide variety of partner dance
+styles, but focuses her teaching primarily on Waltz, Zydeco, various swing versions,
+Foxtrot, and One-step/Blues. Lilli Ann is based in Seattle where she teaches weekly with Living Traditions and Dance! On
+Bainbridge and promotes dance through classes, workshops and events through
+her own company Dance for Joy! She has also taught several times in the DC area, Portland, Eugene and the SF Bay area.
+Her sense of humor, critical analysis and right-on observations about partner
+dance lead to a fun and effective learning environment. Lilli Ann can be reached through her website
+    </div>
+</div>
+<p>
+
+<div class="teacher-entry">
+    <a id="lisa"></a>
+    <img width="200" alt="lisa headshot" class="teacher-pic" src="images/lisa_200.jpg">
+    <div class="teacher-content">
+    <h1>Lisa J</h1>
+Lisa's a longtime dancer who joined the Friday Night Waltz DJ team in 2023, where her devotion to creating a great dance experience has made her a fan favorite. She combines old classics and FNW specialties with an eclectic mix of her own favorite music including heavy metal, international pop, and modern hits. Lisa's DJ sets are marked by sweeping waltzes and high-energy dance music that's guaranteed to get your feet tapping!
+    </div>
+</div>
+<p>
+
+<div class="teacher-entry">
+    <a id="lucas"></a>
+    <img width="200" alt="lucas headshot" class="teacher-pic" src="images/lucas_200.jpg">
+    <div class="teacher-content">
+    <h1>Lucas Garron</h1>
+<p>Lucas Garron has been a popular dj for Friday Night Waltz for many years. Lucas has a vast library of waltz and polka music. Lucas is on the Stanford Viennese Ball Welcoming Dance committee. Lucas  has been a participant at over 50 WCA ( World Cube Association) competitions .He is a Product Engineer by day | Mathematician, speedcuber, and dancer by night <br>
+</p>
+    </div>
+</div>
+<p>
+
+<div class="teacher-entry">
+    <a id="lyna"></a>
+    <img width="200" alt="lyna" class="teacher-pic" src="images/lyna_200.jpg">
+  <div class="teacher-content">
+    <h1>Lyna Kim</h1>
+    <p>Lyna   Kim has been in love with dance since 2022 when she had to be forced to   attend an Austria Fortnight lindy hop class taught by her PSET partner!   Lyna was in the Stanford Viennese Ball Opening Committee from 2022 till   2025, and was choreographer of the 47th Stanford Viennese Ball in   February 2025 with Akshay Smit. Lyna considers her Viennese Ball   choreography to be her life's greatest artistic undertaking thus far,   and poured in her soul to delivering a story that could reach everyone   in the audience, regardless of their dance training or artistic   background. Over several years, Lyna has led numerous social dance   workshops in and around Stanford, taught 1000+ people how to take their   first dance steps,&nbsp; and danced many different dance styles in countries   all around the world. Outside of dance, Lyna studied Computer Science at   Stanford and works as a climate investor. To Lyna, dance is a new   medium of human connection, and she would love to dance with you AND   have a conversation after if you see her on the dance floor!&nbsp;</p>
+    <p>&nbsp;</p>
+  </div>
+</div>
+
+
+<p>
+<div class="teacher-entry">
+    <a id="mirabel"></a>
+    <img width="200" alt="mirabel" class="teacher-pic" src="images/mirabel_200.jpg">
+    <div class="teacher-content">
+       <h1>Mirabel Miscala  </h1>
+
+   Mirabel began her dance journey as a former competitor and latin ballroom coach for San Jose State University's Ballroom Dancesport team, participating in collegiate competitions throughout the Bay Area. She is currently a social dance instructor and performer for FanimeCon's Black & White Ball, North America's largest anime convention ball event, and has volunteered with them since 2010. Mirabel loves teaching the joy of dance to newcomers and advanced dancers alike, and has a love for high energy dances, like swing—and especially the Latin Hustle.
+
+
+In the 1970s, her aunt was in the first generation of dancers who taught and danced in the era of hustle, and trained and danced alongside the great original hustle dancers in New York; this dance runs in the family!
+
+
+Outside of dance, Mirabel moonlights as an on-camera actress and filmmaker, and is a teacher and coach for aspiring actors at a local studio in the south bay. 
+
+  </div>
+</div>
+
+<p>
+<div class="teacher-entry">
+    <a id="Ness"></a>
+    <img width="200" alt="ness" class="teacher-pic" src="images/ness_200.jpg">
+    <div class="teacher-content">
+       <h1>Ness Arikan </h1>
+
+Ness is a lover of all social dance. She particularly enjoys Waltz, Polka, and Lindy Hop. She’s performed as a member of the 48th Stanford Viennese Ball Opening Committee and was a choreographer for the Opening & Friends performance this past spring. She has also taught waltz and polka workshops on the Stanford campus. Outside of dancing, she works as a data scientist to help make the world a better place.
+  </div>
+</div>
+
+
+<p>
+<div class="teacher-entry">
+    <a id="Paris"></a>
+    <img width="200" alt="Paris" class="teacher-pic" src="images/paris_200.jpg">
+    <div class="teacher-content">
+       <h1>Paris</h1>
+
+ Paris started dancing in the Bay Area fusion dance scene, and currently enjoys a variety of partner dances and the different music, atmosphere and motion they bring, particularly salsa, waltz, and argentine tango. Paris is cohost for Nested Micro, a monthly microfusion event in Berkeley. She leads and follows, and loves learning dance styles and techniques so she can dance to every song. 
+
+  </div>
+</div>
+
+
+
+<p>
+
+<div class="teacher-entry">
+    <a id="peggy"></a>
+    <img width="200" alt="peggy headshot" class="teacher-pic" src="images/peggy_200.jpg">
+    <div class="teacher-content">
+    <h1>Peggy Pollard</h1>
+<p>Peggy is the founder of <a href="http://www.PeggyDance.weebly.com">Santa Cruz Waltz & Swing</a>, and has
+  
+  taught Waltz, Swing and Ballroom dancing since 2010 in Santa Cruz and in India, Uganda, China Korea and Japan.</p>
+<p>She the first graduate of Palomar Ballroom's DVIDA Certified Teacher Training program</p>
+<p>Peggy first learned Swing dancing at Avenues Ballroom San Francisco, while undergrad at SFSU.
+  
+  She works with international students at UC Santa Cruz, and  Rotary Water projects in Uganda.
+  
+  She and husband Dr. Bob raised 4 great children in Santa Cruz.
+  
+  Peggy is currently an MFA graduate student at SJSU.</p>
+    </div>
+</div>
+
+<p>
+<div class="teacher-entry">
+    <a id="robert"></a>
+    <img width="200" alt="robert headshot" class="teacher-pic" src="images/robert_200.jpg">
+    <div class="teacher-content">
+    <h1>Robert G</h1>
+<p>Robert started social dancing in 2007, when he arrived all unsuspecting-like at a birthday party
+  and found himself in a 4-Hand Reel. It wasn't long before he was waltzing, jigging, lindying,
+  etceteraing, and recategorizing his music collection by dance type. </p>
+    </div>
+</div>
+
+<p>
+<div class="teacher-entry">
+    <a id="ryan"></a>
+    <img width="200" alt="ryanandmonica" class="teacher-pic" src="images/ryan_200.jpg">
+    <div class="teacher-content">
+    <h1>Ryan and Monica Shen Knotts</h1>
+Ryan Knotts and Monica Shen Knotts’ clear instruction and attention to partnering has been featured at the Stanford
+University dance weeks and other workshops for the last nine years. They
+teach vintage and social dance with an energetic focus on a personal style. As the directors of the Knotts Dance Company
+(KDC), founding members of Danse Libre, and assistant directors of the Stanford
+Vintage Dance Ensemble, they have taught classes and performed throughout the western United States, in Paris, St.
+Petersburg, and Prague. Recent projects include a return engagement to teach at
+Stanford Waltz Week and directing the concert "Stepping Out," showcasing their choreographies for KDC, Danse Libre, and
+Stanford Swingtime.
+    </div>
+</div>
+
+<p>
+
+<div class="teacher-entry">
+    <a id="sameal"></a>
+    <img width="200" alt="samuel" class="teacher-pic" src="images/samuel_200.jpg">
+    <div class="teacher-content">
+    <h1>Samuel Desai   </h1>
+Samuel Desai has been dancing since 2023, when he took a rotary waltz sequence at Stanford. He is the former president of Dancebreak, Stanford’s social dancing club, and co-chair of the Stanford Big Dance (420+ attendees each year). Outside of dance, he studies energy science and engineering, and can count to 10 in Klingon!
+
+    </div>
+</div>
+
+<p>
+<div class="teacher-entry">
+    <a id="sharon"></a>
+    <img width="200" alt="sharon" class="teacher-pic" src="images/sharon_and_jordan_200.jpg">
+    <div class="teacher-content">
+    <h1>Sharon and Jordan</h1>
+<p>
+  Sharon and Jordan have been practicing and teaching social dance for the better part of a decade. They primarily focus on Waltz, Swing, Blues, and Fusion. Social dance is all about connection and enjoyment and they strive to prove true their motto that not only can anyone can dance, but we can all have a great time doing it.</p>
+    </div>
+</div>
+
+<p>
+<div class="teacher-entry">
+    <a id="stefan"></a>
+    <img width="200" alt="stefan" class="teacher-pic" src="images/stefan_200.jpg">
+    <div class="teacher-content">
+    <h1>Stefan Warmuth</h1>
+
+<p>Stefan started dancing way back in 2009 with swing dancing.  Within a year he was dancing over 10 dance styles.  Within two he was taking point teaching the class where he started.
+Since then, he has only gathered more knowledge, focusing on the connection and communication in partner dance.  He teaches in the ballroom, swing and fusion worlds in and around the bay area including his own venue, East Bay Fusion.  He is great at analyzing and personalizing technique so please track him down for all your questions.
+Stefan started dancing way back in 2009 with swing dancing.  Within a year he was dancing over 10 dance styles.  Within two years he was taking point teaching the class where he started.
+    </div>
+</div>
+
+<p>
+<div class="teacher-entry">
+    <a id="stella"></a>
+    <img width="200" alt="stella" class="teacher-pic" src="images/stella_200.jpg">
+    <div class="teacher-content">
+    <h1>Stella Rigoni</h1>
+
+<p>Stella first began social dancing at the Dickens Fair in 2010, where she very quickly fell in love with waltz and polka. She learned about Friday Night Waltz in 2024 and immediately became a regular. Stella is particularly enthusiastic about schottische and Irish ceili, and she is always looking to share her passion for these dances with anyone who wants to learn.
+
+    </div>
+</div>
+
+<p>
+
+<div class="teacher-entry">
+    <a id="terrell"></a>
+    <img width="200" alt="terrell" class="teacher-pic" src="images/terrell_200.jpg">
+    <div class="teacher-content">
+    <h1>Terrell Ibanez</h1>
+<p>Terrell picked up social waltz in 2022 during his three years as research staff/teaching fellow at Stanford. Since then, he has trained at Viennese waltz camps in Washington, D.C., danced as a debutant and assisted with choreography for the 2024 Orlando Charity Gala Ball, and joined the Academy of Danse Libre as a performing member for the 2024-2025 season.<br>
+  <br>
+  In West Coast Swing Jack and Jill competitions, he has placed as a lead and made finals as a follow. The random-partner, random-song format rewards true leading and following, and that’s what he teaches: signaling technique rather than patterns, built from first principles. To him, the “why” matters as much as the “what.”<br>
+  <br>
+  He DJed for over a decade before he took up dancing. Technical theater sound engineering led him to become an EDM/Top 40 format DJ in 2010. Since becoming a dancer, he has DJed socials and competitions for large events such as the Stanford Viennese Ball, FanimeCon’s Black &amp; White Ball, Cardinal Classic, and Mountain Magic Dance Convention. He has professionally DJed for dance events from Lake Tahoe to NYC, and even competed, placing 3rd in the SF regional of the nationwide 2024 ATX ROX DJ Battle for West Coast Swing. Drawing on experience and music theory from classical training, he builds sets for inspired musicality you can catch without knowing the song.<br>
+  <br>
+  He loves to lead, follow, and switch, so ask him for a dance!</p>
+<p>&nbsp;</p>
+    </div>
+</div>
+<p>
+
+<div class="teacher-entry">
+    <a id="vincent"></a>
+    <img width="200" alt="Vincent" class="teacher-pic" src="images/vincent_200.jpg">
+    <div class="teacher-content">
+    <h1>Vincent Sheu</h1>
+<p>Vincent first learned to dance from Richard Powers in 2017. Since then, he has organized, performed, and DJ'ed at
+  Stanford's Fall Ball, Viennese Ball, and Big Dance, as well as Friday Night Waltz. He enjoys discovering new music,
+  and always welcomes song suggestions for his Friday Night Waltz set lists.</p>
+    </div>
+</div>
+
+<p>
+<div class="teacher-entry">
+    <a id="wally"></a>
+    <img width="200" alt="Wally" class="teacher-pic" src="images/wally_200.jpg" >
+<div class="teacher-content">
+    <h1>Wally Lai Liu</h1>
+<p><em>It took a few years of peer pressure before Wally finally caved and   gave dancing a try at Stanford in 2024. Since then, he has become an   avid enjoyer of waltz, lindy hop, and west coast swing, and is now a   regular teacher and DJ at Dancebreak, one of Stanford's   biggest social dancing clubs. Wally also performed at the 47th and 48th   Annual Stanford Viennese Ball as a member of the Stanford Viennese Ball   Opening Committee. When he's not dancing or working towards his PhD in   Bioengineering, Wally is either hiking out   on the trails, playing soccer, or relaxing with video games of many   genres, from which he has incorporated many songs into his setlists.</em></p>
+</div>
+</div>
+
+<p>
+</p>
+</section>
+</body>
+</html>

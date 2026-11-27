@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+
+    <title>Friday Night Waltz Dances and Choreographies</title>
+
+
+    <link rel="stylesheet"
+          type="text/css"
+          href="fnw.css">
+
+    <link rel="stylesheet"
+          type="text/css"
+          href="dances.css">
+
+    <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+
+    <style>
+        .dance_list .image-wrapper {
+            background: #fff;
+            border-radius: 8px;
+            box-shadow: var(--card-shadow);
+            padding: 1rem;
+            margin: 1rem 0;
+        }
+        .dance_list .text-wrapper > h2:first-child { margin-top: 0; }
+    </style>
+</head>
+<body>
+<!--#include file="top_nav_bar.shtml" -->
+
+
+<div class="dance_list">
+	        <h1>Dances at Friday Night Waltz</h1>
+                        <p>
+                        One of the best things about Friday Night Waltz is the range of dances that we do. This can be a bit daunting,
+                        when you are just getting started, but it makes it fun to keep dancing here. Many of our dancers keep visiting us
+                        over the course of years, or even decades.
+                        </p><p>
+                        A good place to start is any of the dances that are simple enough that we just
+                        teach them in a few minutes, right before we dance them. These are simple dances, some of which you might already know,
+                        like the cha cha slide. We refer to those here, as "Quick-start Dances"
+                        </p><p>
+                        On the other end of the scale, there are some dances that are choreographed, and you'll have to learn the choreography,
+                        usually in a class, but you can pick them up from friends.
+                        If you are following, you may not need to know the choreography, but you will need a solid background in the dance,
+                        so you can follow figures you have never done before. In particular, you'll both need to know how to pivot comfortably
+                        to dance the Bohemian National Polka.
+                        </p><p>
+                        </p>
+    <h1>Quick-Start Dances and Choreographies</h1>
+    <p>By "Quick-Start Dances" we mean dances that can be learned on the fly, right before dancing the dances.</p>
+
+    <h2>Music for Dances</h2>
+    Most of these dances are associated with a particular piece of music. There is a reason these dances work, and the
+    music is a part of it. We would encourage you to use the standard music. Or, if you have actually found a piece of
+    music that is better, please let us know. Now, if it's
+    a theme night, like Halloween, and you really want to play something custom, go ahead.
+
+    <h1>Quick-Start Dances</h1>
+    <div class="image-wrapper">
+        <a id="slide"><img alt="ChaCha slide pic" src="images/chacha_slide.jpg"></a>
+        <div class="text-wrapper">
+            <h2>Cha Cha Slide</h2>
+            <p><a href="https://www.youtube.com/watch?v=wZv62ShoStY">Official Video</a></p>
+            <p><a href="https://www.wikihow.com/Dance-the-Cha-Cha-Slide">Writeup of Cha Cha Slide</a> on wikihow.</p>
+            <p>This is a well known dance, if you are under thirty! :-). Many people will already know this, and the
+                dance
+                gives instruction as it goes (like the Timewarp). Just play it and encourage people to join
+                in. Play all
+                the audio from the official video, it talks people through the dance.</p>
+
+        </div>
+    </div>
+    <div class="image-wrapper">
+        <a id="chaos"><img alt="Document Icon" src="images/chaos_mixer.jpg"></a>
+        <div class="text-wrapper">
+            <h2>Chaos Mixer</h2>
+            <p><a href="https://www.youtube.com/watch?v=LJ4-GqrXvMc">Video of Chaos Mixer</a> at Friday Night Waltz.</p>
+            <p><a href="http://socialdance.stanford.edu/syllabi/Chaos_Mixer.pdf">Write up of Chaos Mixer</a></p>
+            The Chaos Mixer is a fun, silly mixer that can be quickly taught.
+        </div>
+    </div>
+    <div class="image-wrapper">
+        <a id="heel"><img alt="heel and toe mixer pic" src="images/heelandtoe.jpg"></a>
+        <div class="text-wrapper">
+            <h2>Heel and Toe Polka Mixer</h2>
+            <p><a href="https://www.youtube.com/watch?v=46K4V6xmOww">Video of Heel and Toe</a></p>
+            <p>
+                <a href="https://geslisongroberg.com/hoedownpioneer-trek-music-and-dance-instruction-free-download/#HeelToePolka">Writeup
+                    of Heel and Toe mixer</a></p>
+            <p><a href="https://geslisongroberg.com/wp/wp-content/uploads/2011/05/Cotton-Eyed-Joe.mp3">Music for Heel
+                and Toe Polka Mixer</a></p>
+            <p>High-energy and super fun, but tell folks not to clap their partners' hands too hard.</p>
+        </div>
+    </div>
+    <div class="image-wrapper">
+        <a id="sextet"><img alt="sextet mixer pic" src="images/sextet.jpg"></a>
+        <div class="text-wrapper">
+            <h2>Sextet Mixer</h2>
+            <p>Also known as The Borrowdale Exchange</p>
+            <p><a href="https://www.youtube.com/watch?v=Hpb4s-Bua-0">Video of Sextet mixer</a></p>
+            <p><a href="https://www.libraryofdance.org/dances/Sextet_Mixer.pdf">Writeup of Sextet mixer</a></p>
+
+        </div>
+    </div>
+
+    <div class="image-wrapper">
+        <a id="sirroger"><img alt="Sir Roger Photo" src="images/sir_roger.jpg"></a>
+        <div class="text-wrapper">
+            <h2>Sir Roger De Coverley</h2>
+            <p><a href="https://www.youtube.com/watch?v=iye3JoD5LUo">Video of Sir Roger de Coverley</a></p>
+            <p><a href="sir_roger.shtml">Write up of Sir Roger</a></p>
+            <p>Sir Roger de Coverley is a very old (1695) but still popular dance. It's even mentioned in Charles
+                Dickens'
+                "A Christmas Carol". This dance is usually taught by the top couple (nearest the DJ).
+                The DJ announces the
+                song, and people will run out to start a set. This is done by placing themselves in the positions of the
+                top couple and raising their right hands. </p>
+            <p>The DJ usually announces this with "Please take sets of four or five couples to learn and dance Sir Roger de
+                Coverley." If you have more than that, the last dancers don't get to participate fully.</p>
+            <p>One Note: In the video, after "Bow, Right, Left, Both Hands", they do a step in a hammerlock position,
+                whereas we just pass around our partner, using no hands.</p>
+        </div>
+    </div>
+    <div class="image-wrapper">
+        <a id="strip"><img alt="strip the willow" src="images/strip_the_willow.jpg"></a>
+        <div class="text-wrapper">
+            <h2>Strip the Willow Set Dance</h2>
+            <p><a href="https://www.youtube.com/watch?v=vboU2A59POs">Video of Strip the Willow</a></p>
+            <p><a href="https://ceilidhdanceband.scot/how-to-dance-strip-the-willow/">Writeup</a></p>
+            <p><a href="strip_the_willow.shtml">New, draft writeup of Strip the Willow</a></p>
+            <p>Strip the Willow is an old English Country Dance, typically danced in sets of four or five couples. The
+		couple nearest the band/DJ is expected to teach the dance.</p>
+        </div>
+    </div>
+    <div class="image-wrapper">
+        <a id="tsmidje"><img alt="Document Icon" src="images/lais_tsmidge.jpg"></a>
+        <div class="text-wrapper">
+            <h2>'t Smidje</h2>
+            <p><a href="https://www.youtube.com/watch?v=t-UQUwO9UrE.pdf">'t Smidje at Friday Night Waltz</a></p>
+            <p><a href="https://makemomentsmatter.org/content/t-smidje-a-dance-to-make-your-students-go-wild/">'t Smidje
+                writeup</a></p>
+            <p>Teaching Notes: Make sure you know how many beats of intro you have in your music, so you can count people in, it's
+                critical that
+                everyone is on the same beat.</p>
+            <p>Last time we ran this, I believe it took 3 minutes, 40 seconds to teach, and 2:41 to run.</p>
+        </div>
+    </div>
+
+
+    <div class="image-wrapper">
+        <a id="veleta"><img alt="veleta" src="images/valeeta_fnw.jpg"></a>
+        <div class="text-wrapper">
+            <h2>Veleta Mixer</h2>
+            <p><a href="https://www.youtube.com/watch?v=tAoBNIFTC9s">Video of Veleta</a> at Friday Night Waltz</p>
+            <p><a href="https://www.libraryofdance.org/dances/Veleta_Waltz_Mixer.pdf">Writeup of Veleta</a></p>
+        </div>
+    </div>
+
+
+    <h1>Not Quick-start dances</h1>
+    <div class="image-wrapper">
+        <a id="bohemian"><img alt="Bohemian Photo" src="images/bnp.jpg"></a>
+        <div class="text-wrapper">
+            <h2>Bohemian National Polka</h2>
+            <p>The Bohemian National Polka is choreographed by František Bonuš and Richard Powers.</p>
+            <p><a href="https://www.youtube.com/watch?v=H_P1tOhgHHE">Video of BNP</a></p>
+            <p><a href="http://socialdance.stanford.edu/syllabi/BNP.htm">Writeup of Bohemian National Polka</a>
+            <p>This is most definitely not a quick start dance. Both partners should be comfortable with polka. The leader <em>must</em> know the choreography. 
+	       Some dances are slow enough you can fake the choreography as you are learning. Bohemian National Polka is not one of them.</p>
+            <p>It helps if the follower knows the choreography, as there are unlead parts. Unlike the main choreography, this part is slow, and can be faked.</p>
+        </div>
+    </div>
+    <div class="image-wrapper">
+        <a id="congress"><img alt="Congress Photo" src="images/congress_stanford.jpg"></a>
+        <div class="text-wrapper">
+            <h2>Congress of Vienna</h2>
+            <p>The Congress of Vienna is a choreographed waltz by John Hertz.</p>
+            <p><a href="https://www.youtube.com/embed/uExzd44_FCM?si=Ha9FWFBxGgBLUmwp">Video of Congress of Vienna</a></p>
+            <p><a href="Congress%20of%20Vienna-2024-01-12.pdf">Write-up of Congress of Vienna</a></p>
+            <p>Note that this document is very terse, to make it fit on one page. Please contact <a
+                    href="people.shtml#tom">Tom Hill</a> for more details, or if
+                you
+                have any
+                questions. </p>
+            <p>Of course, if you can reach John Hertz, you can get the answer from the source.</p>
+            <p>The original music can be found <a href="https://www.waltz.one/congress/">here</a>, but you don't want to
+                use that, as is. The original is eight minutes long.
+                Usually we play a version that is about 4:30. Talk to us, if you need a copy.</p>
+        </div>
+    </div>
+
+    <div class="image-wrapper">
+        <a id="xstepmixer"><img alt="cross-step mixer" src="images/xstep.jpg"></a>
+        <div class="text-wrapper">
+            <h2>Cross-step Mixer</h2>
+            <p>Generally, the leaders will need to know the choreography, but the cross-step mixer can be followed by
+                most people who can dance basic cross-step.</p>
+
+            <p><a href="https://www.youtube.com/watch?v=RJ3OqTvtqWQ">Video of Cross-step mixer</a></p>
+            <p><a href="https://socialdance.stanford.edu/syllabi/crosstep.htm">Writeup of Cross-step mixer</a>
+            </p>
+
+        </div>
+    </div>
+    <div class="image-wrapper">
+        <a id="rueda"><img alt="salsa rueda" src="images/salsa_rueda.jpg"></a>
+        <div class="text-wrapper">
+            <h2>Salsa Rueda</h2>
+            <p>Salsa Rueda is a group dance where pairs of leaders and followers dance together in a rueda, or wheel. A
+                designated caller (usually in the rueda itself) calls moves that dancers perform simultaneously,
+                producing beautiful, synchronized patterns. But make no mistake--this is still partner dancing, and many
+                of the moves learned in salsa rueda can be transferred to other dances like Swing and Nightclub
+                Two-Step!</p>
+		<p>You definitely need to take a class, first, as a leader, as the dance is led by a caller who calls out the 
+                name of the next step to do. If you don't know the names, you can't do the dance. Following this just
+                requires good Salsa following skills.</p>
+
+                <p>Salsa Rueda is based on Cuban-style salsa, where salsa originated! It has since evolved in many other
+                dialects of salsa, like LA style (on 1) or New York style (on 2). Unlike other forms of salsa dance
+                commonly danced in the US, Cuban-style does not focus on a single "slot" and instead uses a "circular"
+                space around the dancers, resulting in patterns that are markedly different from slot-based dances.</p>
+            <p><a href="https://www.youtube.com/watch?v=5mVAModFVJc">Video</a></p>
+            <p><a href="https://www.salsavida.com/salsa-dance-terms/salsa-rueda/">Writeup </a>
+            </p>
+
+        </div>
+    </div>
+    <div class="image-wrapper">
+        <a id="tokyo"><img alt="tokyo polka" src="images/tokyo_bright.jpg"></a>
+        <div class="text-wrapper">
+            <h2>Tokyo Polka</h2>
+            <p>While it is totally fine to jump in and fake it, this is a bit too hard to encourage newcomers to
+                come off the wall and fake it. That works fine for experienced dancers.</p>
+            <p><a href="https://www.youtube.com/watch?v=D3QQPpiPgTM">Video</a></p>
+            <p><a href="http://socialdance.stanford.edu/Syllabi/Tokyo_Polka.pdf">Writeup </a></p>
+            <p>Teaching Note: this takes about 20 minutes to teach to newcomers, IIRC.</p>
+        </div>
+    </div>
+</div>
+<hr>
+Copyright &copy; 2001-2024 Scott Gamble
+
+</body>
+</html>

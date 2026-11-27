@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-39QQYC7FTH"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-39QQYC7FTH');
+</script>
+
+<title>Friday Night Waltz Gallery</title>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+
+<link rel = "stylesheet"
+   type = "text/css"
+   href = "fnw.css" >
+<link rel="stylesheet" href="video-thumbnails.css">
+   
+
+</head>
+
+<body>
+  <!--#include file="top_nav_bar.shtml" -->
+<main id="main">
+<div>
+
+	
+<br>
+<a class="video-link" href="https://www.youtube.com/watch?v=SBs-VsiUFIw">
+  <img src="https://i.ytimg.com/vi/SBs-VsiUFIw/mqdefault.jpg" width="320" height="180" loading="lazy" alt="Watch Cross Step Waltz Mixer on YouTube">
+  <span class="video-title" aria-hidden="true">Cross-Step Waltz Mixer</span>
+</a>
+<a class="video-link" href="https://www.youtube.com/watch?v=H_P1tOhgHHE">
+  <img src="https://i.ytimg.com/vi/H_P1tOhgHHE/mqdefault.jpg" width="320" height="180" loading="lazy" alt="Watch Bohemian National Polka, at Friday Night Waltz, Palo Alto, CA, Sept 2009 on YouTube">
+  <span class="video-title" aria-hidden="true">Bohemian National Polka</span>
+</a>
+<a class="video-link" href="https://www.youtube.com/watch?v=4JcofrSpIQM">
+  <img src="https://i.ytimg.com/vi/4JcofrSpIQM/mqdefault.jpg" width="320" height="180" loading="lazy" alt="Watch Tokyo Polka Line Dance on YouTube">
+  <span class="video-title" aria-hidden="true">Tokyo Polka</span>
+</a>
+<a class="video-link" href="https://www.youtube.com/watch?v=6aXcOgwMTYU">
+  <img src="https://i.ytimg.com/vi/6aXcOgwMTYU/mqdefault.jpg" width="320" height="180" loading="lazy" alt="Watch Friday Night Waltz FNW 03/20/09 on YouTube">
+  <span class="video-title" aria-hidden="true">Friday Night Waltz, March 2009</span>
+</a>
+<a class="video-link" href="https://www.youtube.com/watch?v=t-UQUwO9UrE">
+  <img src="https://i.ytimg.com/vi/t-UQUwO9UrE/mqdefault.jpg" width="320" height="180" loading="lazy" alt="Watch &#x27;t Smidje at Friday Night Waltz on YouTube">
+  <span class="video-title" aria-hidden="true">'t Smidje</span>
+</a>
+<a class="video-link" href="https://www.youtube.com/watch?v=DyEngFrUiP4">
+  <img src="https://i.ytimg.com/vi/DyEngFrUiP4/mqdefault.jpg" width="320" height="180" loading="lazy" alt="Watch PBJ Danceoff - Friday Night Waltz June 3, 2011 on YouTube">
+  <span class="video-title" aria-hidden="true">PBJ Dance-Off</span>
+</a>
+<a class="video-link" href="https://www.youtube.com/watch?v=Wutg3zIgyBc">
+  <img src="https://i.ytimg.com/vi/Wutg3zIgyBc/mqdefault.jpg" width="320" height="180" loading="lazy" alt="Watch Decadance perform Kissed A Girl at Friday Night Waltz on YouTube">
+  <span class="video-title" aria-hidden="true">Kissed a Girl</span>
+</a>
+<a class="video-link" href="https://www.youtube.com/watch?v=Mh3ehn2Slic">
+  <img src="https://i.ytimg.com/vi/Mh3ehn2Slic/mqdefault.jpg" width="320" height="180" loading="lazy" alt="Watch Too Much Mustard - Friday Night Waltz Workshop Performance on YouTube">
+  <span class="video-title" aria-hidden="true">Too Much Mustard</span>
+</a>
+<a class="video-link" href="https://www.youtube.com/watch?v=JtXwCkB80oI">
+  <img src="https://i.ytimg.com/vi/JtXwCkB80oI/mqdefault.jpg" width="320" height="180" loading="lazy" alt="Watch Kerry Polka at Friday Night Waltz (2012 Jan 20) on YouTube">
+  <span class="video-title" aria-hidden="true">Kerry Polka</span>
+</a>
+<a class="video-link" href="https://www.youtube.com/watch?v=RJ3OqTvtqWQ">
+  <img src="https://i.ytimg.com/vi/RJ3OqTvtqWQ/mqdefault.jpg" width="320" height="180" loading="lazy" alt="Watch Cross Step Waltz Mixer, at Friday Night Waltz, Palo Alto, California on YouTube">
+  <span class="video-title" aria-hidden="true">Cross-Step Mixer at FNW</span>
+</a>
+<a class="video-link" href="https://www.youtube.com/watch?v=aPlKjKiq-x4">
+  <img src="https://i.ytimg.com/vi/aPlKjKiq-x4/mqdefault.jpg" width="320" height="180" loading="lazy" alt="Watch Viennese Waltz to Erasure at Friday Night Waltz (2012 Jan 20) on YouTube">
+  <span class="video-title" aria-hidden="true">Viennese Waltz to Erasure</span>
+</a>
+<a class="video-link" href="https://www.youtube.com/watch?v=a5CHDe64z5Y">
+  <img src="https://i.ytimg.com/vi/a5CHDe64z5Y/mqdefault.jpg" width="320" height="180" loading="lazy" alt="Watch Peanut Butter Jellytime at Friday Night Waltz 9-9-11 on YouTube">
+  <span class="video-title" aria-hidden="true">Peanut Butter Jellytime</span>
+</a>
+<a class="video-link" href="https://www.youtube.com/watch?v=Baw193iOZlA">
+  <img src="https://i.ytimg.com/vi/Baw193iOZlA/mqdefault.jpg" width="320" height="180" loading="lazy" alt="Watch decadanse Libre - PBJ at Friday Night Waltz April 1, 2011 (wide angle view) on YouTube">
+  <span class="video-title" aria-hidden="true">PBJ with Decadanse Libre</span>
+</a>
+<a class="video-link" href="https://www.youtube.com/watch?v=_S9fb02Vi-c">
+  <img src="https://i.ytimg.com/vi/_S9fb02Vi-c/mqdefault.jpg" width="320" height="180" loading="lazy" alt="Watch Bus Stop at Friday Night Waltz on YouTube">
+  <span class="video-title" aria-hidden="true">Bus Stop</span>
+</a>
+<a class="video-link" href="https://www.youtube.com/watch?v=j_Qy6u2Qh9I">
+  <img src="https://i.ytimg.com/vi/j_Qy6u2Qh9I/mqdefault.jpg" width="320" height="180" loading="lazy" alt="Watch Decadance - Singin in the Rain - Friday Night Waltz April 1, 2011 on YouTube">
+  <span class="video-title" aria-hidden="true">Singin' in the Rain</span>
+</a>
+<a class="video-link" href="https://www.youtube.com/watch?v=RJ3OqTvtqWQ">
+  <img src="https://i.ytimg.com/vi/RJ3OqTvtqWQ/mqdefault.jpg" width="320" height="180" loading="lazy" alt="Watch Cross Step Waltz Mixer, at Friday Night Waltz, Palo Alto, California on YouTube">
+  <span class="video-title" aria-hidden="true">Cross-Step Mixer at FNW</span>
+</a>
+<a class="video-link" href="https://www.youtube.com/watch?v=CtgRV9YlcGo">
+  <img src="https://i.ytimg.com/vi/CtgRV9YlcGo/mqdefault.jpg" width="320" height="180" loading="lazy" alt="Watch Baguette Quartette playing &quot;Under Paris Skies&quot; at Friday Night Waltz - 7-13-12 on YouTube">
+  <span class="video-title" aria-hidden="true">Under Paris Skies</span>
+</a>
+     
+</div> 
+ 
+</main>
+
+</body>
+</html>

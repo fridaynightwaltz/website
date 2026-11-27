@@ -1,0 +1,414 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+
+<title>Friday Night Waltz</title>
+<link rel = "stylesheet"
+   type = "text/css"
+   href = "fnw.css">
+<link rel="stylesheet" href="video-thumbnails.css">
+
+<style>
+#navbar { margin-bottom: 8px; }
+</style>
+</head>
+<body>
+<!--#include file="top_nav_bar.shtml" -->
+<!--#include file="index_video.old.shtml" -->
+<section id="main">
+  <h1 class="page-title">Friday Night Waltz</h1>
+  <div class="event-card">
+    Friday Night Waltz has mostly waltzes in the dances and classes, along with polka, tango, swing, salsa, line
+    dances and mixers.
+    People come from all over the Bay Area.
+    People are friendly. The atmosphere is warm and welcoming.
+    Partners are not needed. We rotate rapidly in classes.
+    Casual comfortable attire. All ages. To get on our email list, send a request to:<a href="mailto:info@FridayNightWaltz.com">&nbsp;info@FridayNightWaltz.com</a> or find us on <a href="https://www.facebook.com/groups/FridayNightWaltz/about/">Facebook</a>.</div>
+<br>
+<article class="event-card" id="2026-11-27">
+<h2>11.27.2026 Closed for Thanksgiving</h2>
+</article>
+<article class="event-card" id="2026-12-04">
+<h2>12.04.2026 Sharon and Jordan are teaching tonight!</h2>
+<div class="teacher-entry">
+  <img class="teacher-pic" src="images/sharon_and_jordan_200.jpg" alt="Sharon and Jordan" width="200">
+  <div class="teacher-content">
+    <p>Sharon and Jordan have been practicing and teaching social dance for the better part of a decade. They primarily focus on Waltz, Swing, Blues, and Fusion. Social dance is all about connection and enjoyment and they strive to prove true their motto that not only can anyone dance, but we can all have a great time doing it.</p>
+  </div>
+</div>
+
+<h3>7:15 &ndash; 8:00 pm Class I: TBD</h3>
+
+<h3>8:10 &ndash; 9:00 pm Class II: TBD</h3>
+
+<h3>9:00 &ndash; 11:45 pm John Ruzicka is DJing tonight.</h3>
+<div class="teacher-entry">
+  <img class="teacher-pic" src="images/john_ruzicka.jpg" alt="John Ruzicka" width="200">
+  <div class="teacher-content">
+    <p>John Ruzicka has been engaging in some form of dance for over 20 years, before finally coming to first PEERS and then FNW in 2024. He quickly became hooked on the social dance scene and is frequently found at FNW helping newer dancers learn the basics of his favorite dances, when he's not indulging in his flair for the dramatic in them.</p>
+  </div>
+</div>
+
+  <!--#include file="include/extra.htm" -->
+</article>
+<article class="event-card" id="2026-12-11">
+<h2>12.11.2026 Richard Powers Holiday Ball</h2>
+<div class="teacher-entry">
+  <img class="teacher-pic" src="images/richardpowershead.jpg" alt="Richard Powers" width="200">
+  <div class="teacher-content">
+Richard Powers is one of the world's foremost experts in American social dance, noted for his choreographies for dozens of stage productions
+    and films, and his workshops around the world. Richard has taught dance in Paris, London, Rome, Venice, Spoleto, Prague, Vienna, Geneva, Seville, Edinburgh,
+    St. Petersburg, Krakow, Moscow, Kirov, Kyoto and Tokyo, including 22 workshops in Russia, 29 in France, and 28 in Japan. He has been researching and
+    reconstructing historic social dances for almost fifty years, and is currently a full-time instructor at Stanford's Dance Division. Selected
+    by the Centennial Issue of Stanford Magazine as one of Stanford University's most notable graduates of its first century, Richard was also
+    awarded the Lloyd W. Dinkelspiel Award for distinctive and exceptional contributions to education at Stanford University.</p>  </div>
+</div>
+
+<h3>7:15 &ndash; 8:00 pm Class I: Cross-step Mixer Variations</h3>
+  <img class="teacher-pic" src="images/CrossStepMixerFnwRichard small.jpg" alt="Richard Powers DJing" width="200">
+<h3>8:10 &ndash; 9:00 pm Class II: TBD</h3>
+
+<h3>9:00 &ndash; 11:45 pm Richard Powers</a> is DJing tonight.</h3>
+<div class="teacher-entry">
+  <img class="teacher-pic" src="images/RichardPowers.jpg" alt="Richard Powers DJing" width="200">
+  <div class="teacher-content">
+  </div>
+</div>
+
+  <!--#include file="include/extra.htm" -->
+</article>
+
+<article class="event-card" id="2026-12-18">
+<h2>12.18.2026 The Anastasia Waltz</h2>
+<p>Warm up your December learning these snowy waltz dances.
+Celebrate our winter holidays with dances from the frozen hinterlands of Norway and Russia.</p>
+
+    <p>Peggy is a longtime Friday Night Waltz dancer and teacher. Peggy is the founder of Santa Cruz Waltz & Swing, and has taught Waltz, Swing and Ballroom dancing since 2010 in Santa Cruz and in India, Uganda, China, Korea and Japan.</p>
+
+<div class="teacher-entry">
+  <img class="teacher-pic" src="images/peggy_200.jpg" alt="Peggy Pollard" width="200">
+  <div class="teacher-content">
+<h3>7:15 &ndash; 8:00 pm Class I: Oslo Waltz Mixer</h3> 
+The world’s most popular rotary waltz mixer, perfect for fending off winter chill inside your alpine cabin in the Norwegian Fjords, near my ancestral home.
+ 
+<h3>8:00 &ndash; 9:00 pm Class II: The Anastasia Waltz Class</h3>
+<p>The Anastasia Waltz is a choreography based on the song “Once Upon a December” from the animated movie Anastasia, during which ghosts of the imperial family danced so delightfully in their magnificent palace ballrooms that they floated heavenward into the ceiling.</p>
+  </div>
+</div>
+
+
+<h3>9:00 - 11:45 pm John Bauer is DJing tonight.</h3>
+<div class="teacher-entry">
+  <img class="teacher-pic" src="images/john%20bauer_200.jpg" alt="John Bauer" width="200">
+  <div class="teacher-content">
+    <p>John Bauer has been at Friday Night Waltz since the very beginning. When he's not dancing, John enjoys Dance Dance Revolution, working at Stanford NLP, and driving his kids to the rink.</p>
+  </div>
+</div>
+
+  <!--#include file="include/extra.htm" -->
+</article>
+<article class="event-card" id="2026-12-25">
+<h2>12.25.2026 Closed for Christmas</h2>
+
+</article>
+<article class="event-card" id="2027-01-01">
+<h2>01.01.2027 Closed for New Year's Day</h2>
+</article>
+
+<article class="event-card" id="2027-01-08">
+<h2>01.08.2027 Richard Powers Beginning Waltz </h2>
+  <!--#include file="include/times.htm" -->
+<!--#include file="include/extra.htm" -->
+</article>
+<article class="event-card" id="2027-01-15">
+<h2>01.15.2027 TBD</h2>
+
+<div class="teacher-entry">
+  <img class="teacher-pic" src="images/Missing_photo.svg.png" alt="Not yet scheduled" width="200">
+  <div class="teacher-content">
+<h3>7:15 &ndash; 8:00 pm Class I: 
+<h3>8:00 &ndash; 9:00 pm Class II: 
+  </div>
+</div>
+
+
+<h3>9:00 - 11:45 pm Lucas Garron is DJing tonight.</h3>
+<div class="teacher-entry">
+  <img class="teacher-pic" src="images/lucas_200.jpg" alt="Lucas Garron" width="200">
+  <div class="teacher-content">
+    <p>Lucas Garron has been a popular DJ for Friday Night Waltz for many years. Lucas has a vast library of waltz and polka music. Lucas is on the Stanford Viennese Ball Welcoming Dance committee.</p>
+  </div>
+</div>
+   
+  <!--#include file="include/extra.htm" -->
+</article>
+<article class="event-card" id="2027-01-22">
+<h2>01.22.2027 </h2>
+  <!--#include file="include/times.htm" -->
+  <!--#include file="include/extra.htm" -->
+</article>
+<article class="event-card" id="2027-01-29">
+<h2>01.29.2027 Richard Powers Beginning Cross-Step Waltz </h2>
+  <!--#include file="include/times.htm" -->
+  <!--#include file="include/extra.htm" -->
+</article>
+<article class="event-card" id="2027-02-05">
+<h2>02.05.2027 </h2>
+  <!--#include file="include/times.htm" -->
+  <!--#include file="include/extra.htm" -->
+</article>
+<article class="event-card" id="2027-02-12">
+<h2>02.12.2027 Richard Powers Romany Polka </h2>
+  <!--#include file="include/times.htm" -->
+  <!--#include file="include/extra.htm" -->
+</article>
+<article class="event-card" id="2027-02-19">
+<h2>02.19.2027 </h2>
+  <!--#include file="include/times.htm" -->
+  <!--#include file="include/extra.htm" -->
+</article>
+<article class="event-card" id="2027-02-26">
+<h2>02.26.2027 </h2>
+  <!--#include file="include/times.htm" -->
+  <!--#include file="include/extra.htm" -->
+</article>
+<article class="event-card" id="2027-03-05">
+<h2>03.05.2027 Richard Powers Movie Music Night </h2>
+  <!--#include file="include/times.htm" -->
+  <!--#include file="include/extra.htm" -->
+</article>
+<article class="event-card" id="2027-03-12">
+<h2>03.12.2027 </h2>
+  <!--#include file="include/times.htm" -->
+  <!--#include file="include/extra.htm" -->
+</article>
+<article class="event-card" id="2027-03-19">
+<h2>03.19.2027 Disney Night!</h2>
+
+    <p>Peggy is a longtime Friday Night Waltz dancer and teacher. Peggy is the founder of Santa Cruz Waltz & Swing, and has taught Waltz, Swing and Ballroom dancing since 2010 in Santa Cruz and in India, Uganda, China, Korea and Japan.</p>
+
+<div class="teacher-entry">
+  <img class="teacher-pic" src="images/peggy_200.jpg" alt="Peggy Pollard" width="200">
+  <div class="teacher-content">
+<h3>7:15 &ndash; 8:00 pm Class I: </h3> 
+ 
+<h3>8:00 &ndash; 9:00 pm Class II: </h3>
+  </div>
+</div>
+
+
+<h3>9:00 - 11:45 pm Jason Anderson is DJing tonight.</h3>
+<div class="teacher-entry">
+  <img class="teacher-pic" src="images/jason_200.jpg" alt="Jason Anderson" width="200">
+  <div class="teacher-content">
+    <p>Jason is one of the most popular DJs at Friday Night Waltz. He is responsible for several of our most popular theme nights, like tonight. He also is an excellent dancer, performing with The Academy of Danse Libre.</p>
+  </div>
+</div>
+
+  <!--#include file="include/extra.htm" -->
+</article>
+<article class="event-card" id="2027-03-26">
+<h2>03.26.2027 </h2>
+  <!--#include file="include/times.htm" -->
+  <!--#include file="include/extra.htm" -->
+</article>
+<article class="event-card" id="2027-04-02">
+<h2>04.02.2027 Richard Powers Odd Ball music night </h2>
+  <!--#include file="include/times.htm" -->
+  <!--#include file="include/extra.htm" -->
+</article>
+<article class="event-card" id="2027-04-09">
+<h2>04.09.2027 </h2>
+  <!--#include file="include/times.htm" -->
+  <!--#include file="include/extra.htm" -->
+</article>
+<article class="event-card" id="2027-04-16">
+<h2>04.16.2027 </h2>
+  <!--#include file="include/times.htm" -->
+  <!--#include file="include/extra.htm" -->
+</article>
+<article class="event-card" id="2027-04-23">
+<h2>04.23.2027 Richard Powers Anime and Fantasy music </h2>
+  <!--#include file="include/times.htm" -->
+  <!--#include file="include/extra.htm" -->
+</article>
+<article class="event-card" id="2027-04-30">
+<h2>04.30.2027 </h2>
+  <!--#include file="include/times.htm" -->
+  <!--#include file="include/extra.htm" -->
+</article>
+<article class="event-card" id="2027-05-07">
+<h2>05.07.2027 </h2>
+  <!--#include file="include/times.htm" -->
+  <!--#include file="include/extra.htm" -->
+</article>
+<article class="event-card" id="2027-05-14">
+<h2>05.14.2027 </h2>
+  <!--#include file="include/times.htm" -->
+  <!--#include file="include/extra.htm" -->
+</article>
+<article class="event-card" id="2027-05-21">
+<h2>05.21.2027 </h2>
+  <!--#include file="include/times.htm" -->
+  <!--#include file="include/extra.htm" -->
+</article>
+<article class="event-card" id="2027-05-28">
+<h2>05.28.2027 </h2>
+  <!--#include file="include/times.htm" -->
+  <!--#include file="include/extra.htm" -->
+</article>
+<article class="event-card" id="2027-06-04">
+<h2>06.04.2027 </h2>
+  <!--#include file="include/times.htm" -->
+  <!--#include file="include/extra.htm" -->
+</article>
+<article class="event-card" id="2027-06-11">
+<h2>06.11.2027 </h2>
+  <!--#include file="include/times.htm" -->
+  <!--#include file="include/extra.htm" -->
+</article>
+<article class="event-card" id="2027-06-18">
+<h2>06.18.2027 </h2>
+  <!--#include file="include/times.htm" -->
+  <!--#include file="include/extra.htm" -->
+</article>
+<article class="event-card" id="2027-06-25">
+<h2>06.25.2027 </h2>
+  <!--#include file="include/times.htm" -->
+  <!--#include file="include/extra.htm" -->
+</article>
+<article class="event-card" id="2027-07-02">
+<h2>07.02.2027 </h2>
+  <!--#include file="include/times.htm" -->
+  <!--#include file="include/extra.htm" -->
+</article>
+<article class="event-card" id="2027-07-09">
+<h2>07.09.2027 </h2>
+  <!--#include file="include/times.htm" -->
+  <!--#include file="include/extra.htm" -->
+</article>
+<article class="event-card" id="2027-07-16">
+<h2>07.16.2027 Bastille Day Waltz Ball </h2>
+  <!--#include file="include/times.htm" -->
+  <!--#include file="include/extra.htm" -->
+</article>
+<article class="event-card" id="2027-07-23">
+<h2>07.23.2027 </h2>
+  <!--#include file="include/times.htm" -->
+  <!--#include file="include/extra.htm" -->
+</article>
+<article class="event-card" id="2027-07-30">
+<h2>07.30.2027 </h2>
+  <!--#include file="include/times.htm" -->
+  <!--#include file="include/extra.htm" -->
+</article>
+<article class="event-card" id="2027-08-06">
+<h2>08.06.2027 </h2>
+  <!--#include file="include/times.htm" -->
+  <!--#include file="include/extra.htm" -->
+</article>
+<article class="event-card" id="2027-08-13">
+<h2>08.13.2027 Friday the 13th Theme Night (possible)</h2>
+  <!--#include file="include/times.htm" -->
+  <!--#include file="include/extra.htm" -->
+</article>
+<article class="event-card" id="2027-08-20">
+<h2>08.20.2027 </h2>
+  <!--#include file="include/times.htm" -->
+  <!--#include file="include/extra.htm" -->
+</article>
+<article class="event-card" id="2027-08-27">
+<h2>08.27.2027 </h2>
+  <!--#include file="include/times.htm" -->
+  <!--#include file="include/extra.htm" -->
+</article>
+<article class="event-card" id="2027-09-03">
+<h2>09.03.2027 </h2>
+  <!--#include file="include/times.htm" -->
+  <!--#include file="include/extra.htm" -->
+</article>
+<article class="event-card" id="2027-09-10">
+<h2>09.10.2027 </h2>
+  <!--#include file="include/times.htm" -->
+  <!--#include file="include/extra.htm" -->
+</article>
+<article class="event-card" id="2027-09-17">
+<h2>09.17.2027 </h2>
+  <!--#include file="include/times.htm" -->
+  <!--#include file="include/extra.htm" -->
+</article>
+<article class="event-card" id="2027-09-24">
+<h2>09.24.2027 </h2>
+  <!--#include file="include/times.htm" -->
+  <!--#include file="include/extra.htm" -->
+</article>
+<article class="event-card" id="2027-10-01">
+<h2>10.01.2027 </h2>
+  <!--#include file="include/times.htm" -->
+  <!--#include file="include/extra.htm" -->
+</article>
+<article class="event-card" id="2027-10-08">
+<h2>10.08.2027 </h2>
+  <!--#include file="include/times.htm" -->
+  <!--#include file="include/extra.htm" -->
+</article>
+<article class="event-card" id="2027-10-15">
+<h2>10.15.2027 </h2>
+  <!--#include file="include/times.htm" -->
+  <!--#include file="include/extra.htm" -->
+</article>
+<article class="event-card" id="2027-10-22">
+<h2>10.22.2027 </h2>
+  <!--#include file="include/times.htm" -->
+  <!--#include file="include/extra.htm" -->
+</article>
+<article class="event-card" id="2027-10-29">
+<h2>10.29.2027 </h2>
+  <!--#include file="include/times.htm" -->
+  <!--#include file="include/extra.htm" -->
+</article>
+<article class="event-card" id="2027-11-05">
+<h2>11.05.2027 </h2>
+  <!--#include file="include/times.htm" -->
+  <!--#include file="include/extra.htm" -->
+</article>
+<article class="event-card" id="2027-11-12">
+<h2>11.12.2027 </h2>
+  <!--#include file="include/times.htm" -->
+  <!--#include file="include/extra.htm" -->
+</article>
+<article class="event-card" id="2027-11-19">
+<h2>11.19.2027 </h2>
+  <!--#include file="include/times.htm" -->
+  <!--#include file="include/extra.htm" -->
+</article>
+<article class="event-card" id="2027-11-26">
+<h2>11.26.2027 Closed Thanksgiving </h2>
+</article>
+<article class="event-card" id="2027-12-03">
+<h2>12.03.2027 </h2>
+  <!--#include file="include/times.htm" -->
+  <!--#include file="include/extra.htm" -->
+</article>
+<article class="event-card" id="2027-12-10">
+<h2>12.10.2027 </h2>
+  <!--#include file="include/times.htm" -->
+  <!--#include file="include/extra.htm" -->
+</article>
+<article class="event-card" id="2027-12-17">
+<h2>12.17.2027 </h2>
+  <!--#include file="include/times.htm" -->
+  <!--#include file="include/extra.htm" -->
+</article>
+<article class="event-card" id="2027-12-24">
+<h2>12.24.2027 closed </h2>
+</article>
+<article class="event-card" id="2027-12-31">
+<h2>12.31.2027 Closed </h2>
+</article>
+<p>Copyright 2001-2027 <span style="color:red">Scott Gamble</span></p>
+<p>-----------------</p>
+</section>
+</body>
+</html>

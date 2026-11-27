@@ -1,0 +1,53 @@
+body {
+	/*font-family: Verdana, Geneva, sans-serif;*/
+}
+
+.dance_list {
+    margin-left:3em;
+	margin-right:3em;
+}
+
+.dance_list hr {
+        background-color:blue;
+        align:center;
+        margin-top:1em;
+        clear: left;
+}
+
+.dance_list h2 {
+	color:black;
+}
+
+
+.image-wrapper {
+  overflow: auto; /* Clear the float */
+}
+
+img {
+  float: left; /* Float the image to the left */
+  margin-right: 2em; /* Add some margin to separate the image and text */
+  width:200px;
+}
+
+.text-wrapper {
+  overflow: hidden; /* Clear the float */
+}
+
+/*
+
+ul {
+  all: initial; !* Resets all properties to their initial default values *!
+  !* Other styles *!
+}
+
+li.sli {
+  all: initial; !* Resets all properties to their initial default values *!
+    float: none;
+  !* Other styles *!
+}
+
+#steps_in_sir_roger li.sli:first-child {
+  clear: both;
+}
+*/
+

@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-39QQYC7FTH"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-39QQYC7FTH');
+</script>
+
+<title>Friday Night Waltz FAQ</title>
+
+<link rel = "stylesheet"
+   type = "text/css"
+   href = "fnw.css" >
+
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+<style>
+.faq-card {
+  display: flow-root;
+  background: #fff;
+  border-radius: 8px;
+  box-shadow: var(--card-shadow);
+  padding: 1rem;
+  margin: 1rem 0;
+}
+#overview > h1 { font-size: 1.5em; margin: 0 0 0.83em; }
+.faq-card iframe { border: 0; }
+.faq-card > summary { cursor: pointer; }
+.faq-card > summary > h2 { display: inline; margin: 0; }
+.faq-card[open] > summary { margin-bottom: 1rem; }
+.theme-nights {
+  margin: 1.5rem 0 0;
+  line-height: 1.6;
+}
+.theme-nights > div + div {
+  border-top: 1px solid #e5dfe9;
+  margin-top: 1rem;
+  padding-top: 1rem;
+}
+.theme-nights dt {
+  color: #5a3e85;
+  font-weight: bold;
+}
+.theme-nights dd {
+  margin: 0.25rem 0 0;
+  max-width: 75ch;
+}
+</style>
+
+</head>
+<body>
+<div>
+  <!--#include file="top_nav_bar.shtml" -->
+<main id="main">
+<header class="faq-card" id="overview">
+    <h1>Friday Night Waltz - Frequently Asked Questions</h1>
+<p>Friday Night Waltz has mostly Waltzes in the dances and classes, along   with Polka, One Step, Tango, Swing, and Cha Cha, in addition to line dances, waltz and polka mixers, and specialty choreographed dances like Congress of Vienna, and Bohemian National Polka.</p>
+<p>People are friendly, and the atmosphere is warm and welcoming. Partners are not needed as we rotate rapidly in classes. Wear casual comfortable attire. All ages are welcome.</p>
+<p>People come from San Francisco, Berkeley, San Jose, Santa Cruz, Santa   Rosa, and Oakland.
+  
+  
+      </header>
+      <details class="faq-card" id="contact">
+
+    
+      <summary><h2>How do I contact Friday Night Waltz?</h2></summary>
+      <p><a href="mailto:info@FridayNightWaltz.com">info@FridayNightWaltz.com</a>
+     </details>
+     <details class="faq-card" id="location">
+	  <summary><h2>Where is  <span id="FUMC">Friday Night Waltz</span>?  </h2></summary>
+	  <p>Friday Night Waltz is held at First United Methodist Church, one block from University Avenue and Middlefield Road</p>
+	  <p>625 Hamilton Avenue<br>Palo Alto, CA 94301</p>
+	  <p><img src="images/FUMC%20frontage.jpg" alt="fumc" >   </p>
+	  <br>
+      <iframe src="http://maps.google.com/maps?client=safari&amp;q=625+Hamilton+Ave.,+Palo+Alto,+CA+94301&amp;ie=UTF8&amp;oe=UTF-8&amp;ll=37.459666,-122.152433&amp;spn=0.010732,0.012853&amp;z=14&amp;iwloc=addr&amp;output=embed&amp;s=AARTsJqB4kFN4pFl8SZ7m0IcvdzLyPQXhA" width="425" height="350" class="style80"></iframe>
+<p><a href="http://maps.google.com/maps?client=safari&amp;q=625+Hamilton+Ave.,+Palo+Alto,+CA+94301&amp;ie=UTF8&amp;oe=UTF-8&amp;ll=37.459666,-122.152433&amp;spn=0.010732,0.012853&amp;z=14&amp;iwloc=addr&amp;source=embed" target="_blank" class="c2"><br>
+        View Larger <br>
+  <br>
+        </a>
+
+        The Palo Alto <a href="http://www.caltrain.com/" target="_blank">CalTrain</a> station is .7 miles from the Church.<br>
+        <br>
+
+</details>
+<details class="faq-card" id="parking">
+	<summary><h2>Where can I park?</h2></summary>
+	<p>There is limited parking on city streets right near the dance.</p>
+	<p>It's ok to park in the unmarked spaces in the lot behind the church. If you park there, you'll have to walk around to the front <img src="images/OliverQueen.svg" alt="(green arrow on the map below)" style="width: 1em; height: auto;">. The back doors are usually locked.</p>
+	<p>On a busy night you may want to park in the free city lot on Webster, half a block from the church.</p>
+  <p><br>
+    <img src="images/new_parking_map.png" alt="Parking map: the church lot is behind the church on Byron Street. The public lot is on Webster Street. A green arrow marks the entrance, and the lot across Hamilton Avenue is marked No Parking.">
+  </details>
+  <details class="faq-card" id="schedule">
+ <summary><h2>When is  Friday Night Waltz?</h2></summary>
+  <p>
+  Friday Night Waltz is on ... Fridays! We are usually open about 48 to 50 Fridays a year. Typically the owner of the hall, the First United Methodist Church uses the hall on some Friday nights during the year, preempting our dance. We always give ample notice that we are not using the hall on certain days.  Check the website or Facebook, before you head down, or join our mailing list. 
+  </details>
+  <details class="faq-card" id="evening-format">
+  <summary><h2>What is the format of the evening?</h2></summary>
+	<h3>Classes</h3>
+	We usually start with classes from 7:15pm to 9pm. This may be one long class, or two classes. Check the main page
+	for the night in question.
+	<h3>Dancing</h3> 
+	We dance from 9:00 to midnight. Typically, there are 45 to 50 dances 
+        in an evening. Dances are grouped into four sets, with a short break between them. All dances are listed on
+	the wall, so you can see what is coming up. 
+</details>
+
+<details class="faq-card" id="dance-styles">
+<summary><h2>What dances do you do?</h2></summary>
+About half the dances are waltzes, including several kinds of 
+        waltzes: <a href="http://socialdance.stanford.edu/syllabi/cross-step_waltz.htm">cross-step waltz</a>, <a
+ href="http://www.streetswing.com/histmain/z3waltz.htm">ballroom</a>, rotary, <a href="http://www.streetswing.com/histmain/z3vwaltz.htm">viennese</a>, <a href="http://www.streetswing.com/histmain/z3redow.htm">redowa</a>, 
+           hesitation. <br>
+        <br>
+           The rest of the dances are a mix of polkas, tangos, line dances, choreographed mixers, the choreographed waltzes, one-steps, <a
+ href="http://www.streetswing.com/histmain/z3lindy.htm">swing</a>, <a
+ href="http://www.centralhome.com/ballroomcountry/tango.htm">tango</a>, cha-cha, Zweifacher or <a
+ href="http://www.centralhome.com/ballroomcountry/salsa.htm">salsa</a>. The easier and slower dances are in the first half of the dance while faster and harder dances are in the second half. <br>
+        If you want
+        to get better at these dances, both <a href="http://www.joanwalton.com" class="style80">Joan Walton</a> and <a href="http://www.richardpowers.com/">Richard Powers</a> regularly have classes for all the dances we have at Friday Night Waltz.<br>
+      
+     </details>
+     <details class="faq-card" id="learning-the-dances">
+         <summary><h2>Isn't that a lot of dances?</h2></summary>
+<p>Yes, it is!</p>
+<p>But it's fun. Our evenings are structured so the more easily learned dances lead off the night, including
+the dances that were taught in the classes that night. Then as the night goes on, we get into the harder, faster, and choreographed dances. People are usually very willing to explain dances to newcomers. You'll pick them up, and the range of 
+dances keeps it interesting. Some people have been coming to FNW for years and years.</p>
+<p>See our <a href="dances.shtml">list of dances</a> for more details.</p>
+
+ 
+      </details>
+     <details class="faq-card" id="beginners">
+         <summary><h2>What if I don't know the first thing about waltz?</h2></summary>
+         <br>
+      Friday Night Waltz offers  newcomer and beginning waltz lessons beginning at 7:15 p.m. Many of the  people who regularly attend Friday Night Waltz are also quite happy to  answer any questions you might have. We all remember what it was like when we were just starting out.
+  
+      </details>
+      <details class="faq-card" id="dance-partners">
+      <summary><h2>What if I don't have a dance partner?      </h2></summary>
+            A dance partner isn't  necessary. Partners are rotated while in class, and ballroom dancing is  a venue where men and women are encouraged to ask each other to dance.<br>
+      
+     </details>
+     <details class="faq-card" id="attendance">
+	<summary><h2>How many people come to each dance? </h2></summary>
+        It varies. Between one hundred and two hundred people is typical.<br>
+        <br>
+		           
+     </details>
+     <details class="faq-card" id="attire">
+      <summary><h2>      What should I wear?</h2></summary>
+    <p>The dress is casual. People wear anything that is comfortable for an evening of energetic dancing. See one of the videos, if you really want to see what people wear.</p>
+<h3>Shoes</h3>
+<p>If you are wearing heels, keep them low. No spike heels; they are bad for floors and toes. You want something
+you can turn in, so you don't want things like basketball shoes that are designed to grip the floor. And avoid slick
+bottomed leather shoes, like you might wear with a tuxedo. Go for something middle-of-the-road in grip.</p>
+<p>Almost any kind of dance shoe will work: ballet flats, professional ballroom shoes, jazz sneakers, etc.</p>
+      
+     </details>
+     <details class="faq-card" id="other-questions">
+      <summary><h2 id="11" class="style218">I have  questions not answered on this list. Who do I contact?</h2></summary>
+  
+  
+      <p>Any questions that aren't answered in this FAQ can be emailed to <a href="mailto:info@worldware.com">info@fridaynightwaltz.com</a>
+      </details>
+<details class="faq-card" id="theme-dances">
+  <summary><h2>Theme dances</h2></summary>
+  <p>Many of our Fridays have themes. These may involve music, lessons, or attire, but you don't <em>have</em> to do anything. You are welcome to dress up to match the theme (in something you can dance in, of course!), but you don't have to.</p>
+  <dl class="theme-nights">
+    <div>
+      <dt>1980s dance music night</dt>
+      <dd>One of Richard Powers' favorite themes.</dd>
+    </div>
+    <div>
+      <dt>Anime and Game Music night</dt>
+      <dd>Richard Powers' vast collection of anime and game music. Classes in dances from anime and game. March or April.</dd>
+    </div>
+    <div>
+      <dt>April Fools dance</dt>
+      <dd>The silliest dance music imaginable. Week of April 1. We often have silly waltz or polka choreographies in the classes.</dd>
+    </div>
+    <div>
+    <div>
+      <dt>Asian Music Night</dt>
+      <dd>21st century Chinese, Korean and Japanese dance music.
+Why? Because so many Asian waltzes are exquisitely beautiful. And C-Pop, K-Pop and J-Pop songs are fun! Be transported to another realm through music.</dd>
+    </div>
+    <div>
+      <dt>Bastille Day Waltz Dance</dt>
+      <dd>Classes in sublime French dancing including valse musette, la java, and le one step. Wonderful French music including 1940s and 1950s French bistro music. A must Go! The week of July 14th, Bastille Day.</dd>
+    </div>
+    <div>
+      <dt>BRW Ball</dt>
+      <dd>A Valentine ball, the Black Red and White Ball from T-shirts to tuxedos. You are welcome to wear any combination of red, black and/or white from T-shirt to Tuxedos. Romantic Valentine music and classes. Around Valentine's Day.</dd>
+    </div>
+    <div>
+      <dt>Contra Waltz</dt>
+      <dd>This is an extremely popular dance mashup of contra dancing and social couples dances. <a href="http://www.bacds.org">Learn about contra dancing.</a> Two hours of introductory rotary waltz and one step. One hour of introductory contra dancing. Live band. Format is called contra dance, waltz, one step, repeat 8 times. Often a dance performance. Huge fun for all. The contra dancers benefit from experienced social couples dancers from Friday Night Waltz. The social couples dancers benefit from dancing with experienced contra dancers. Supported by the <a href="http://www.bacds.org">Bay Area Country Dance Society</a>, which holds 40+ monthly dances. Over 200 have attended all 6 previous Contra Waltzes. April or May.</dd>
+    </div>
+    <div>
+      <dt>Disco Night</dt>
+      <dd>Richard Powers' classes and music from the 1980s.</dd>
+    </div>
+    <div>
+      <dt>Disney Music Night</dt>
+      <dd>Memorable and joyful danceable Disney Music. Classes in dances from Disney live-action and animated movies. Disney costumes encouraged. Very popular!</dd>
+    </div>
+    <div>
+      <dt>FNW anniversary dance</dt>
+      <dd>Mid August. We invite all current and past FNW dancers. A fairly big crowd. We play all the most popular tunes from past years.</dd>
+    </div>
+    <div>
+      <dt>Friday the 13th Dance</dt>
+      <dd>Occasional spooky-themed night. There are usually one or two per year.</dd>
+    </div>
+    <div>
+      <dt>Halloween dance</dt>
+      <dd>Imaginative spooky and Halloween music. Often we teach Michael Jackson's Thriller choreography, as well as the Time Warp dance. Costumes encouraged. Last Friday in October</dd>
+    </div>
+    <div>
+      <dt>Ice Cream Social</dt>
+      <dd>Ice Cream and Dancing.</dd>
+    </div>
+    <div>
+      <dt>Movie Music night</dt>
+      <dd>Richard Powers teaches dances from movies and plays wonderful music from beloved and famous movies. Late February or early March. Very popular dance.</dd>
+    </div>
+    <div>
+      <dt>Rainbow Edition</dt>
+      <dd>Rainbow edition- Diversity in Dance</dd>
+    </div>
+    <div>
+      <dt>Romantic Music Night</dt>
+      <dd>Richard Powers' Romantic music night.</dd>
+    </div>
+    <div>
+      <dt>Stanford Reunion Ball</dt>
+      <dd>A chance to dance with all the Stanford Grads from across the years, old and new. Scheduled for when more people may be in town: <a href="https://alumni.stanford.edu/reunion/">Stanford Reunion</a></dd>
+    </div>
+    <div>
+      <dt>The Odd Ball</dt>
+      <dd>Richard Powers</dd>
+    </div>
+    <div>
+      <dt>Viennese Waltz Night</dt>
+      <dd>Classes and music for Viennese Waltz. November.</dd>
+    </div>
+    <div>
+      <dt>Winter Waltz Ball</dt>
+      <dd>A holiday live band ball. Elegant evening wear. Second Friday in December. Our holiday dance.</dd>
+    </div>
+    <div>
+      <dt>Proposed Themes</dt>
+      <dd>Gatsby Evening - Inspired by the Great Gatsby. Elegant evening wear.</dd>
+      <dd>Line Dances and Mixer Night - A whole night (well, mostly) of dances you can learn on the fly. Very beginner friendly.</dd>
+    </div>
+  </dl>
+</details>
+	Copyright &copy; 2001-2024 Scott Gamble 
+
+</main>
+</div>
+<script>
+function openLinkedQuestion() {
+  const target = document.getElementById(window.location.hash.slice(1));
+  const card = target && target.closest('details.faq-card');
+  if (card) {
+    card.open = true;
+    card.scrollIntoView();
+  }
+}
+window.addEventListener('hashchange', openLinkedQuestion);
+openLinkedQuestion();
+</script>
+</body>
+</html>
