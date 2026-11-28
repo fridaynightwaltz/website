@@ -15,7 +15,7 @@
 </head>
 <body>
 <!--#include file="top_nav_bar.shtml" -->
-<!--#include file="index_video.old.shtml" -->
+<!--#include file="video_header.html" -->
 <section id="main">
   <h1 class="page-title">Friday Night Waltz</h1>
   <div class="event-card">
