@@ -17,7 +17,6 @@
 <!--#include file="top_nav_bar.shtml" -->
 <!--#include file="video_header.html" -->
 <section id="main">
-  <h1 class="page-title">Friday Night Waltz</h1>
   <div class="event-card">
     Friday Night Waltz has mostly waltzes in the dances and classes, along with polka, tango, swing, salsa, line
     dances and mixers.
@@ -25,7 +24,6 @@
     People are friendly. The atmosphere is warm and welcoming.
     Partners are not needed. We rotate rapidly in classes.
     Casual comfortable attire. All ages. To get on our email list, send a request to:<a href="mailto:info@FridayNightWaltz.com">&nbsp;info@FridayNightWaltz.com</a> or find us on <a href="https://www.facebook.com/groups/FridayNightWaltz/about/">Facebook</a>.</div>
-<br>
 <article class="event-card" id="2026-12-04">
 <h2>
   <time class="event-date" datetime="2026-12-04">Friday, December 4, 2026</time>
