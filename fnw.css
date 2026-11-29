@@ -243,3 +243,11 @@ nav li.dropdown ul li a {
   display: block;
   margin-top: 0.35rem;
 }
+
+/* Use the full site name when the navigation has room for it. */
+nav .nav-home { white-space: nowrap; }
+nav .nav-home-full { display: none; }
+@media (min-width: 64rem) {
+  nav .nav-home-short { display: none; }
+  nav .nav-home-full { display: inline; }
+}

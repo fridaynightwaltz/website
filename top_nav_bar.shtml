@@ -1,7 +1,7 @@
 <div id="navbar" style="background-color: #333; width:100%">
 <nav>
 <ul>
-  <li style="padding:5px;"><a href="index.shtml">Home</a></li>
+  <li style="padding:5px;"><a class="nav-home" href="index.shtml" aria-label="Friday Night Waltz home"><span class="nav-home-short" aria-hidden="true">FNW</span><span class="nav-home-full" aria-hidden="true">Friday Night Waltz</span></a></li>
   <li style="padding:5px;"><a href="faq.shtml">FAQ</a></li>
   <li style="padding:5px;"><a href="people.shtml">People</a></li>
   <li style="padding:5px;"><a href="gallery.shtml">Gallery</a></li>
