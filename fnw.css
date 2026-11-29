@@ -248,6 +248,8 @@ nav li.dropdown ul li a {
 nav .nav-home { white-space: nowrap; }
 nav .nav-home-full { display: none; }
 @media (min-width: 64rem) {
+  /* Let spare space separate the site name from the navigation links. */
+  #navbar nav > ul > li:first-child { margin-inline-end: auto; }
   nav .nav-home-short { display: none; }
   nav .nav-home-full { display: inline; }
 }
