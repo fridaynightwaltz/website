@@ -27,7 +27,10 @@
     Casual comfortable attire. All ages. To get on our email list, send a request to:<a href="mailto:info@FridayNightWaltz.com">&nbsp;info@FridayNightWaltz.com</a> or find us on <a href="https://www.facebook.com/groups/FridayNightWaltz/about/">Facebook</a>.</div>
 <br>
 <article class="event-card" id="2026-12-04">
-<h2>12.04.2026 Sharon and Jordan are teaching tonight!</h2>
+<h2>
+  <time class="event-date" datetime="2026-12-04">Friday, December 4, 2026</time>
+  <span class="event-title">Waltz with Sharon and Jordan</span>
+</h2>
 <div class="teacher-entry">
   <img class="teacher-pic" src="images/sharon_and_jordan_200.jpg" alt="Sharon and Jordan" width="200">
   <div class="teacher-content">
@@ -50,7 +53,10 @@
   <!--#include file="include/extra.htm" -->
 </article>
 <article class="event-card" id="2026-12-11">
-<h2>12.11.2026 Richard Powers Holiday Ball</h2>
+<h2>
+  <time class="event-date" datetime="2026-12-11">Friday, December 11, 2026</time>
+  <span class="event-title">Richard Powers Holiday Ball</span>
+</h2>
 <div class="teacher-entry">
   <img class="teacher-pic" src="images/richardpowershead.jpg" alt="Richard Powers" width="200">
   <div class="teacher-content">
@@ -77,7 +83,10 @@ Richard Powers is one of the world's foremost experts in American social dance, 
 </article>
 
 <article class="event-card" id="2026-12-18">
-<h2>12.18.2026 The Anastasia Waltz</h2>
+<h2>
+  <time class="event-date" datetime="2026-12-18">Friday, December 18, 2026</time>
+  <span class="event-title">The Anastasia Waltz</span>
+</h2>
 <p>Warm up your December learning these snowy waltz dances.
 Celebrate our winter holidays with dances from the frozen hinterlands of Norway and Russia.</p>
 
@@ -106,20 +115,32 @@ The world’s most popular rotary waltz mixer, perfect for fending off winter ch
   <!--#include file="include/extra.htm" -->
 </article>
 <article class="event-card" id="2026-12-25">
-<h2>12.25.2026 Closed for Christmas</h2>
+<h2>
+  <time class="event-date" datetime="2026-12-25">Friday, December 25, 2026</time>
+  <span class="event-title">Closed for Christmas</span>
+</h2>
 
 </article>
 <article class="event-card" id="2027-01-01">
-<h2>01.01.2027 Closed for New Year's Day</h2>
+<h2>
+  <time class="event-date" datetime="2027-01-01">Friday, January 1, 2027</time>
+  <span class="event-title">Closed for New Year's Day</span>
+</h2>
 </article>
 
 <article class="event-card" id="2027-01-08">
-<h2>01.08.2027 Richard Powers Beginning Waltz </h2>
+<h2>
+  <time class="event-date" datetime="2027-01-08">Friday, January 8, 2027</time>
+  <span class="event-title">Richard Powers Beginning Waltz</span>
+</h2>
   <!--#include file="include/times.htm" -->
 <!--#include file="include/extra.htm" -->
 </article>
 <article class="event-card" id="2027-01-15">
-<h2>01.15.2027 TBD</h2>
+<h2>
+  <time class="event-date" datetime="2027-01-15">Friday, January 15, 2027</time>
+  <span class="event-title">TBD</span>
+</h2>
 
 <div class="teacher-entry">
   <img class="teacher-pic" src="images/Missing_photo.svg.png" alt="Not yet scheduled" width="200">
@@ -141,47 +162,69 @@ The world’s most popular rotary waltz mixer, perfect for fending off winter ch
   <!--#include file="include/extra.htm" -->
 </article>
 <article class="event-card" id="2027-01-22">
-<h2>01.22.2027 </h2>
+<h2>
+  <time class="event-date" datetime="2027-01-22">Friday, January 22, 2027</time>
+</h2>
   <!--#include file="include/times.htm" -->
   <!--#include file="include/extra.htm" -->
 </article>
 <article class="event-card" id="2027-01-29">
-<h2>01.29.2027 Richard Powers Beginning Cross-Step Waltz </h2>
+<h2>
+  <time class="event-date" datetime="2027-01-29">Friday, January 29, 2027</time>
+  <span class="event-title">Richard Powers Beginning Cross-Step Waltz</span>
+</h2>
   <!--#include file="include/times.htm" -->
   <!--#include file="include/extra.htm" -->
 </article>
 <article class="event-card" id="2027-02-05">
-<h2>02.05.2027 </h2>
+<h2>
+  <time class="event-date" datetime="2027-02-05">Friday, February 5, 2027</time>
+</h2>
   <!--#include file="include/times.htm" -->
   <!--#include file="include/extra.htm" -->
 </article>
 <article class="event-card" id="2027-02-12">
-<h2>02.12.2027 Richard Powers Romany Polka </h2>
+<h2>
+  <time class="event-date" datetime="2027-02-12">Friday, February 12, 2027</time>
+  <span class="event-title">Richard Powers Romany Polka</span>
+</h2>
   <!--#include file="include/times.htm" -->
   <!--#include file="include/extra.htm" -->
 </article>
 <article class="event-card" id="2027-02-19">
-<h2>02.19.2027 </h2>
+<h2>
+  <time class="event-date" datetime="2027-02-19">Friday, February 19, 2027</time>
+</h2>
   <!--#include file="include/times.htm" -->
   <!--#include file="include/extra.htm" -->
 </article>
 <article class="event-card" id="2027-02-26">
-<h2>02.26.2027 </h2>
+<h2>
+  <time class="event-date" datetime="2027-02-26">Friday, February 26, 2027</time>
+</h2>
   <!--#include file="include/times.htm" -->
   <!--#include file="include/extra.htm" -->
 </article>
 <article class="event-card" id="2027-03-05">
-<h2>03.05.2027 Richard Powers Movie Music Night </h2>
+<h2>
+  <time class="event-date" datetime="2027-03-05">Friday, March 5, 2027</time>
+  <span class="event-title">Richard Powers Movie Music Night</span>
+</h2>
   <!--#include file="include/times.htm" -->
   <!--#include file="include/extra.htm" -->
 </article>
 <article class="event-card" id="2027-03-12">
-<h2>03.12.2027 </h2>
+<h2>
+  <time class="event-date" datetime="2027-03-12">Friday, March 12, 2027</time>
+</h2>
   <!--#include file="include/times.htm" -->
   <!--#include file="include/extra.htm" -->
 </article>
 <article class="event-card" id="2027-03-19">
-<h2>03.19.2027 Disney Night!</h2>
+<h2>
+  <time class="event-date" datetime="2027-03-19">Friday, March 19, 2027</time>
+  <span class="event-title">Disney Night!</span>
+</h2>
 
     <p>Peggy is a longtime Friday Night Waltz dancer and teacher. Peggy is the founder of Santa Cruz Waltz & Swing, and has taught Waltz, Swing and Ballroom dancing since 2010 in Santa Cruz and in India, Uganda, China, Korea and Japan.</p>
 
@@ -206,203 +249,292 @@ The world’s most popular rotary waltz mixer, perfect for fending off winter ch
   <!--#include file="include/extra.htm" -->
 </article>
 <article class="event-card" id="2027-03-26">
-<h2>03.26.2027 </h2>
+<h2>
+  <time class="event-date" datetime="2027-03-26">Friday, March 26, 2027</time>
+</h2>
   <!--#include file="include/times.htm" -->
   <!--#include file="include/extra.htm" -->
 </article>
 <article class="event-card" id="2027-04-02">
-<h2>04.02.2027 Richard Powers Odd Ball music night </h2>
+<h2>
+  <time class="event-date" datetime="2027-04-02">Friday, April 2, 2027</time>
+  <span class="event-title">Richard Powers Odd Ball music night</span>
+</h2>
   <!--#include file="include/times.htm" -->
   <!--#include file="include/extra.htm" -->
 </article>
 <article class="event-card" id="2027-04-09">
-<h2>04.09.2027 </h2>
+<h2>
+  <time class="event-date" datetime="2027-04-09">Friday, April 9, 2027</time>
+</h2>
   <!--#include file="include/times.htm" -->
   <!--#include file="include/extra.htm" -->
 </article>
 <article class="event-card" id="2027-04-16">
-<h2>04.16.2027 </h2>
+<h2>
+  <time class="event-date" datetime="2027-04-16">Friday, April 16, 2027</time>
+</h2>
   <!--#include file="include/times.htm" -->
   <!--#include file="include/extra.htm" -->
 </article>
 <article class="event-card" id="2027-04-23">
-<h2>04.23.2027 Richard Powers Anime and Fantasy music </h2>
+<h2>
+  <time class="event-date" datetime="2027-04-23">Friday, April 23, 2027</time>
+  <span class="event-title">Richard Powers Anime and Fantasy music</span>
+</h2>
   <!--#include file="include/times.htm" -->
   <!--#include file="include/extra.htm" -->
 </article>
 <article class="event-card" id="2027-04-30">
-<h2>04.30.2027 </h2>
+<h2>
+  <time class="event-date" datetime="2027-04-30">Friday, April 30, 2027</time>
+</h2>
   <!--#include file="include/times.htm" -->
   <!--#include file="include/extra.htm" -->
 </article>
 <article class="event-card" id="2027-05-07">
-<h2>05.07.2027 </h2>
+<h2>
+  <time class="event-date" datetime="2027-05-07">Friday, May 7, 2027</time>
+</h2>
   <!--#include file="include/times.htm" -->
   <!--#include file="include/extra.htm" -->
 </article>
 <article class="event-card" id="2027-05-14">
-<h2>05.14.2027 </h2>
+<h2>
+  <time class="event-date" datetime="2027-05-14">Friday, May 14, 2027</time>
+</h2>
   <!--#include file="include/times.htm" -->
   <!--#include file="include/extra.htm" -->
 </article>
 <article class="event-card" id="2027-05-21">
-<h2>05.21.2027 </h2>
+<h2>
+  <time class="event-date" datetime="2027-05-21">Friday, May 21, 2027</time>
+</h2>
   <!--#include file="include/times.htm" -->
   <!--#include file="include/extra.htm" -->
 </article>
 <article class="event-card" id="2027-05-28">
-<h2>05.28.2027 </h2>
+<h2>
+  <time class="event-date" datetime="2027-05-28">Friday, May 28, 2027</time>
+</h2>
   <!--#include file="include/times.htm" -->
   <!--#include file="include/extra.htm" -->
 </article>
 <article class="event-card" id="2027-06-04">
-<h2>06.04.2027 </h2>
+<h2>
+  <time class="event-date" datetime="2027-06-04">Friday, June 4, 2027</time>
+</h2>
   <!--#include file="include/times.htm" -->
   <!--#include file="include/extra.htm" -->
 </article>
 <article class="event-card" id="2027-06-11">
-<h2>06.11.2027 </h2>
+<h2>
+  <time class="event-date" datetime="2027-06-11">Friday, June 11, 2027</time>
+</h2>
   <!--#include file="include/times.htm" -->
   <!--#include file="include/extra.htm" -->
 </article>
 <article class="event-card" id="2027-06-18">
-<h2>06.18.2027 </h2>
+<h2>
+  <time class="event-date" datetime="2027-06-18">Friday, June 18, 2027</time>
+</h2>
   <!--#include file="include/times.htm" -->
   <!--#include file="include/extra.htm" -->
 </article>
 <article class="event-card" id="2027-06-25">
-<h2>06.25.2027 </h2>
+<h2>
+  <time class="event-date" datetime="2027-06-25">Friday, June 25, 2027</time>
+</h2>
   <!--#include file="include/times.htm" -->
   <!--#include file="include/extra.htm" -->
 </article>
 <article class="event-card" id="2027-07-02">
-<h2>07.02.2027 </h2>
+<h2>
+  <time class="event-date" datetime="2027-07-02">Friday, July 2, 2027</time>
+</h2>
   <!--#include file="include/times.htm" -->
   <!--#include file="include/extra.htm" -->
 </article>
 <article class="event-card" id="2027-07-09">
-<h2>07.09.2027 </h2>
+<h2>
+  <time class="event-date" datetime="2027-07-09">Friday, July 9, 2027</time>
+</h2>
   <!--#include file="include/times.htm" -->
   <!--#include file="include/extra.htm" -->
 </article>
 <article class="event-card" id="2027-07-16">
-<h2>07.16.2027 Bastille Day Waltz Ball </h2>
+<h2>
+  <time class="event-date" datetime="2027-07-16">Friday, July 16, 2027</time>
+  <span class="event-title">Bastille Day Waltz Ball</span>
+</h2>
   <!--#include file="include/times.htm" -->
   <!--#include file="include/extra.htm" -->
 </article>
 <article class="event-card" id="2027-07-23">
-<h2>07.23.2027 </h2>
+<h2>
+  <time class="event-date" datetime="2027-07-23">Friday, July 23, 2027</time>
+</h2>
   <!--#include file="include/times.htm" -->
   <!--#include file="include/extra.htm" -->
 </article>
 <article class="event-card" id="2027-07-30">
-<h2>07.30.2027 </h2>
+<h2>
+  <time class="event-date" datetime="2027-07-30">Friday, July 30, 2027</time>
+</h2>
   <!--#include file="include/times.htm" -->
   <!--#include file="include/extra.htm" -->
 </article>
 <article class="event-card" id="2027-08-06">
-<h2>08.06.2027 </h2>
+<h2>
+  <time class="event-date" datetime="2027-08-06">Friday, August 6, 2027</time>
+</h2>
   <!--#include file="include/times.htm" -->
   <!--#include file="include/extra.htm" -->
 </article>
 <article class="event-card" id="2027-08-13">
-<h2>08.13.2027 Friday the 13th Theme Night (possible)</h2>
+<h2>
+  <time class="event-date" datetime="2027-08-13">Friday, August 13, 2027</time>
+  <span class="event-title">Friday the 13th Theme Night (possible)</span>
+</h2>
   <!--#include file="include/times.htm" -->
   <!--#include file="include/extra.htm" -->
 </article>
 <article class="event-card" id="2027-08-20">
-<h2>08.20.2027 </h2>
+<h2>
+  <time class="event-date" datetime="2027-08-20">Friday, August 20, 2027</time>
+</h2>
   <!--#include file="include/times.htm" -->
   <!--#include file="include/extra.htm" -->
 </article>
 <article class="event-card" id="2027-08-27">
-<h2>08.27.2027 </h2>
+<h2>
+  <time class="event-date" datetime="2027-08-27">Friday, August 27, 2027</time>
+</h2>
   <!--#include file="include/times.htm" -->
   <!--#include file="include/extra.htm" -->
 </article>
 <article class="event-card" id="2027-09-03">
-<h2>09.03.2027 </h2>
+<h2>
+  <time class="event-date" datetime="2027-09-03">Friday, September 3, 2027</time>
+</h2>
   <!--#include file="include/times.htm" -->
   <!--#include file="include/extra.htm" -->
 </article>
 <article class="event-card" id="2027-09-10">
-<h2>09.10.2027 </h2>
+<h2>
+  <time class="event-date" datetime="2027-09-10">Friday, September 10, 2027</time>
+</h2>
   <!--#include file="include/times.htm" -->
   <!--#include file="include/extra.htm" -->
 </article>
 <article class="event-card" id="2027-09-17">
-<h2>09.17.2027 </h2>
+<h2>
+  <time class="event-date" datetime="2027-09-17">Friday, September 17, 2027</time>
+</h2>
   <!--#include file="include/times.htm" -->
   <!--#include file="include/extra.htm" -->
 </article>
 <article class="event-card" id="2027-09-24">
-<h2>09.24.2027 </h2>
+<h2>
+  <time class="event-date" datetime="2027-09-24">Friday, September 24, 2027</time>
+</h2>
   <!--#include file="include/times.htm" -->
   <!--#include file="include/extra.htm" -->
 </article>
 <article class="event-card" id="2027-10-01">
-<h2>10.01.2027 </h2>
+<h2>
+  <time class="event-date" datetime="2027-10-01">Friday, October 1, 2027</time>
+</h2>
   <!--#include file="include/times.htm" -->
   <!--#include file="include/extra.htm" -->
 </article>
 <article class="event-card" id="2027-10-08">
-<h2>10.08.2027 </h2>
+<h2>
+  <time class="event-date" datetime="2027-10-08">Friday, October 8, 2027</time>
+</h2>
   <!--#include file="include/times.htm" -->
   <!--#include file="include/extra.htm" -->
 </article>
 <article class="event-card" id="2027-10-15">
-<h2>10.15.2027 </h2>
+<h2>
+  <time class="event-date" datetime="2027-10-15">Friday, October 15, 2027</time>
+</h2>
   <!--#include file="include/times.htm" -->
   <!--#include file="include/extra.htm" -->
 </article>
 <article class="event-card" id="2027-10-22">
-<h2>10.22.2027 </h2>
+<h2>
+  <time class="event-date" datetime="2027-10-22">Friday, October 22, 2027</time>
+</h2>
   <!--#include file="include/times.htm" -->
   <!--#include file="include/extra.htm" -->
 </article>
 <article class="event-card" id="2027-10-29">
-<h2>10.29.2027 </h2>
+<h2>
+  <time class="event-date" datetime="2027-10-29">Friday, October 29, 2027</time>
+</h2>
   <!--#include file="include/times.htm" -->
   <!--#include file="include/extra.htm" -->
 </article>
 <article class="event-card" id="2027-11-05">
-<h2>11.05.2027 </h2>
+<h2>
+  <time class="event-date" datetime="2027-11-05">Friday, November 5, 2027</time>
+</h2>
   <!--#include file="include/times.htm" -->
   <!--#include file="include/extra.htm" -->
 </article>
 <article class="event-card" id="2027-11-12">
-<h2>11.12.2027 </h2>
+<h2>
+  <time class="event-date" datetime="2027-11-12">Friday, November 12, 2027</time>
+</h2>
   <!--#include file="include/times.htm" -->
   <!--#include file="include/extra.htm" -->
 </article>
 <article class="event-card" id="2027-11-19">
-<h2>11.19.2027 </h2>
+<h2>
+  <time class="event-date" datetime="2027-11-19">Friday, November 19, 2027</time>
+</h2>
   <!--#include file="include/times.htm" -->
   <!--#include file="include/extra.htm" -->
 </article>
 <article class="event-card" id="2027-11-26">
-<h2>11.26.2027 Closed Thanksgiving </h2>
+<h2>
+  <time class="event-date" datetime="2027-11-26">Friday, November 26, 2027</time>
+  <span class="event-title">Closed Thanksgiving</span>
+</h2>
 </article>
 <article class="event-card" id="2027-12-03">
-<h2>12.03.2027 </h2>
+<h2>
+  <time class="event-date" datetime="2027-12-03">Friday, December 3, 2027</time>
+</h2>
   <!--#include file="include/times.htm" -->
   <!--#include file="include/extra.htm" -->
 </article>
 <article class="event-card" id="2027-12-10">
-<h2>12.10.2027 </h2>
+<h2>
+  <time class="event-date" datetime="2027-12-10">Friday, December 10, 2027</time>
+</h2>
   <!--#include file="include/times.htm" -->
   <!--#include file="include/extra.htm" -->
 </article>
 <article class="event-card" id="2027-12-17">
-<h2>12.17.2027 </h2>
+<h2>
+  <time class="event-date" datetime="2027-12-17">Friday, December 17, 2027</time>
+</h2>
   <!--#include file="include/times.htm" -->
   <!--#include file="include/extra.htm" -->
 </article>
 <article class="event-card" id="2027-12-24">
-<h2>12.24.2027 closed </h2>
+<h2>
+  <time class="event-date" datetime="2027-12-24">Friday, December 24, 2027</time>
+  <span class="event-title">closed</span>
+</h2>
 </article>
 <article class="event-card" id="2027-12-31">
-<h2>12.31.2027 Closed </h2>
+<h2>
+  <time class="event-date" datetime="2027-12-31">Friday, December 31, 2027</time>
+  <span class="event-title">Closed</span>
+</h2>
 </article>
 <p>Copyright 2001-2027 <span style="color:red">Scott Gamble</span></p>
 <p>-----------------</p>

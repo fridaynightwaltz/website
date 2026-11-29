@@ -231,3 +231,15 @@ nav li.dropdown ul li a {
   border-color: #aaa;
 }
 
+
+/* Separate the event date from its title without changing the palette. */
+.event-card > h2 .event-date {
+  display: block;
+  font-size: 1rem;
+  font-weight: normal;
+  line-height: 1.4;
+}
+.event-card > h2 .event-title {
+  display: block;
+  margin-top: 0.35rem;
+}
