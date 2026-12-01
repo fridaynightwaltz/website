@@ -3,6 +3,7 @@
 <!-- Do not edit, your changes with be overwritten. -->
 <html lang="en">
 <head>
+    <link rel="icon" href="favicon.svg" type="image/svg+xml">
     <title>Friday Night Waltz History</title>
     <link rel="stylesheet" type="text/css" href="fnw.css">
     <link rel="stylesheet" type="text/css" href="history.css">
