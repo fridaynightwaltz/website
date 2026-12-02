@@ -193,6 +193,10 @@ nav li.dropdown ul li a {
   flex: 1; /* Take up remaining space */
 }
 
+.teacher-content > :first-child {
+  margin-top: 0; /* Align the first paragraph or heading with the photo */
+}
+
 /* New CSS for tabbed navigation that spans the full width */
 .tabs {
   display: flex;
