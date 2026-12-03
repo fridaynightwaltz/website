@@ -12,7 +12,7 @@ jobs:
   build:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v6.1.0
+      - uses: actions/checkout@v7.0.1
       - name: Test static site builder
         run: python3 -m unittest discover -s tests
       - name: Expand SSI and build static site
