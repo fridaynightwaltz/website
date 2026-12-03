@@ -134,10 +134,33 @@ The world’s most popular rotary waltz mixer, perfect for fending off winter ch
 <article class="event-card" id="2027-01-08">
 <h2>
   <time class="event-date" datetime="2027-01-08">Friday, January 8, 2027</time>
-  <span class="event-title">Richard Powers Beginning Waltz</span>
+  <span class="event-title">Beginning Waltz with Richard Powers</span>
 </h2>
-  <!--#include file="include/times.htm" -->
-<!--#include file="include/extra.htm" -->
+<div class="teacher-entry">
+  <img class="teacher-pic" src="images/richardpowershead.jpg" alt="Richard Powers" width="200">
+  <div class="teacher-content">
+    <p>Richard Powers is one of the world's foremost experts in American social dance, noted for his choreographies for dozens of stage productions
+    and films, and his workshops around the world. Richard has taught dance in Paris, London, Rome, Venice, Spoleto, Prague, Vienna, Geneva, Seville, Edinburgh,
+    St. Petersburg, Krakow, Moscow, Kirov, Kyoto and Tokyo, including 22 workshops in Russia, 29 in France, and 28 in Japan. He has been researching and
+    reconstructing historic social dances for almost fifty years, and is currently a full-time instructor at Stanford's Dance Division. Selected
+    by the Centennial Issue of Stanford Magazine as one of Stanford University's most notable graduates of its first century, Richard was also
+    awarded the Lloyd W. Dinkelspiel Award for distinctive and exceptional contributions to education at Stanford University.</p>
+  </div>
+</div>
+
+<h3>7:15 &ndash; 8:00 pm Class I: TBD</h3>
+
+<h3>8:10 &ndash; 9:00 pm Class II: TBD</h3>
+
+<h3>9:00 &ndash; 11:45 pm Richard Powers is DJing tonight.</h3>
+<div class="teacher-entry">
+  <img class="teacher-pic" src="images/RichardPowers.jpg" alt="Richard Powers DJing" width="200">
+  <div class="teacher-content">
+    
+  </div>
+</div>
+
+  <!--#include file="include/extra.htm" -->
 </article>
 <article class="event-card" id="2027-01-15">
 <h2>
@@ -148,53 +171,185 @@ The world’s most popular rotary waltz mixer, perfect for fending off winter ch
 <article class="event-card" id="2027-01-22">
 <h2>
   <time class="event-date" datetime="2027-01-22">Friday, January 22, 2027</time>
+  <span class="event-title">Rotary Waltz with Akshay Smit</span>
 </h2>
-  <!--#include file="include/times.htm" -->
+<div class="teacher-entry">
+  <img class="teacher-pic" src="images/akshay_smit_200.jpg" alt="Akshay Smit" width="200">
+  <div class="teacher-content">
+    <p>Akshay Smit has been in love with dance since 2022, when he got started under Professor Richard Powers at Stanford University. Akshay was in the Stanford Viennese Ball Opening Committee from 2022 till 2025, and was choreographer of the 47th Stanford Viennese Ball in February 2025. Akshay considers his Viennese Ball choreography to be his life's greatest work thus far (Polka: https://youtu.be/ef7KNEIakik?si=j4WkANy1hfKvrY86) (Waltz: https://youtu.be/OecToTxPurk?si=oQ5FTxbkQ2nlC99w). Over several years, Akshay has taught numerous social dance workshops in and around Stanford and become deeply embedded in several other dance styles and dance-adjacent hobbies. Outside of dance, Akshay studied Computer Science at Stanford and works as a machine learning engineer. If you see Akshay on the dance floor, know that he will be super glad to dance with you!</p>
+  </div>
+</div>
+
+<h3>7:15 &ndash; 8:00 pm Class I: TBD</h3>
+
+<h3>8:10 &ndash; 9:00 pm Class II: TBD</h3>
+
+<h3>9:00 &ndash; 11:45 pm Social dancing</h3>
+
   <!--#include file="include/extra.htm" -->
 </article>
 <article class="event-card" id="2027-01-29">
 <h2>
   <time class="event-date" datetime="2027-01-29">Friday, January 29, 2027</time>
-  <span class="event-title">Richard Powers Beginning Cross-Step Waltz</span>
+  <span class="event-title">Beginning Cross-Step Waltz with Richard Powers</span>
 </h2>
-  <!--#include file="include/times.htm" -->
+<div class="teacher-entry">
+  <img class="teacher-pic" src="images/richardpowershead.jpg" alt="Richard Powers" width="200">
+  <div class="teacher-content">
+    <p>Richard Powers is one of the world's foremost experts in American social dance, noted for his choreographies for dozens of stage productions
+    and films, and his workshops around the world. Richard has taught dance in Paris, London, Rome, Venice, Spoleto, Prague, Vienna, Geneva, Seville, Edinburgh,
+    St. Petersburg, Krakow, Moscow, Kirov, Kyoto and Tokyo, including 22 workshops in Russia, 29 in France, and 28 in Japan. He has been researching and
+    reconstructing historic social dances for almost fifty years, and is currently a full-time instructor at Stanford's Dance Division. Selected
+    by the Centennial Issue of Stanford Magazine as one of Stanford University's most notable graduates of its first century, Richard was also
+    awarded the Lloyd W. Dinkelspiel Award for distinctive and exceptional contributions to education at Stanford University.</p>
+  </div>
+</div>
+
+<h3>7:15 &ndash; 8:00 pm Class I: TBD</h3>
+
+<h3>8:10 &ndash; 9:00 pm Class II: TBD</h3>
+
+<h3>9:00 &ndash; 11:45 pm Richard Powers is DJing tonight.</h3>
+<div class="teacher-entry">
+  <img class="teacher-pic" src="images/RichardPowers.jpg" alt="Richard Powers DJing" width="200">
+  <div class="teacher-content">
+    
+  </div>
+</div>
+
   <!--#include file="include/extra.htm" -->
 </article>
 <article class="event-card" id="2027-02-05">
 <h2>
   <time class="event-date" datetime="2027-02-05">Friday, February 5, 2027</time>
 </h2>
-  <!--#include file="include/times.htm" -->
+
+<h3>7:15 &ndash; 8:00 pm Class I: TBD</h3>
+
+<h3>8:10 &ndash; 9:00 pm Class II: TBD</h3>
+
+<h3>9:00 &ndash; 11:45 pm Lisa J is DJing tonight.</h3>
+<div class="teacher-entry">
+  <img class="teacher-pic" src="images/lisa_200.jpg" alt="Lisa J" width="200">
+  <div class="teacher-content">
+    <p>Lisa's a longtime dancer who joined the Friday Night Waltz DJ team in 2023, where her devotion to creating a great dance experience has made her a fan favorite. She combines old classics and FNW specialties with an eclectic mix of her own favorite music including heavy metal, international pop, and modern hits. Lisa's DJ sets are marked by sweeping waltzes and high-energy dance music that's guaranteed to get your feet tapping!</p>
+  </div>
+</div>
+
   <!--#include file="include/extra.htm" -->
 </article>
 <article class="event-card" id="2027-02-12">
 <h2>
   <time class="event-date" datetime="2027-02-12">Friday, February 12, 2027</time>
-  <span class="event-title">Richard Powers Romany Polka</span>
+  <span class="event-title">Romany Polka with Richard Powers</span>
 </h2>
-  <!--#include file="include/times.htm" -->
+<div class="teacher-entry">
+  <img class="teacher-pic" src="images/richardpowershead.jpg" alt="Richard Powers" width="200">
+  <div class="teacher-content">
+    <p>Richard Powers is one of the world's foremost experts in American social dance, noted for his choreographies for dozens of stage productions
+    and films, and his workshops around the world. Richard has taught dance in Paris, London, Rome, Venice, Spoleto, Prague, Vienna, Geneva, Seville, Edinburgh,
+    St. Petersburg, Krakow, Moscow, Kirov, Kyoto and Tokyo, including 22 workshops in Russia, 29 in France, and 28 in Japan. He has been researching and
+    reconstructing historic social dances for almost fifty years, and is currently a full-time instructor at Stanford's Dance Division. Selected
+    by the Centennial Issue of Stanford Magazine as one of Stanford University's most notable graduates of its first century, Richard was also
+    awarded the Lloyd W. Dinkelspiel Award for distinctive and exceptional contributions to education at Stanford University.</p>
+  </div>
+</div>
+
+<h3>7:15 &ndash; 8:00 pm Class I: TBD</h3>
+
+<h3>8:10 &ndash; 9:00 pm Class II: TBD</h3>
+
+<h3>9:00 &ndash; 11:45 pm Richard Powers is DJing tonight.</h3>
+<div class="teacher-entry">
+  <img class="teacher-pic" src="images/RichardPowers.jpg" alt="Richard Powers DJing" width="200">
+  <div class="teacher-content">
+    
+  </div>
+</div>
+
   <!--#include file="include/extra.htm" -->
 </article>
 <article class="event-card" id="2027-02-19">
 <h2>
   <time class="event-date" datetime="2027-02-19">Friday, February 19, 2027</time>
 </h2>
-  <!--#include file="include/times.htm" -->
+
+<h3>7:15 &ndash; 8:00 pm Class I: TBD</h3>
+
+<h3>8:10 &ndash; 9:00 pm Class II: TBD</h3>
+
+<h3>9:00 &ndash; 11:45 pm Caroline Vurlumis is DJing tonight.</h3>
+<div class="teacher-entry">
+  <img class="teacher-pic" src="images/caroline_200.jpg" alt="Caroline Vurlumis" width="200">
+  <div class="teacher-content">
+    <p>Caroline has been dancing for years and started her dance journey with Irish step dancing and attending Victorian balls to avoid those awkward middle and high-school dances! Caroline is a co-organizer of East Bay Waltz’s monthly dance in Berkeley and enjoys teaching and DJing. She both follows and leads so ask her for a dance for a waltz, west coast swing, fusion, any Latin dance, or a mix of them all!</p>
+  </div>
+</div>
+
   <!--#include file="include/extra.htm" -->
 </article>
 <article class="event-card" id="2027-02-26">
 <h2>
   <time class="event-date" datetime="2027-02-26">Friday, February 26, 2027</time>
+  <span class="event-title">Hustle Night</span>
 </h2>
-  <!--#include file="include/times.htm" -->
+<div class="teacher-entry">
+  <img class="teacher-pic" src="images/brandon_200.jpg" alt="Brandon Hoang" width="200">
+  <div class="teacher-content">
+    <p>Brandon is a former collegiate Dancesport competitor specializing in International Latin who competed at various competitions throughout California. He is also a social dance instructor and performer for FanimeCon's&nbsp;Black &amp; White Ball, North America's largest anime convention ball event, and has volunteered with them since 2013. He is experienced in most ballroom and nightclub partner dances and loves to share what he knows. Currently, he is working to grow the Latin Hustle community in the Bay Area and has participated in various global Latin Hustle events representing the Bay Area. His love for house, funk, and R&amp;B drives his love of all things Latin Hustle!</p> <p>Outside of dance, Brandon is a full-time Engineer and part-time professional photographer specializing in weddings, portraiture, and events.</p>
+  </div>
+</div>
+
+<div class="teacher-entry">
+  <img class="teacher-pic" src="images/mirabel_200.jpg" alt="Mirabel Miscala" width="200">
+  <div class="teacher-content">
+    <p>Mirabel began her dance journey as a competitor and Latin ballroom coach for San Jose State University's Ballroom Dancesport team, participating in collegiate competitions throughout the Bay Area. She is currently a social dance instructor and performer for FanimeCon's Black & White Ball, North America's largest anime convention ball event, and has volunteered with them since 2010. Mirabel loves teaching the joy of dance to newcomers and advanced dancers alike, and has a love for high-energy dances, like swing—and especially the Latin Hustle. In the 1970s, her aunt was in the first generation of dancers who taught and danced in the era of hustle, and trained and danced alongside the great original hustle dancers in New York; this dance runs in the family! Outside of dance, Mirabel moonlights as an on-camera actress and filmmaker, and is a teacher and coach for aspiring actors at a local studio in the South Bay.</p>
+  </div>
+</div>
+
+<h3>7:15 &ndash; 8:00 pm Class I: TBD</h3>
+
+<h3>8:10 &ndash; 9:00 pm Class II: TBD</h3>
+
+<h3>9:00 &ndash; 11:45 pm John Bauer is DJing tonight.</h3>
+<div class="teacher-entry">
+  <img class="teacher-pic" src="images/john%20bauer_200.jpg" alt="John Bauer" width="200">
+  <div class="teacher-content">
+    <p>John Bauer has been at Friday Night Waltz since the very beginning. When he's not dancing, John enjoys Dance Dance Revolution, working at Stanford NLP, and driving his kids to the rink.</p>
+  </div>
+</div>
+
   <!--#include file="include/extra.htm" -->
 </article>
 <article class="event-card" id="2027-03-05">
 <h2>
   <time class="event-date" datetime="2027-03-05">Friday, March 5, 2027</time>
-  <span class="event-title">Richard Powers Movie Music Night</span>
+  <span class="event-title">Movie Music</span>
 </h2>
-  <!--#include file="include/times.htm" -->
+<div class="teacher-entry">
+  <img class="teacher-pic" src="images/richardpowershead.jpg" alt="Richard Powers" width="200">
+  <div class="teacher-content">
+    <p>Richard Powers is one of the world's foremost experts in American social dance, noted for his choreographies for dozens of stage productions
+    and films, and his workshops around the world. Richard has taught dance in Paris, London, Rome, Venice, Spoleto, Prague, Vienna, Geneva, Seville, Edinburgh,
+    St. Petersburg, Krakow, Moscow, Kirov, Kyoto and Tokyo, including 22 workshops in Russia, 29 in France, and 28 in Japan. He has been researching and
+    reconstructing historic social dances for almost fifty years, and is currently a full-time instructor at Stanford's Dance Division. Selected
+    by the Centennial Issue of Stanford Magazine as one of Stanford University's most notable graduates of its first century, Richard was also
+    awarded the Lloyd W. Dinkelspiel Award for distinctive and exceptional contributions to education at Stanford University.</p>
+  </div>
+</div>
+
+<h3>7:15 &ndash; 8:00 pm Class I: TBD</h3>
+
+<h3>8:10 &ndash; 9:00 pm Class II: TBD</h3>
+
+<h3>9:00 &ndash; 11:45 pm Richard Powers is DJing tonight.</h3>
+<div class="teacher-entry">
+  <img class="teacher-pic" src="images/RichardPowers.jpg" alt="Richard Powers DJing" width="200">
+  <div class="teacher-content">
+    
+  </div>
+</div>
+
   <!--#include file="include/extra.htm" -->
 </article>
 <article class="event-card" id="2027-03-12">
@@ -235,16 +390,52 @@ The world’s most popular rotary waltz mixer, perfect for fending off winter ch
 <article class="event-card" id="2027-03-26">
 <h2>
   <time class="event-date" datetime="2027-03-26">Friday, March 26, 2027</time>
+  <span class="event-title">Argentine Tango with Karn Verma</span>
 </h2>
-  <!--#include file="include/times.htm" -->
+<div class="teacher-entry">
+  <img class="teacher-pic" src="images/karn_verma_200.jpg" alt="Karn Verma" width="200">
+  <div class="teacher-content">
+    <p>Karn Verma is a passionate dance instructor specializing in Argentine tango and Cross Step Waltz. His journey began at the age of seven, inspired by Michael Jackson, and later expanded during his studies at Stanford University, where he explored various social dances with Richard Powers' classes. After performing Salsa and Bachata with a Los Angeles-based company, he discovered Argentine tango in 2015, deepening his expertise with training in Buenos Aires and Rome under Pablo Veron. Karn has taught at Stanford's Bechtel International Center, Friday Night Waltz in Palo Alto, Jikoji Zen Center, and the Oshman Family JCC.</p> <p>In 2022, Karn founded Feeling Flow, a dance school dedicated to fostering connection and mindfulness through movement. His teaching integrates meditation, focusing on authenticity, flow, and musicality. With a strong emphasis on community building, he has introduced innovative events like live music milongas and structured tango series featuring experienced local instructors. Beyond dance, Karn is also involved in technology and healthcare innovation while practicing Zen and hosting Japanese tea ceremonies.</p>
+  </div>
+</div>
+
+<h3>7:15 &ndash; 8:00 pm Class I: TBD</h3>
+
+<h3>8:10 &ndash; 9:00 pm Class II: TBD</h3>
+
+<h3>9:00 &ndash; 11:45 pm Social dancing</h3>
+
   <!--#include file="include/extra.htm" -->
 </article>
 <article class="event-card" id="2027-04-02">
 <h2>
   <time class="event-date" datetime="2027-04-02">Friday, April 2, 2027</time>
-  <span class="event-title">Richard Powers Odd Ball music night</span>
+  <span class="event-title">Odd Ball</span>
 </h2>
-  <!--#include file="include/times.htm" -->
+<div class="teacher-entry">
+  <img class="teacher-pic" src="images/richardpowershead.jpg" alt="Richard Powers" width="200">
+  <div class="teacher-content">
+    <p>Richard Powers is one of the world's foremost experts in American social dance, noted for his choreographies for dozens of stage productions
+    and films, and his workshops around the world. Richard has taught dance in Paris, London, Rome, Venice, Spoleto, Prague, Vienna, Geneva, Seville, Edinburgh,
+    St. Petersburg, Krakow, Moscow, Kirov, Kyoto and Tokyo, including 22 workshops in Russia, 29 in France, and 28 in Japan. He has been researching and
+    reconstructing historic social dances for almost fifty years, and is currently a full-time instructor at Stanford's Dance Division. Selected
+    by the Centennial Issue of Stanford Magazine as one of Stanford University's most notable graduates of its first century, Richard was also
+    awarded the Lloyd W. Dinkelspiel Award for distinctive and exceptional contributions to education at Stanford University.</p>
+  </div>
+</div>
+
+<h3>7:15 &ndash; 8:00 pm Class I: TBD</h3>
+
+<h3>8:10 &ndash; 9:00 pm Class II: TBD</h3>
+
+<h3>9:00 &ndash; 11:45 pm Richard Powers is DJing tonight.</h3>
+<div class="teacher-entry">
+  <img class="teacher-pic" src="images/RichardPowers.jpg" alt="Richard Powers DJing" width="200">
+  <div class="teacher-content">
+    
+  </div>
+</div>
+
   <!--#include file="include/extra.htm" -->
 </article>
 <article class="event-card" id="2027-04-09">
@@ -264,9 +455,32 @@ The world’s most popular rotary waltz mixer, perfect for fending off winter ch
 <article class="event-card" id="2027-04-23">
 <h2>
   <time class="event-date" datetime="2027-04-23">Friday, April 23, 2027</time>
-  <span class="event-title">Richard Powers Anime and Fantasy music</span>
+  <span class="event-title">Anime and Fantasy</span>
 </h2>
-  <!--#include file="include/times.htm" -->
+<div class="teacher-entry">
+  <img class="teacher-pic" src="images/richardpowershead.jpg" alt="Richard Powers" width="200">
+  <div class="teacher-content">
+    <p>Richard Powers is one of the world's foremost experts in American social dance, noted for his choreographies for dozens of stage productions
+    and films, and his workshops around the world. Richard has taught dance in Paris, London, Rome, Venice, Spoleto, Prague, Vienna, Geneva, Seville, Edinburgh,
+    St. Petersburg, Krakow, Moscow, Kirov, Kyoto and Tokyo, including 22 workshops in Russia, 29 in France, and 28 in Japan. He has been researching and
+    reconstructing historic social dances for almost fifty years, and is currently a full-time instructor at Stanford's Dance Division. Selected
+    by the Centennial Issue of Stanford Magazine as one of Stanford University's most notable graduates of its first century, Richard was also
+    awarded the Lloyd W. Dinkelspiel Award for distinctive and exceptional contributions to education at Stanford University.</p>
+  </div>
+</div>
+
+<h3>7:15 &ndash; 8:00 pm Class I: TBD</h3>
+
+<h3>8:10 &ndash; 9:00 pm Class II: TBD</h3>
+
+<h3>9:00 &ndash; 11:45 pm Richard Powers is DJing tonight.</h3>
+<div class="teacher-entry">
+  <img class="teacher-pic" src="images/RichardPowers.jpg" alt="Richard Powers DJing" width="200">
+  <div class="teacher-content">
+    
+  </div>
+</div>
+
   <!--#include file="include/extra.htm" -->
 </article>
 <article class="event-card" id="2027-04-30">
