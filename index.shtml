@@ -341,9 +341,25 @@ The world’s most popular rotary waltz mixer, perfect for fending off winter ch
 <article class="event-card" id="2027-03-12">
 <h2>
   <time class="event-date" datetime="2027-03-12">Friday, March 12, 2027</time>
+  <span class="event-title">Waltz with Sharon and Jordan</span>
 </h2>
-  <!--#include file="include/times.htm" -->
-  <!--#include file="include/extra.htm" -->
+<div class="teacher-entry">
+  <img class="teacher-pic" src="images/sharon_and_jordan_200.jpg" alt="Sharon and Jordan" width="200">
+  <div class="teacher-content">
+    <p>Sharon and Jordan have been practicing and teaching social dance for the better part of a decade. They primarily focus on Waltz, Swing, Blues, and Fusion. Social dance is all about connection and enjoyment and they strive to prove true their motto that not only can anyone dance, but we can all have a great time doing it.</p>
+  </div>
+</div>
+
+<h3>7:15 &ndash; 8:00 pm Class I: TBD</h3>
+<h3>8:10 &ndash; 9:00 pm Class II: </h3>
+
+<h3>9:00 &ndash; 11:45 pm  TBD is DJing tonight.</h3>
+<div class="teacher-entry">
+  <img class="teacher-pic" src="images/Missing_Photo.svg.png" alt="No DJ yet" width="200">
+  <div class="teacher-content">
+    <p></p>
+  </div>
+</div>
 </article>
 <article class="event-card" id="2027-03-19">
 <h2>
