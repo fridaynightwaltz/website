@@ -240,6 +240,43 @@
             <p>Teaching Note: this takes about 20 minutes to teach to newcomers, IIRC.</p>
         </div>
     </div>
+
+    <div class="image-wrapper" id="ballroom-waltz">
+        <div class="text-wrapper">
+            <h2>Ballroom Waltz</h2>
+            <p>Description and resources coming soon.</p>
+        </div>
+    </div>
+    <div class="image-wrapper" id="viennese-waltz">
+        <div class="text-wrapper">
+            <h2>Viennese Waltz</h2>
+            <p>Description and resources coming soon.</p>
+        </div>
+    </div>
+    <div class="image-wrapper" id="redowa">
+        <div class="text-wrapper">
+            <h2>Redowa</h2>
+            <p>Description and resources coming soon.</p>
+        </div>
+    </div>
+    <div class="image-wrapper" id="swing">
+        <div class="text-wrapper">
+            <h2>Swing</h2>
+            <p>Description and resources coming soon.</p>
+        </div>
+    </div>
+    <div class="image-wrapper" id="tango">
+        <div class="text-wrapper">
+            <h2>Tango</h2>
+            <p>Description and resources coming soon.</p>
+        </div>
+    </div>
+    <div class="image-wrapper" id="salsa">
+        <div class="text-wrapper">
+            <h2>Salsa</h2>
+            <p>Description and resources coming soon.</p>
+        </div>
+    </div>
 </div>
 <hr>
 Copyright &copy; 2001-2024 Scott Gamble
