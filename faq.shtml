@@ -13,7 +13,7 @@
   gtag('config', 'G-39QQYC7FTH');
 </script>
 
-<title>Friday Night Waltz FAQ</title>
+<title>About Friday Night Waltz</title>
 
 <link rel = "stylesheet"
    type = "text/css"
@@ -59,7 +59,7 @@
   <!--#include file="top_nav_bar.shtml" -->
 <main id="main">
 <header class="faq-card" id="overview">
-    <h1>Friday Night Waltz - Frequently Asked Questions</h1>
+    <h1>About Friday Night Waltz</h1>
 <p>Friday Night Waltz has mostly Waltzes in the dances and classes, along   with Polka, One Step, Tango, Swing, and Cha Cha, in addition to line dances, waltz and polka mixers, and specialty choreographed dances like Congress of Vienna and Bohemian National Polka.</p>
 <p>People are friendly, and the atmosphere is warm and welcoming. Partners are not needed as we rotate rapidly in classes. Wear casual comfortable attire. All ages are welcome.</p>
 <p>People come from San Francisco, Berkeley, San Jose, Santa Cruz, Santa   Rosa, and Oakland.
@@ -167,8 +167,14 @@ you can turn in, so you don't want things like basketball shoes that are designe
       <summary><h2 id="11" class="style218">I have  questions not answered on this list. Who do I contact?</h2></summary>
   
   
-      <p>Any questions that aren't answered in this FAQ can be emailed to <a href="mailto:info@fridaynightwaltz.com">info@fridaynightwaltz.com</a>.
+      <p>Any questions that aren't answered on this page can be emailed to <a href="mailto:info@fridaynightwaltz.com">info@fridaynightwaltz.com</a>.
       </details>
+<details class="faq-card" id="ai-free">
+  <summary><h2>AI-Free Friday Night Waltz</h2></summary>
+  <p>One thing that AI will never replace is human physical contact, especially in the embrace of a waltz.</p>
+  <p>If you ever find yourself doubting what is real and what is AI-generated in this world, know that FNW's policy is for the dance music to always be 100% human-created.</p>
+  <p>We don't need to take a stance on the AI debate. We're just letting you know that if you ever want to spend a wonderful night interacting with real people who are physically and emotionally interacting with you, Friday Night Waltz is your destination!</p>
+</details>
 <details class="faq-card" id="theme-dances">
   <summary><h2>Theme dances</h2></summary>
   <p>Many of our Fridays have themes. These may involve music, lessons, or attire, but you don't <em>have</em> to do anything. You are welcome to dress up to match the theme (in something you can dance in, of course!), but you don't have to.</p>
