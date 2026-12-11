@@ -178,19 +178,16 @@ nav li.dropdown ul li a {
 
 
 .teacher-entry {
-  display: -webkit-flex;
-  display: flex;
-  align-items: flex-start; /* Align the image and text at the top */
-  margin-bottom: 15px; /* Optional spacing between entries */
+  display: flow-root; /* Keep the floated portrait inside its entry. */
+  margin-bottom: 15px;
 }
 
 .teacher-pic {
-  margin-right: 15px;
-  /* The image’s intrinsic width will be used, so no hard coding here */
-}
-
-.teacher-content {
-  flex: 1; /* Take up remaining space */
+  float: left;
+  width: 30%;
+  max-width: 200px;
+  height: auto;
+  margin: 0 15px 10px 0;
 }
 
 .teacher-content > :first-child {
