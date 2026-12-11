@@ -1,22 +1,23 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
+<meta name="viewport" content="width=device-width, initial-scale=1">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
     <meta charset="utf-8">
 
 <title>Friday Night Waltz</title>
 <link rel = "stylesheet"
    type = "text/css"
-   href = "fnw.css">
-<link rel="stylesheet" href="video-thumbnails.css">
+   href = "/fnw.css">
+<link rel="stylesheet" href="/video-thumbnails.css">
 
 <style>
 #navbar { margin-bottom: 8px; }
 </style>
 </head>
 <body>
-<!--#include file="top_nav_bar.shtml" -->
-<!--#include file="video_header.html" -->
+<!--#include virtual="/top_nav_bar.shtml" -->
+<!--#include virtual="/video_header.html" -->
 <section id="main">
   <div class="event-card">
     Friday Night Waltz has mostly waltzes in the dances and classes, along with polka, tango, swing, salsa, line

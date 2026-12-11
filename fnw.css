@@ -257,3 +257,42 @@ nav .nav-home-full { display: none; }
   nav .nav-home-short { display: none; }
   nav .nav-home-full { display: inline; }
 }
+
+/* Collapse navigation only when its complete row no longer fits. */
+#navbar { position: relative; }
+#navbar nav { background-color: var(--navbar-bg, #030303); }
+#navbar nav > ul > li { flex-shrink: 0; padding: 5px; }
+#navbar nav > ul > li > a { white-space: nowrap; }
+#navbar .nav-toggle {
+  position: absolute;
+  top: 5px;
+  right: 5px;
+  min-height: 44px;
+  padding: 8px 12px;
+  border: 1px solid #888;
+  border-radius: 4px;
+  color: white;
+  background: transparent;
+  font: inherit;
+  cursor: pointer;
+}
+#navbar .nav-toggle[hidden] { display: none; }
+#navbar .nav-toggle:hover { background-color: #326969; }
+#navbar .nav-toggle:focus-visible { outline: 2px solid white; outline-offset: 2px; }
+#navbar.nav-collapsed:not(.nav-measuring) nav > ul { display: block; }
+#navbar.nav-collapsed:not(.nav-measuring) nav > ul > li:first-child {
+  margin-inline-end: 0;
+  padding-right: 120px;
+}
+#navbar.nav-collapsed:not(.nav-measuring) nav > ul > li > a { text-align: left; }
+#navbar.nav-collapsed:not(.nav-measuring) .nav-home-full { display: none; }
+#navbar.nav-collapsed:not(.nav-measuring) .nav-home-short { display: inline; }
+#navbar.nav-collapsed:not(.nav-open):not(.nav-measuring) nav > ul > li:not(:first-child) {
+  display: none;
+}
+/* Synchronous measurement does not change the painted menu or its tab order. */
+#navbar.nav-measuring nav > ul {
+  display: flex;
+  flex-wrap: nowrap;
+  width: max-content;
+}
