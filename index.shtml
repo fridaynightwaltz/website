@@ -16,8 +16,8 @@
 </style>
 </head>
 <body>
-<!--#include virtual="/top_nav_bar.shtml" -->
-<!--#include virtual="/video_header.html" -->
+<!--#include file="top_nav_bar.shtml" -->
+<!--#include file="video_header.html" -->
 <section id="main">
   <div class="event-card">
     Friday Night Waltz has mostly waltzes in the dances and classes, along with polka, tango, swing, salsa, line
@@ -156,12 +156,20 @@ The world’s most popular rotary waltz mixer, perfect for fending off winter ch
 <article class="event-card" id="2027-01-22">
 <h2>
   <time class="event-date" datetime="2027-01-22">Friday, January 22, 2027</time>
-  <span class="event-title">Rotary Waltz with Akshay Smit</span>
+  <span class="event-title">Rotary Waltz with Akshay Smit & Ness</span>
 </h2>
 <div class="teacher-entry">
   <img class="teacher-pic" src="images/akshay_smit_200.jpg" alt="Akshay Smit" width="200">
   <div class="teacher-content">
-    <p>Akshay Smit has been in love with dance since 2022, when he got started under Professor Richard Powers at Stanford University. Akshay was in the Stanford Viennese Ball Opening Committee from 2022 till 2025, and was choreographer of the 47th Stanford Viennese Ball in February 2025. Akshay considers his Viennese Ball <a href="https://youtu.be/OecToTxPurk?si=oQ5FTxbkQ2nlC99w">Waltz</a> and <a href="https://youtu.be/ef7KNEIakik?si=j4WkANy1hfKvrY86">Polka</a> choreographies to be his life's greatest work thus far. Over several years, Akshay has taught numerous social dance workshops in and around Stanford and become deeply embedded in several other dance styles and dance-adjacent hobbies. Outside of dance, Akshay studied Computer Science at Stanford and works as a machine learning engineer. If you see Akshay on the dance floor, know that he will be super glad to dance with you!</p>
+	<h3>Akshay Smit</h3>
+    <p>Akshay was a member of the Stanford Viennese Ball Opening Committee from 2022 through 2025, and was choreographer of the 47th Stanford Viennese Ball in February 2025 (<a href="https://youtu.be/OecToTxPurk?si=oQ5FTxbkQ2nlC99w">Waltz</a> and <a href="https://youtu.be/ef7KNEIakik?si=j4WkANy1hfKvrY86">Polka</a>). Akshay has taught numerous social dance workshops in and around Stanford and become deeply embedded in several other dance styles and dance-adjacent hobbies.</p>
+  </div>
+</div>
+<div class="teacher-entry">
+  <img class="teacher-pic" src="images/ness_200.jpg" alt="Ness Arikan" width="200">
+  <div class="teacher-content">
+       <h3>Ness Arikan</h3> 
+<p>Ness is a lover of all social dance. She particularly enjoys Waltz, Polka, and Lindy Hop. She has performed as a member of the 48th Stanford Viennese Ball Opening Committee and was a choreographer for the Opening & Friends performance in spring of 2026. She has also taught waltz and polka workshops on the Stanford campus as well as at Friday Night Waltz.</p>
   </div>
 </div>
 
