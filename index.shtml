@@ -1,112 +1,140 @@
 <!DOCTYPE html>
 <html lang="en">
-<head>
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <head>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="icon" href="favicon.svg" type="image/svg+xml">
     <meta charset="utf-8">
+    <title>Friday Night Waltz</title>
+    <link rel="stylesheet" href="style.css">
+  </head>
 
-<title>Friday Night Waltz</title>
-<link rel = "stylesheet"
-   type = "text/css"
-   href = "/fnw.css">
-<link rel="stylesheet" href="/video-thumbnails.css">
+  <body class="index">
+    <!--#include file="header.html" -->
+    <main id="main">
+      <div class="video-thumbnails">
+        <a class="video-link" href="https://www.youtube.com/watch?v=SBs-VsiUFIw">
+          <img src="images/xstep.jpg" width="320" height="180" alt="Watch Cross Step Waltz Mixer on YouTube">
+          <span class="video-title" aria-hidden="true">Cross-Step Waltz Mixer</span>
+        </a>
+        <a class="video-link" href="https://www.youtube.com/watch?v=LJ4-GqrXvMc">
+          <img src="images/chaos_mixer.jpg" width="320" height="180" alt="Watch Chaos Mixer on YouTube">
+          <span class="video-title" aria-hidden="true">Chaos Mixer</span>
+        </a>
+        <a class="video-link" href="https://www.youtube.com/watch?v=H_P1tOhgHHE">
+          <img src="images/bnp.jpg" width="320" height="180" alt="Watch Bohemian National Polka, at Friday Night Waltz, Palo Alto, CA, Sept 2009 on YouTube">
+          <span class="video-title" aria-hidden="true">Bohemian National Polka</span>
+        </a>
+        <a class="video-link" href="https://www.youtube.com/watch?v=S97T3hqlSnA">
+          <img src="images/FNWPhotoClippedSm.jpg" width="320" height="180" alt="Watch Rotary Waltz Mixer on YouTube">
+          <span class="video-title" aria-hidden="true">Rotary Waltz Mixer</span>
+        </a>
+      </div>
 
-<style>
-#navbar { margin-bottom: 8px; }
-[id="2027-01-08"] .program { margin-bottom: 1rem; }
-[id="2027-01-08"] .program h3 { margin: 1rem 0 .2rem; }
-[id="2027-01-08"] .program span { display: inline-block; width: 9.4rem; color: #67418a; font-size: 1rem; }
-[id="2027-01-08"] .program > p { margin: 0 0 1rem 9.7rem; }
-[id="2027-01-08"] .program blockquote {
-  margin: 1rem 2rem 1rem 11.7rem;
-  padding-left: 1rem;
-  border-left: 3px solid #67418a;
-  font-style: italic;
-}
-@media (max-width: 53rem) {
-  [id="2027-01-08"] .program span { display: block; }
-  [id="2027-01-08"] .program > p { margin-left: 0; }
-  [id="2027-01-08"] .program blockquote { margin-left: 1rem; }
-}
-</style>
-</head>
-<body>
-<!--#include file="top_nav_bar.shtml" -->
-<!--#include file="video_header.html" -->
-<section id="main">
-  <div class="event-card">
-    Friday Night Waltz has mostly waltzes in the dances and classes, along with polka, tango, swing, salsa, line
-    dances and mixers.
-    People come from all over the Bay Area.
-    People are friendly. The atmosphere is warm and welcoming.
-    Partners are not needed. We rotate rapidly in classes.
-    Casual comfortable attire. All ages. To get on our email list, send a request to:<a href="mailto:info@FridayNightWaltz.com">&nbsp;info@FridayNightWaltz.com</a> or find us on <a href="https://www.facebook.com/groups/FridayNightWaltz/about/">Facebook</a>.</div>
+      <section class="welcome">
+        <a class="welcome-photo" href="images/richard_and_rocky.jpg" target="_blank" rel="noopener" aria-label="View the full-size photo of Richard and Rocky at Friday Night Waltz (opens in a new tab)">
+          <img src="images/richard_and_rocky_640.jpg" width="640" height="360" alt="Richard and Rocky at Friday Night Waltz">
+        </a>
+        <div>
+          <h1>Welcome to Friday Night Waltz</h1>
+          <p>Join us in Palo Alto for an evening of waltz, polka, tango, swing, salsa, line dances and mixers. Dancers of all ages come from across the Bay Area. No partner needed. Casual attire.</p>
+          <div class="social">
+            <a href="mailto:info@FridayNightWaltz.com?subject=Please%20add%20me%20to%20the%20email%20list"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="5" width="20" height="14" rx="2"/><path d="m3 6 9 7 9-7"/></svg>Join our email list</a>
+            <a href="https://www.facebook.com/groups/FridayNightWaltz/about/"><svg viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><circle cx="12" cy="12" r="11"/><path fill="white" d="M10 23v-9H7v-3h3V9q0-5 7-4v3q-4-.5-3.5 3H17l-.5 3h-3v9Z"/></svg>Facebook group</a>
+          </div>
+        </div>
+      </section>
+      <div class="schedule">
+        <h2>Upcoming Dances</h2>
+        <details>
+          <summary>
+            Jump to month
+          </summary>
+          <div>
+            <a href="#2026-12-18">December 2026</a>
+            <a href="#2027-01-01">January 2027</a>
+            <a href="#2027-02-05">February 2027</a>
+            <a href="#2027-03-05">March 2027</a>
+            <a href="#2027-04-02">April 2027</a>
+            <a href="#2027-05-07">May 2027</a>
+            <a href="#2027-06-04">June 2027</a>
+            <a href="#2027-07-02">July 2027</a>
+            <a href="#2027-08-06">August 2027</a>
+            <a href="#2027-09-03">September 2027</a>
+            <a href="#2027-10-01">October 2027</a>
+            <a href="#2027-11-05">November 2027</a>
+            <a href="#2027-12-03">December 2027</a>
+          </div>
+        </details>
+      </div>
 
-<article class="event-card" id="2026-12-18">
-<h2>
-  <time class="event-date" datetime="2026-12-18">Friday, December 18, 2026</time>
-  <span class="event-title">The Anastasia Waltz</span>
-</h2>
-<p>Warm up your December learning these snowy waltz dances.
-Celebrate our winter holidays with dances from the frozen hinterlands of Norway and Russia.</p>
+      <article class="event-card" id="2026-12-18">
+        <h2>
+          <span class="calendar" aria-hidden="true"><span>Dec</span>18</span>
+          <time datetime="2026-12-18">Friday, December 18, 2026</time>
+          <span class="event-title">The Anastasia Waltz</span>
+        </h2>
+        <p class="byline">Classes with Peggy Pollard<span>DJ John Bauer</span></p>
+        <p>Warm up your December with two winter waltzes from Norway and Russia.</p>
+        <div class="program">
+          <h3><span>7:15 – 8:00 pm</span> Oslo Waltz Mixer</h3>
+          <p>Learn a popular rotary waltz mixer, perfect for fending off the winter chill.</p>
+          <h3><span>8:00 – 9:00 pm</span> The Anastasia Waltz</h3>
+          <p>Dance to “Once Upon a December” from the animated movie <i>Anastasia</i>, inspired by the scene where the imperial family floats above the ballroom floor.</p>
+          <h3><span>9:00 – 11:45 pm</span> Social dancing with DJ John Bauer</h3>
+        </div>
+        <details>
+          <summary>
+            About Peggy and John
+          </summary>
+          <div class="teacher-entry">
+            <img class="teacher-pic" src="images/peggy_200.jpg" alt="Peggy Pollard" width="200" loading="lazy">
+            <div class="teacher-content">
+              <h3>Peggy Pollard</h3>
+              <p>Peggy is a longtime Friday Night Waltz dancer and teacher. Peggy is the founder of Santa Cruz Waltz & Swing, and has taught Waltz, Swing and Ballroom dancing since 2010 in Santa Cruz and in India, Uganda, China, Korea and Japan.</p>
+            </div>
+          </div>
+          <div class="teacher-entry">
+            <img class="teacher-pic" src="images/john%20bauer_200.jpg" alt="John Bauer" width="200" loading="lazy">
+            <div class="teacher-content">
+              <h3>John Bauer</h3>
+              <p>John Bauer has been at Friday Night Waltz since the very beginning. When he's not dancing, John enjoys Dance Dance Revolution, working at Stanford NLP, and driving his kids to the rink.</p>
+            </div>
+          </div>
+        </details>
+        <details>
+          <summary>
+            Admission, location and parking
+          </summary>
+          <p>$15 general admission or $10 for students with ID. Pay at the door with cash, credit card or Apple Pay. We don’t accept Venmo.</p>
+          <p><a href="faq.shtml#location">First United Methodist Church</a>, upstairs Fellowship Hall, 625 Hamilton Avenue at Byron Street, Palo Alto. <a href="faq.shtml#parking">Parking information</a></p>
+        </details>
+      </article>
 
-    <p>Peggy is a longtime Friday Night Waltz dancer and teacher. Peggy is the founder of Santa Cruz Waltz & Swing, and has taught Waltz, Swing and Ballroom dancing since 2010 in Santa Cruz and in India, Uganda, China, Korea and Japan.</p>
+      <article class="event-card" id="2026-12-25">
+        <h2>
+          <span class="calendar" aria-hidden="true"><span>Dec</span>25</span>
+          <time datetime="2026-12-25">Friday, December 25, 2026</time>
+          <span class="event-title">Closed for Christmas</span>
+        </h2>
+      </article>
 
-<div class="teacher-entry">
-  <img class="teacher-pic" src="images/peggy_200.jpg" alt="Peggy Pollard" width="200">
-  <div class="teacher-content">
-<h3>7:15 &ndash; 8:00 pm Class I: Oslo Waltz Mixer</h3> 
-The world’s most popular rotary waltz mixer, perfect for fending off winter chill inside your alpine cabin in the Norwegian Fjords, near my ancestral home.
- 
-<h3>8:00 &ndash; 9:00 pm Class II: The Anastasia Waltz Class</h3>
-<p>The Anastasia Waltz is a choreography based on the song “Once Upon a December” from the animated movie Anastasia, during which ghosts of the imperial family danced so delightfully in their magnificent palace ballrooms that they floated heavenward into the ceiling.</p>
-  </div>
-</div>
+      <article class="event-card" id="2027-01-01">
+        <h2>
+          <span class="calendar" aria-hidden="true"><span>Jan</span>1</span>
+          <time datetime="2027-01-01">Friday, January 1, 2027</time>
+          <span class="event-title">Closed for New Year's Day</span>
+        </h2>
+      </article>
 
-
-<h3>9:00 - 11:45 pm John Bauer is DJing tonight.</h3>
-<div class="teacher-entry">
-  <img class="teacher-pic" src="images/john%20bauer_200.jpg" alt="John Bauer" width="200">
-  <div class="teacher-content">
-    <p>John Bauer has been at Friday Night Waltz since the very beginning. When he's not dancing, John enjoys Dance Dance Revolution, working at Stanford NLP, and driving his kids to the rink.</p>
-  </div>
-</div>
-
-  <!--#include file="include/extra.htm" -->
-</article>
-<article class="event-card" id="2026-12-25">
-<h2>
-  <time class="event-date" datetime="2026-12-25">Friday, December 25, 2026</time>
-  <span class="event-title">Closed for Christmas</span>
-</h2>
-
-</article>
-<article class="event-card" id="2027-01-01">
-<h2>
-  <time class="event-date" datetime="2027-01-01">Friday, January 1, 2027</time>
-  <span class="event-title">Closed for New Year's Day</span>
-</h2>
-</article>
-
-<article class="event-card" id="2027-01-08">
-<h2>
-  <time class="event-date" datetime="2027-01-08">Friday, January 8, 2027</time>
-  <span class="event-title">Beginning Waltz with Richard Powers</span>
-</h2>
-<div class="teacher-entry">
-  <img class="teacher-pic" src="images/richardpowershead.jpg" alt="Richard Powers" width="200">
-  <div class="teacher-content">
-    <p>Richard Powers is one of the world's foremost experts in American social dance, noted for his choreographies for dozens of stage productions
-    and films, and his workshops around the world. Richard has taught dance in Paris, London, Rome, Venice, Spoleto, Prague, Vienna, Geneva, Seville, Edinburgh,
-    St. Petersburg, Krakow, Moscow, Kirov, Kyoto and Tokyo, including 22 workshops in Russia, 29 in France, and 28 in Japan. He has been researching and
-    reconstructing historic social dances for almost fifty years, and is currently a full-time instructor at Stanford's Dance Division. Selected
-    by the Centennial Issue of Stanford Magazine as one of Stanford University's most notable graduates of its first century, Richard was also
-    awarded the Lloyd W. Dinkelspiel Award for distinctive and exceptional contributions to education at Stanford University.</p>
-  </div>
-</div>
-
-<div class="program">
-<h3><span>7:15 – 9:00 pm</span>Richard's Once a Year introduction to Waltz!</h3>
+      <article class="event-card" id="2027-01-08">
+        <h2>
+          <span class="calendar" aria-hidden="true"><span>Jan</span>8</span>
+          <time datetime="2027-01-08">Friday, January 8, 2027</time>
+          <span class="event-title">Beginning Waltz with Richard Powers</span>
+        </h2>
+        <p class="byline">Classes and DJ music by Richard Powers</p>
+        <div class="program">
+          <h3><span>7:15 – 9:00 pm</span>Richard's Once a Year introduction to Waltz!</h3>
 <p>THE BEST INTRODUCTION TO WALTZING, from basics to soaring!  Learn everything in less than two hours, from the waltz fundamentals to smoother and more enjoyable waltzing.  This the ideal way to ramp up your waltzing for Friday Night Waltz, and also for the Stanford Viennese Ball coming up soon.</p>
 
 <p>This is the original waltz, also known as Rotary Waltz and Natural Turn Waltz, and is the most widely known waltz in the world.</p>
@@ -117,618 +145,1301 @@ The world’s most popular rotary waltz mixer, perfect for fending off winter ch
 <p>— Goethe</p>
 
 <p>If you already waltz, come for dozens of pointers to make your waltzing even better, and also to help beginners be successful. If you're a beginner, please arrive at 7:15pm for the first steps. Richard teaches Introductory Waltz at Friday Night Waltz only once a year. Don't miss this class!</p>
-</div>
 
-<h3>9:00 &ndash; 11:45 pm Richard Powers is DJing tonight.</h3>
-<p>Dance Party will feature Richard's all-time favorite dance music for waltz, swing, tango, cross-step waltz, bachata, West Coast Swing, cha cha, BNP, salsa, Tokyo Polka, Lindy, NC2S, Romany Polka, hustle, Shim Sham, and more!</p>
+          <h3><span>9:00 – 11:45 pm</span> Social dancing with DJ Richard Powers</h3>
+        </div>
+        <details>
+          <summary>
+            About Richard
+          </summary>
+          <div class="teacher-entry">
+            <img class="teacher-pic" src="images/richardpowershead.jpg" alt="Richard Powers" width="200" loading="lazy">
+            <div class="teacher-content">
+              <h3>Richard Powers</h3>
+              <p>Richard Powers is one of the world's foremost experts in American social dance, noted for his choreographies for dozens of stage productions
+                and films, and his workshops around the world. Richard has taught dance in Paris, London, Rome, Venice, Spoleto, Prague, Vienna, Geneva, Seville, Edinburgh,
+                St. Petersburg, Krakow, Moscow, Kirov, Kyoto and Tokyo, including 22 workshops in Russia, 29 in France, and 28 in Japan. He has been researching and
+                reconstructing historic social dances for almost fifty years, and is currently a full-time instructor at Stanford's Dance Division. Selected
+                by the Centennial Issue of Stanford Magazine as one of Stanford University's most notable graduates of its first century, Richard was also
+                awarded the Lloyd W. Dinkelspiel Award for distinctive and exceptional contributions to education at Stanford University.</p>
+            </div>
+          </div>
+        </details>
+        <details>
+          <summary>
+            Admission, location and parking
+          </summary>
+          <p>$15 general admission or $10 for students with ID. Pay at the door with cash, credit card or Apple Pay. We don’t accept Venmo.</p>
+          <p><a href="faq.shtml#location">First United Methodist Church</a>, upstairs Fellowship Hall, 625 Hamilton Avenue at Byron Street, Palo Alto. <a href="faq.shtml#parking">Parking information</a></p>
+        </details>
+      </article>
 
-<div class="teacher-entry">
-  <img class="teacher-pic" src="images/RichardPowers.jpg" alt="Richard Powers DJing" width="200">
-  <div class="teacher-content">
-    
-  </div>
-</div>
+      <article class="event-card" id="2027-01-15">
+        <h2>
+          <span class="calendar" aria-hidden="true"><span>Jan</span>15</span>
+          <time datetime="2027-01-15">Friday, January 15, 2027</time>
+          <span class="event-title">Closed: The floor is being refinished.</span>
+        </h2>
+      </article>
 
-  <!--#include file="include/extra.htm" -->
-</article>
-<article class="event-card" id="2027-01-15">
-<h2>
-  <time class="event-date" datetime="2027-01-15">Friday, January 15, 2027</time>
-  <span class="event-title">Closed: The floor is being refinished.</span>
-</h2>
-</article>
-<article class="event-card" id="2027-01-22">
-<h2>
-  <time class="event-date" datetime="2027-01-22">Friday, January 22, 2027</time>
-  <span class="event-title">Rotary Waltz with Akshay Smit & Ness</span>
-</h2>
-<div class="teacher-entry">
-  <img class="teacher-pic" src="images/akshay_smit_200.jpg" alt="Akshay Smit" width="200">
-  <div class="teacher-content">
-	<h3>Akshay Smit</h3>
-    <p>Akshay was a member of the Stanford Viennese Ball Opening Committee from 2022 through 2025, and was choreographer of the 47th Stanford Viennese Ball in February 2025 (<a href="https://youtu.be/OecToTxPurk?si=oQ5FTxbkQ2nlC99w">Waltz</a> and <a href="https://youtu.be/ef7KNEIakik?si=j4WkANy1hfKvrY86">Polka</a>). Akshay has taught numerous social dance workshops in and around Stanford and become deeply embedded in several other dance styles and dance-adjacent hobbies.</p>
-  </div>
-</div>
-<div class="teacher-entry">
-  <img class="teacher-pic" src="images/ness_200.jpg" alt="Ness Arikan" width="200">
-  <div class="teacher-content">
-       <h3>Ness Arikan</h3> 
-<p>Ness is a lover of all social dance. She particularly enjoys Waltz, Polka, and Lindy Hop. She has performed as a member of the 48th Stanford Viennese Ball Opening Committee and was a choreographer for the Opening & Friends performance in spring of 2026. She has also taught waltz and polka workshops on the Stanford campus as well as at Friday Night Waltz.</p>
-  </div>
-</div>
+      <article class="event-card" id="2027-01-22">
+        <h2>
+          <span class="calendar" aria-hidden="true"><span>Jan</span>22</span>
+          <time datetime="2027-01-22">Friday, January 22, 2027</time>
+          <span class="event-title">Rotary Waltz with Akshay Smit & Ness</span>
+        </h2>
+        <p class="byline">Classes with Akshay Smit and Ness Arikan</p>
+        <div class="program">
+          <h3><span>7:15 – 8:00 pm</span> First class to be announced</h3>
+          <h3><span>8:00 – 9:00 pm</span> Second class to be announced</h3>
+          <h3><span>9:00 – 11:45 pm</span> Social dancing</h3>
+        </div>
+        <details>
+          <summary>
+            About Akshay and Ness
+          </summary>
+          <div class="teacher-entry">
+            <img class="teacher-pic" src="images/akshay_smit_200.jpg" alt="Akshay Smit" width="200" loading="lazy">
+            <div class="teacher-content">
+              <h3>Akshay Smit</h3>
+              <p>Akshay was a member of the Stanford Viennese Ball Opening Committee from 2022 through 2025, and was choreographer of the 47th Stanford Viennese Ball in February 2025 (<a href="https://youtu.be/OecToTxPurk?si=oQ5FTxbkQ2nlC99w">Waltz</a> and <a href="https://youtu.be/ef7KNEIakik?si=j4WkANy1hfKvrY86">Polka</a>). Akshay has taught numerous social dance workshops in and around Stanford and become deeply embedded in several other dance styles and dance-adjacent hobbies.</p>
+            </div>
+          </div>
+          <div class="teacher-entry">
+            <img class="teacher-pic" src="images/ness_200.jpg" alt="Ness Arikan" width="200" loading="lazy">
+            <div class="teacher-content">
+              <h3>Ness Arikan</h3>
+              <p>Ness is a lover of all social dance. She particularly enjoys Waltz, Polka, and Lindy Hop. She has performed as a member of the 48th Stanford Viennese Ball Opening Committee and was a choreographer for the Opening & Friends performance in spring of 2026. She has also taught waltz and polka workshops on the Stanford campus as well as at Friday Night Waltz.</p>
+            </div>
+          </div>
+        </details>
+        <details>
+          <summary>
+            Admission, location and parking
+          </summary>
+          <p>$15 general admission or $10 for students with ID. Pay at the door with cash, credit card or Apple Pay. We don’t accept Venmo.</p>
+          <p><a href="faq.shtml#location">First United Methodist Church</a>, upstairs Fellowship Hall, 625 Hamilton Avenue at Byron Street, Palo Alto. <a href="faq.shtml#parking">Parking information</a></p>
+        </details>
+      </article>
 
-<h3>7:15 &ndash; 8:00 pm Class I: TBD</h3>
+      <article class="event-card" id="2027-01-29">
+        <h2>
+          <span class="calendar" aria-hidden="true"><span>Jan</span>29</span>
+          <time datetime="2027-01-29">Friday, January 29, 2027</time>
+          <span class="event-title">Beginning Cross-Step Waltz with Richard Powers</span>
+        </h2>
+        <p class="byline">Classes and DJ music by Richard Powers</p>
+        <div class="program">
+          <h3><span>7:15 – 8:00 pm</span> First class to be announced</h3>
+          <h3><span>8:00 – 9:00 pm</span> Second class to be announced</h3>
+          <h3><span>9:00 – 11:45 pm</span> Social dancing with DJ Richard Powers</h3>
+        </div>
+        <details>
+          <summary>
+            About Richard
+          </summary>
+          <div class="teacher-entry">
+            <img class="teacher-pic" src="images/richardpowershead.jpg" alt="Richard Powers" width="200" loading="lazy">
+            <div class="teacher-content">
+              <h3>Richard Powers</h3>
+              <p>Richard Powers is one of the world's foremost experts in American social dance, noted for his choreographies for dozens of stage productions
+                and films, and his workshops around the world. Richard has taught dance in Paris, London, Rome, Venice, Spoleto, Prague, Vienna, Geneva, Seville, Edinburgh,
+                St. Petersburg, Krakow, Moscow, Kirov, Kyoto and Tokyo, including 22 workshops in Russia, 29 in France, and 28 in Japan. He has been researching and
+                reconstructing historic social dances for almost fifty years, and is currently a full-time instructor at Stanford's Dance Division. Selected
+                by the Centennial Issue of Stanford Magazine as one of Stanford University's most notable graduates of its first century, Richard was also
+                awarded the Lloyd W. Dinkelspiel Award for distinctive and exceptional contributions to education at Stanford University.</p>
+            </div>
+          </div>
+        </details>
+        <details>
+          <summary>
+            Admission, location and parking
+          </summary>
+          <p>$15 general admission or $10 for students with ID. Pay at the door with cash, credit card or Apple Pay. We don’t accept Venmo.</p>
+          <p><a href="faq.shtml#location">First United Methodist Church</a>, upstairs Fellowship Hall, 625 Hamilton Avenue at Byron Street, Palo Alto. <a href="faq.shtml#parking">Parking information</a></p>
+        </details>
+      </article>
 
-<h3>8:00 &ndash; 9:00 pm Class II: TBD</h3>
+      <article class="event-card" id="2027-02-05">
+        <h2>
+          <span class="calendar" aria-hidden="true"><span>Feb</span>5</span>
+          <time datetime="2027-02-05">Friday, February 5, 2027</time>
+          <span class="event-title">Friday Night Waltz</span>
+        </h2>
+        <p class="byline">DJ Lisa J</p>
+        <div class="program">
+          <h3><span>7:15 – 8:00 pm</span> First class to be announced</h3>
+          <h3><span>8:00 – 9:00 pm</span> Second class to be announced</h3>
+          <h3><span>9:00 – 11:45 pm</span> Social dancing with DJ Lisa J</h3>
+        </div>
+        <details>
+          <summary>
+            About Lisa
+          </summary>
+          <div class="teacher-entry">
+            <img class="teacher-pic" src="images/lisa_200.jpg" alt="Lisa J" width="200" loading="lazy">
+            <div class="teacher-content">
+              <h3>Lisa J</h3>
+              <p>Lisa's a longtime dancer who joined the Friday Night Waltz DJ team in 2023, where her devotion to creating a great dance experience has made her a fan favorite. She combines old classics and FNW specialties with an eclectic mix of her own favorite music including heavy metal, international pop, and modern hits. Lisa's DJ sets are marked by sweeping waltzes and high-energy dance music that's guaranteed to get your feet tapping!</p>
+            </div>
+          </div>
+        </details>
+        <details>
+          <summary>
+            Admission, location and parking
+          </summary>
+          <p>$15 general admission or $10 for students with ID. Pay at the door with cash, credit card or Apple Pay. We don’t accept Venmo.</p>
+          <p><a href="faq.shtml#location">First United Methodist Church</a>, upstairs Fellowship Hall, 625 Hamilton Avenue at Byron Street, Palo Alto. <a href="faq.shtml#parking">Parking information</a></p>
+        </details>
+      </article>
 
-<h3>9:00 &ndash; 11:45 pm Social dancing</h3>
+      <article class="event-card" id="2027-02-12">
+        <h2>
+          <span class="calendar" aria-hidden="true"><span>Feb</span>12</span>
+          <time datetime="2027-02-12">Friday, February 12, 2027</time>
+          <span class="event-title">Romany Polka with Richard Powers</span>
+        </h2>
+        <p class="byline">Classes and DJ music by Richard Powers</p>
+        <div class="program">
+          <h3><span>7:15 – 8:00 pm</span> First class to be announced</h3>
+          <h3><span>8:00 – 9:00 pm</span> Second class to be announced</h3>
+          <h3><span>9:00 – 11:45 pm</span> Social dancing with DJ Richard Powers</h3>
+        </div>
+        <details>
+          <summary>
+            About Richard
+          </summary>
+          <div class="teacher-entry">
+            <img class="teacher-pic" src="images/richardpowershead.jpg" alt="Richard Powers" width="200" loading="lazy">
+            <div class="teacher-content">
+              <h3>Richard Powers</h3>
+              <p>Richard Powers is one of the world's foremost experts in American social dance, noted for his choreographies for dozens of stage productions
+                and films, and his workshops around the world. Richard has taught dance in Paris, London, Rome, Venice, Spoleto, Prague, Vienna, Geneva, Seville, Edinburgh,
+                St. Petersburg, Krakow, Moscow, Kirov, Kyoto and Tokyo, including 22 workshops in Russia, 29 in France, and 28 in Japan. He has been researching and
+                reconstructing historic social dances for almost fifty years, and is currently a full-time instructor at Stanford's Dance Division. Selected
+                by the Centennial Issue of Stanford Magazine as one of Stanford University's most notable graduates of its first century, Richard was also
+                awarded the Lloyd W. Dinkelspiel Award for distinctive and exceptional contributions to education at Stanford University.</p>
+            </div>
+          </div>
+        </details>
+        <details>
+          <summary>
+            Admission, location and parking
+          </summary>
+          <p>$15 general admission or $10 for students with ID. Pay at the door with cash, credit card or Apple Pay. We don’t accept Venmo.</p>
+          <p><a href="faq.shtml#location">First United Methodist Church</a>, upstairs Fellowship Hall, 625 Hamilton Avenue at Byron Street, Palo Alto. <a href="faq.shtml#parking">Parking information</a></p>
+        </details>
+      </article>
 
-  <!--#include file="include/extra.htm" -->
-</article>
-<article class="event-card" id="2027-01-29">
-<h2>
-  <time class="event-date" datetime="2027-01-29">Friday, January 29, 2027</time>
-  <span class="event-title">Beginning Cross-Step Waltz with Richard Powers</span>
-</h2>
-<div class="teacher-entry">
-  <img class="teacher-pic" src="images/richardpowershead.jpg" alt="Richard Powers" width="200">
-  <div class="teacher-content">
-    <p>Richard Powers is one of the world's foremost experts in American social dance, noted for his choreographies for dozens of stage productions
-    and films, and his workshops around the world. Richard has taught dance in Paris, London, Rome, Venice, Spoleto, Prague, Vienna, Geneva, Seville, Edinburgh,
-    St. Petersburg, Krakow, Moscow, Kirov, Kyoto and Tokyo, including 22 workshops in Russia, 29 in France, and 28 in Japan. He has been researching and
-    reconstructing historic social dances for almost fifty years, and is currently a full-time instructor at Stanford's Dance Division. Selected
-    by the Centennial Issue of Stanford Magazine as one of Stanford University's most notable graduates of its first century, Richard was also
-    awarded the Lloyd W. Dinkelspiel Award for distinctive and exceptional contributions to education at Stanford University.</p>
-  </div>
-</div>
+      <article class="event-card" id="2027-02-19">
+        <h2>
+          <span class="calendar" aria-hidden="true"><span>Feb</span>19</span>
+          <time datetime="2027-02-19">Friday, February 19, 2027</time>
+          <span class="event-title">Friday Night Waltz</span>
+        </h2>
+        <p class="byline">DJ Caroline Vurlumis</p>
+        <div class="program">
+          <h3><span>7:15 – 8:00 pm</span> First class to be announced</h3>
+          <h3><span>8:00 – 9:00 pm</span> Second class to be announced</h3>
+          <h3><span>9:00 – 11:45 pm</span> Social dancing with DJ Caroline Vurlumis</h3>
+        </div>
+        <details>
+          <summary>
+            About Caroline
+          </summary>
+          <div class="teacher-entry">
+            <img class="teacher-pic" src="images/caroline_200.jpg" alt="Caroline Vurlumis" width="200" loading="lazy">
+            <div class="teacher-content">
+              <h3>Caroline Vurlumis</h3>
+              <p>Caroline has been dancing for years and started her dance journey with Irish step dancing and attending Victorian balls to avoid those awkward middle and high-school dances! Caroline is a co-organizer of East Bay Waltz’s monthly dance in Berkeley and enjoys teaching and DJing. She both follows and leads so ask her for a dance for a waltz, west coast swing, fusion, any Latin dance, or a mix of them all!</p>
+            </div>
+          </div>
+        </details>
+        <details>
+          <summary>
+            Admission, location and parking
+          </summary>
+          <p>$15 general admission or $10 for students with ID. Pay at the door with cash, credit card or Apple Pay. We don’t accept Venmo.</p>
+          <p><a href="faq.shtml#location">First United Methodist Church</a>, upstairs Fellowship Hall, 625 Hamilton Avenue at Byron Street, Palo Alto. <a href="faq.shtml#parking">Parking information</a></p>
+        </details>
+      </article>
 
-<h3>7:15 &ndash; 8:00 pm Class I: TBD</h3>
+      <article class="event-card" id="2027-02-26">
+        <h2>
+          <span class="calendar" aria-hidden="true"><span>Feb</span>26</span>
+          <time datetime="2027-02-26">Friday, February 26, 2027</time>
+          <span class="event-title">Hustle Night</span>
+        </h2>
+        <p class="byline">Classes with Brandon Hoang and Mirabel Miscala<span>DJ John Bauer</span></p>
+        <div class="program">
+          <h3><span>7:15 – 8:00 pm</span> First class to be announced</h3>
+          <h3><span>8:00 – 9:00 pm</span> Second class to be announced</h3>
+          <h3><span>9:00 – 11:45 pm</span> Social dancing with DJ John Bauer</h3>
+        </div>
+        <details>
+          <summary>
+            About Brandon, Mirabel, and John
+          </summary>
+          <div class="teacher-entry">
+            <img class="teacher-pic" src="images/brandon_200.jpg" alt="Brandon Hoang" width="200" loading="lazy">
+            <div class="teacher-content">
+              <h3>Brandon Hoang</h3>
+              <p>Brandon is a former collegiate Dancesport competitor specializing in International Latin who competed at various competitions throughout California. He is also a social dance instructor and performer for FanimeCon's&nbsp;Black &amp; White Ball, North America's largest anime convention ball event, and has volunteered with them since 2013. He is experienced in most ballroom and nightclub partner dances and loves to share what he knows. Currently, he is working to grow the Latin Hustle community in the Bay Area and has participated in various global Latin Hustle events representing the Bay Area. His love for house, funk, and R&amp;B drives his love of all things Latin Hustle!</p> <p>Outside of dance, Brandon is a full-time Engineer and part-time professional photographer specializing in weddings, portraiture, and events.</p>
+            </div>
+          </div>
+          <div class="teacher-entry">
+            <img class="teacher-pic" src="images/mirabel_200.jpg" alt="Mirabel Miscala" width="200" loading="lazy">
+            <div class="teacher-content">
+              <h3>Mirabel Miscala</h3>
+              <p>Mirabel began her dance journey as a competitor and Latin ballroom coach for San Jose State University's Ballroom Dancesport team, participating in collegiate competitions throughout the Bay Area. She is currently a social dance instructor and performer for FanimeCon's Black & White Ball, North America's largest anime convention ball event, and has volunteered with them since 2010. Mirabel loves teaching the joy of dance to newcomers and advanced dancers alike, and has a love for high-energy dances, like swing—and especially the Latin Hustle. In the 1970s, her aunt was in the first generation of dancers who taught and danced in the era of hustle, and trained and danced alongside the great original hustle dancers in New York; this dance runs in the family! Outside of dance, Mirabel moonlights as an on-camera actress and filmmaker, and is a teacher and coach for aspiring actors at a local studio in the South Bay.</p>
+            </div>
+          </div>
+          <div class="teacher-entry">
+            <img class="teacher-pic" src="images/john%20bauer_200.jpg" alt="John Bauer" width="200" loading="lazy">
+            <div class="teacher-content">
+              <h3>John Bauer</h3>
+              <p>John Bauer has been at Friday Night Waltz since the very beginning. When he's not dancing, John enjoys Dance Dance Revolution, working at Stanford NLP, and driving his kids to the rink.</p>
+            </div>
+          </div>
+        </details>
+        <details>
+          <summary>
+            Admission, location and parking
+          </summary>
+          <p>$15 general admission or $10 for students with ID. Pay at the door with cash, credit card or Apple Pay. We don’t accept Venmo.</p>
+          <p><a href="faq.shtml#location">First United Methodist Church</a>, upstairs Fellowship Hall, 625 Hamilton Avenue at Byron Street, Palo Alto. <a href="faq.shtml#parking">Parking information</a></p>
+        </details>
+      </article>
 
-<h3>8:00 &ndash; 9:00 pm Class II: TBD</h3>
+      <article class="event-card" id="2027-03-05">
+        <h2>
+          <span class="calendar" aria-hidden="true"><span>Mar</span>5</span>
+          <time datetime="2027-03-05">Friday, March 5, 2027</time>
+          <span class="event-title">Movie Music</span>
+        </h2>
+        <p class="byline">Classes and DJ music by Richard Powers</p>
+        <div class="program">
+          <h3><span>7:15 – 8:00 pm</span> First class to be announced</h3>
+          <h3><span>8:00 – 9:00 pm</span> Second class to be announced</h3>
+          <h3><span>9:00 – 11:45 pm</span> Social dancing with DJ Richard Powers</h3>
+        </div>
+        <details>
+          <summary>
+            About Richard
+          </summary>
+          <div class="teacher-entry">
+            <img class="teacher-pic" src="images/richardpowershead.jpg" alt="Richard Powers" width="200" loading="lazy">
+            <div class="teacher-content">
+              <h3>Richard Powers</h3>
+              <p>Richard Powers is one of the world's foremost experts in American social dance, noted for his choreographies for dozens of stage productions
+                and films, and his workshops around the world. Richard has taught dance in Paris, London, Rome, Venice, Spoleto, Prague, Vienna, Geneva, Seville, Edinburgh,
+                St. Petersburg, Krakow, Moscow, Kirov, Kyoto and Tokyo, including 22 workshops in Russia, 29 in France, and 28 in Japan. He has been researching and
+                reconstructing historic social dances for almost fifty years, and is currently a full-time instructor at Stanford's Dance Division. Selected
+                by the Centennial Issue of Stanford Magazine as one of Stanford University's most notable graduates of its first century, Richard was also
+                awarded the Lloyd W. Dinkelspiel Award for distinctive and exceptional contributions to education at Stanford University.</p>
+            </div>
+          </div>
+        </details>
+        <details>
+          <summary>
+            Admission, location and parking
+          </summary>
+          <p>$15 general admission or $10 for students with ID. Pay at the door with cash, credit card or Apple Pay. We don’t accept Venmo.</p>
+          <p><a href="faq.shtml#location">First United Methodist Church</a>, upstairs Fellowship Hall, 625 Hamilton Avenue at Byron Street, Palo Alto. <a href="faq.shtml#parking">Parking information</a></p>
+        </details>
+      </article>
 
-<h3>9:00 &ndash; 11:45 pm Richard Powers is DJing tonight.</h3>
-<div class="teacher-entry">
-  <img class="teacher-pic" src="images/RichardPowers.jpg" alt="Richard Powers DJing" width="200">
-  <div class="teacher-content">
-    
-  </div>
-</div>
+      <article class="event-card" id="2027-03-12">
+        <h2>
+          <span class="calendar" aria-hidden="true"><span>Mar</span>12</span>
+          <time datetime="2027-03-12">Friday, March 12, 2027</time>
+          <span class="event-title">Cross-step Waltz with Sharon and Jordan</span>
+        </h2>
+        <p class="byline">Classes with Sharon and Jordan</p>
+        <div class="program">
+          <h3><span>7:15 – 8:00 pm</span> Cross-step waltz and variations</h3>
+          <h3><span>8:00 – 9:00 pm</span> Cross-step waltz mixer and Tokyo Polka!</h3>
+          <h3><span>9:00 – 11:45 pm</span> Social dancing</h3>
+        </div>
+        <details>
+          <summary>
+            About Sharon and Jordan
+          </summary>
+          <div class="teacher-entry">
+            <img class="teacher-pic" src="images/sharon_and_jordan_200.jpg" alt="Sharon and Jordan" width="200" loading="lazy">
+            <div class="teacher-content">
+              <h3>Sharon and Jordan</h3>
+              <p>Sharon and Jordan have been practicing and teaching social dance for the better part of a decade. They primarily focus on Waltz, Swing, Blues, and Fusion. Social dance is all about connection and enjoyment and they strive to prove true their motto that not only can anyone dance, but we can all have a great time doing it.</p>
+            </div>
+          </div>
+        </details>
+        <details>
+          <summary>
+            Admission, location and parking
+          </summary>
+          <p>$15 general admission or $10 for students with ID. Pay at the door with cash, credit card or Apple Pay. We don’t accept Venmo.</p>
+          <p><a href="faq.shtml#location">First United Methodist Church</a>, upstairs Fellowship Hall, 625 Hamilton Avenue at Byron Street, Palo Alto. <a href="faq.shtml#parking">Parking information</a></p>
+        </details>
+      </article>
 
-  <!--#include file="include/extra.htm" -->
-</article>
-<article class="event-card" id="2027-02-05">
-<h2>
-  <time class="event-date" datetime="2027-02-05">Friday, February 5, 2027</time>
-</h2>
+      <article class="event-card" id="2027-03-19">
+        <h2>
+          <span class="calendar" aria-hidden="true"><span>Mar</span>19</span>
+          <time datetime="2027-03-19">Friday, March 19, 2027</time>
+          <span class="event-title">Disney Night!</span>
+        </h2>
+        <p class="byline">Classes with Peggy Pollard<span>DJ Jason Anderson</span></p>
+        <div class="program">
+          <h3><span>7:15 – 8:00 pm</span> First class to be announced</h3>
+          <h3><span>8:00 – 9:00 pm</span> Second class to be announced</h3>
+          <h3><span>9:00 – 11:45 pm</span> Social dancing with DJ Jason Anderson</h3>
+        </div>
+        <details>
+          <summary>
+            About Peggy and Jason
+          </summary>
+          <div class="teacher-entry">
+            <img class="teacher-pic" src="images/peggy_200.jpg" alt="Peggy Pollard" width="200" loading="lazy">
+            <div class="teacher-content">
+              <h3>Peggy Pollard</h3>
+              <p>Peggy is a longtime Friday Night Waltz dancer and teacher. Peggy is the founder of Santa Cruz Waltz & Swing, and has taught Waltz, Swing and Ballroom dancing since 2010 in Santa Cruz and in India, Uganda, China, Korea and Japan.</p>
+            </div>
+          </div>
+          <div class="teacher-entry">
+            <img class="teacher-pic" src="images/jason_200.jpg" alt="Jason Anderson" width="200" loading="lazy">
+            <div class="teacher-content">
+              <h3>Jason Anderson</h3>
+              <p>Jason is one of the most popular DJs at Friday Night Waltz. He is responsible for several of our most popular theme nights, like tonight. He also is an excellent dancer, performing with The Academy of Danse Libre.</p>
+            </div>
+          </div>
+        </details>
+        <details>
+          <summary>
+            Admission, location and parking
+          </summary>
+          <p>$15 general admission or $10 for students with ID. Pay at the door with cash, credit card or Apple Pay. We don’t accept Venmo.</p>
+          <p><a href="faq.shtml#location">First United Methodist Church</a>, upstairs Fellowship Hall, 625 Hamilton Avenue at Byron Street, Palo Alto. <a href="faq.shtml#parking">Parking information</a></p>
+        </details>
+      </article>
 
-<h3>7:15 &ndash; 8:00 pm Class I: TBD</h3>
+      <article class="event-card" id="2027-03-26">
+        <h2>
+          <span class="calendar" aria-hidden="true"><span>Mar</span>26</span>
+          <time datetime="2027-03-26">Friday, March 26, 2027</time>
+          <span class="event-title">Argentine Tango with Karn Verma</span>
+        </h2>
+        <p class="byline">Classes with Karn Verma</p>
+        <div class="program">
+          <h3><span>7:15 – 8:00 pm</span> First class to be announced</h3>
+          <h3><span>8:00 – 9:00 pm</span> Second class to be announced</h3>
+          <h3><span>9:00 – 11:45 pm</span> Social dancing</h3>
+        </div>
+        <details>
+          <summary>
+            About Karn
+          </summary>
+          <div class="teacher-entry">
+            <img class="teacher-pic" src="images/karn_verma_200.jpg" alt="Karn Verma" width="200" loading="lazy">
+            <div class="teacher-content">
+              <h3>Karn Verma</h3>
+              <p>Karn Verma is a passionate dance instructor specializing in Argentine tango and Cross Step Waltz. His journey began at the age of seven, inspired by Michael Jackson, and later expanded during his studies at Stanford University, where he explored various social dances with Richard Powers' classes. After performing Salsa and Bachata with a Los Angeles-based company, he discovered Argentine tango in 2015, deepening his expertise with training in Buenos Aires and Rome under Pablo Veron. Karn has taught at Stanford's Bechtel International Center, Friday Night Waltz in Palo Alto, Jikoji Zen Center, and the Oshman Family JCC.</p> <p>In 2022, Karn founded Feeling Flow, a dance school dedicated to fostering connection and mindfulness through movement. His teaching integrates meditation, focusing on authenticity, flow, and musicality. With a strong emphasis on community building, he has introduced innovative events like live music milongas and structured tango series featuring experienced local instructors. Beyond dance, Karn is also involved in technology and healthcare innovation while practicing Zen and hosting Japanese tea ceremonies.</p>
+            </div>
+          </div>
+        </details>
+        <details>
+          <summary>
+            Admission, location and parking
+          </summary>
+          <p>$15 general admission or $10 for students with ID. Pay at the door with cash, credit card or Apple Pay. We don’t accept Venmo.</p>
+          <p><a href="faq.shtml#location">First United Methodist Church</a>, upstairs Fellowship Hall, 625 Hamilton Avenue at Byron Street, Palo Alto. <a href="faq.shtml#parking">Parking information</a></p>
+        </details>
+      </article>
 
-<h3>8:00 &ndash; 9:00 pm Class II: TBD</h3>
+      <article class="event-card" id="2027-04-02">
+        <h2>
+          <span class="calendar" aria-hidden="true"><span>Apr</span>2</span>
+          <time datetime="2027-04-02">Friday, April 2, 2027</time>
+          <span class="event-title">Odd Ball</span>
+        </h2>
+        <p class="byline">Classes and DJ music by Richard Powers</p>
+        <div class="program">
+          <h3><span>7:15 – 8:00 pm</span> First class to be announced</h3>
+          <h3><span>8:00 – 9:00 pm</span> Second class to be announced</h3>
+          <h3><span>9:00 – 11:45 pm</span> Social dancing with DJ Richard Powers</h3>
+        </div>
+        <details>
+          <summary>
+            About Richard
+          </summary>
+          <div class="teacher-entry">
+            <img class="teacher-pic" src="images/richardpowershead.jpg" alt="Richard Powers" width="200" loading="lazy">
+            <div class="teacher-content">
+              <h3>Richard Powers</h3>
+              <p>Richard Powers is one of the world's foremost experts in American social dance, noted for his choreographies for dozens of stage productions
+                and films, and his workshops around the world. Richard has taught dance in Paris, London, Rome, Venice, Spoleto, Prague, Vienna, Geneva, Seville, Edinburgh,
+                St. Petersburg, Krakow, Moscow, Kirov, Kyoto and Tokyo, including 22 workshops in Russia, 29 in France, and 28 in Japan. He has been researching and
+                reconstructing historic social dances for almost fifty years, and is currently a full-time instructor at Stanford's Dance Division. Selected
+                by the Centennial Issue of Stanford Magazine as one of Stanford University's most notable graduates of its first century, Richard was also
+                awarded the Lloyd W. Dinkelspiel Award for distinctive and exceptional contributions to education at Stanford University.</p>
+            </div>
+          </div>
+        </details>
+        <details>
+          <summary>
+            Admission, location and parking
+          </summary>
+          <p>$15 general admission or $10 for students with ID. Pay at the door with cash, credit card or Apple Pay. We don’t accept Venmo.</p>
+          <p><a href="faq.shtml#location">First United Methodist Church</a>, upstairs Fellowship Hall, 625 Hamilton Avenue at Byron Street, Palo Alto. <a href="faq.shtml#parking">Parking information</a></p>
+        </details>
+      </article>
 
-<h3>9:00 &ndash; 11:45 pm Lisa J is DJing tonight.</h3>
-<div class="teacher-entry">
-  <img class="teacher-pic" src="images/lisa_200.jpg" alt="Lisa J" width="200">
-  <div class="teacher-content">
-    <p>Lisa's a longtime dancer who joined the Friday Night Waltz DJ team in 2023, where her devotion to creating a great dance experience has made her a fan favorite. She combines old classics and FNW specialties with an eclectic mix of her own favorite music including heavy metal, international pop, and modern hits. Lisa's DJ sets are marked by sweeping waltzes and high-energy dance music that's guaranteed to get your feet tapping!</p>
-  </div>
-</div>
+      <article class="event-card" id="2027-04-09">
+        <h2>
+          <span class="calendar" aria-hidden="true"><span>Apr</span>9</span>
+          <time datetime="2027-04-09">Friday, April 9, 2027</time>
+          <span class="event-title">Friday Night Waltz</span>
+        </h2>
+        <p>Doors open at 7:00 pm. Please arrive 15 minutes before class to avoid the rush.</p>
+        <div class="program">
+          <h3><span>7:15 – 8:00 pm</span> First class</h3>
+          <h3><span>8:00 – 9:00 pm</span> Intermediate class</h3>
+          <h3><span>9:00 – 11:45 pm</span> Social dancing with DJ music</h3>
+        </div>
+        <details>
+          <summary>
+            Admission, location and parking
+          </summary>
+          <p>$15 general admission or $10 for students with ID. Pay at the door with cash, credit card or Apple Pay. We don’t accept Venmo.</p>
+          <p><a href="faq.shtml#location">First United Methodist Church</a>, upstairs Fellowship Hall, 625 Hamilton Avenue at Byron Street, Palo Alto. <a href="faq.shtml#parking">Parking information</a></p>
+        </details>
+      </article>
 
-  <!--#include file="include/extra.htm" -->
-</article>
-<article class="event-card" id="2027-02-12">
-<h2>
-  <time class="event-date" datetime="2027-02-12">Friday, February 12, 2027</time>
-  <span class="event-title">Romany Polka with Richard Powers</span>
-</h2>
-<div class="teacher-entry">
-  <img class="teacher-pic" src="images/richardpowershead.jpg" alt="Richard Powers" width="200">
-  <div class="teacher-content">
-    <p>Richard Powers is one of the world's foremost experts in American social dance, noted for his choreographies for dozens of stage productions
-    and films, and his workshops around the world. Richard has taught dance in Paris, London, Rome, Venice, Spoleto, Prague, Vienna, Geneva, Seville, Edinburgh,
-    St. Petersburg, Krakow, Moscow, Kirov, Kyoto and Tokyo, including 22 workshops in Russia, 29 in France, and 28 in Japan. He has been researching and
-    reconstructing historic social dances for almost fifty years, and is currently a full-time instructor at Stanford's Dance Division. Selected
-    by the Centennial Issue of Stanford Magazine as one of Stanford University's most notable graduates of its first century, Richard was also
-    awarded the Lloyd W. Dinkelspiel Award for distinctive and exceptional contributions to education at Stanford University.</p>
-  </div>
-</div>
+      <article class="event-card" id="2027-04-16">
+        <h2>
+          <span class="calendar" aria-hidden="true"><span>Apr</span>16</span>
+          <time datetime="2027-04-16">Friday, April 16, 2027</time>
+          <span class="event-title">Friday Night Waltz</span>
+        </h2>
+        <p>Doors open at 7:00 pm. Please arrive 15 minutes before class to avoid the rush.</p>
+        <div class="program">
+          <h3><span>7:15 – 8:00 pm</span> First class</h3>
+          <h3><span>8:00 – 9:00 pm</span> Intermediate class</h3>
+          <h3><span>9:00 – 11:45 pm</span> Social dancing with DJ music</h3>
+        </div>
+        <details>
+          <summary>
+            Admission, location and parking
+          </summary>
+          <p>$15 general admission or $10 for students with ID. Pay at the door with cash, credit card or Apple Pay. We don’t accept Venmo.</p>
+          <p><a href="faq.shtml#location">First United Methodist Church</a>, upstairs Fellowship Hall, 625 Hamilton Avenue at Byron Street, Palo Alto. <a href="faq.shtml#parking">Parking information</a></p>
+        </details>
+      </article>
 
-<h3>7:15 &ndash; 8:00 pm Class I: TBD</h3>
+      <article class="event-card" id="2027-04-23">
+        <h2>
+          <span class="calendar" aria-hidden="true"><span>Apr</span>23</span>
+          <time datetime="2027-04-23">Friday, April 23, 2027</time>
+          <span class="event-title">Anime and Fantasy</span>
+        </h2>
+        <p class="byline">Classes and DJ music by Richard Powers</p>
+        <div class="program">
+          <h3><span>7:15 – 8:00 pm</span> First class to be announced</h3>
+          <h3><span>8:00 – 9:00 pm</span> Second class to be announced</h3>
+          <h3><span>9:00 – 11:45 pm</span> Social dancing with DJ Richard Powers</h3>
+        </div>
+        <details>
+          <summary>
+            About Richard
+          </summary>
+          <div class="teacher-entry">
+            <img class="teacher-pic" src="images/richardpowershead.jpg" alt="Richard Powers" width="200" loading="lazy">
+            <div class="teacher-content">
+              <h3>Richard Powers</h3>
+              <p>Richard Powers is one of the world's foremost experts in American social dance, noted for his choreographies for dozens of stage productions
+                and films, and his workshops around the world. Richard has taught dance in Paris, London, Rome, Venice, Spoleto, Prague, Vienna, Geneva, Seville, Edinburgh,
+                St. Petersburg, Krakow, Moscow, Kirov, Kyoto and Tokyo, including 22 workshops in Russia, 29 in France, and 28 in Japan. He has been researching and
+                reconstructing historic social dances for almost fifty years, and is currently a full-time instructor at Stanford's Dance Division. Selected
+                by the Centennial Issue of Stanford Magazine as one of Stanford University's most notable graduates of its first century, Richard was also
+                awarded the Lloyd W. Dinkelspiel Award for distinctive and exceptional contributions to education at Stanford University.</p>
+            </div>
+          </div>
+        </details>
+        <details>
+          <summary>
+            Admission, location and parking
+          </summary>
+          <p>$15 general admission or $10 for students with ID. Pay at the door with cash, credit card or Apple Pay. We don’t accept Venmo.</p>
+          <p><a href="faq.shtml#location">First United Methodist Church</a>, upstairs Fellowship Hall, 625 Hamilton Avenue at Byron Street, Palo Alto. <a href="faq.shtml#parking">Parking information</a></p>
+        </details>
+      </article>
 
-<h3>8:00 &ndash; 9:00 pm Class II: TBD</h3>
+      <article class="event-card" id="2027-04-30">
+        <h2>
+          <span class="calendar" aria-hidden="true"><span>Apr</span>30</span>
+          <time datetime="2027-04-30">Friday, April 30, 2027</time>
+          <span class="event-title">Friday Night Waltz</span>
+        </h2>
+        <p>Doors open at 7:00 pm. Please arrive 15 minutes before class to avoid the rush.</p>
+        <div class="program">
+          <h3><span>7:15 – 8:00 pm</span> First class</h3>
+          <h3><span>8:00 – 9:00 pm</span> Intermediate class</h3>
+          <h3><span>9:00 – 11:45 pm</span> Social dancing with DJ music</h3>
+        </div>
+        <details>
+          <summary>
+            Admission, location and parking
+          </summary>
+          <p>$15 general admission or $10 for students with ID. Pay at the door with cash, credit card or Apple Pay. We don’t accept Venmo.</p>
+          <p><a href="faq.shtml#location">First United Methodist Church</a>, upstairs Fellowship Hall, 625 Hamilton Avenue at Byron Street, Palo Alto. <a href="faq.shtml#parking">Parking information</a></p>
+        </details>
+      </article>
 
-<h3>9:00 &ndash; 11:45 pm Richard Powers is DJing tonight.</h3>
-<div class="teacher-entry">
-  <img class="teacher-pic" src="images/RichardPowers.jpg" alt="Richard Powers DJing" width="200">
-  <div class="teacher-content">
-    
-  </div>
-</div>
+      <article class="event-card" id="2027-05-07">
+        <h2>
+          <span class="calendar" aria-hidden="true"><span>May</span>7</span>
+          <time datetime="2027-05-07">Friday, May 7, 2027</time>
+          <span class="event-title">Friday Night Waltz</span>
+        </h2>
+        <p>Doors open at 7:00 pm. Please arrive 15 minutes before class to avoid the rush.</p>
+        <div class="program">
+          <h3><span>7:15 – 8:00 pm</span> First class</h3>
+          <h3><span>8:00 – 9:00 pm</span> Intermediate class</h3>
+          <h3><span>9:00 – 11:45 pm</span> Social dancing with DJ music</h3>
+        </div>
+        <details>
+          <summary>
+            Admission, location and parking
+          </summary>
+          <p>$15 general admission or $10 for students with ID. Pay at the door with cash, credit card or Apple Pay. We don’t accept Venmo.</p>
+          <p><a href="faq.shtml#location">First United Methodist Church</a>, upstairs Fellowship Hall, 625 Hamilton Avenue at Byron Street, Palo Alto. <a href="faq.shtml#parking">Parking information</a></p>
+        </details>
+      </article>
 
-  <!--#include file="include/extra.htm" -->
-</article>
-<article class="event-card" id="2027-02-19">
-<h2>
-  <time class="event-date" datetime="2027-02-19">Friday, February 19, 2027</time>
-</h2>
+      <article class="event-card" id="2027-05-14">
+        <h2>
+          <span class="calendar" aria-hidden="true"><span>May</span>14</span>
+          <time datetime="2027-05-14">Friday, May 14, 2027</time>
+          <span class="event-title">Friday Night Waltz</span>
+        </h2>
+        <p>Doors open at 7:00 pm. Please arrive 15 minutes before class to avoid the rush.</p>
+        <div class="program">
+          <h3><span>7:15 – 8:00 pm</span> First class</h3>
+          <h3><span>8:00 – 9:00 pm</span> Intermediate class</h3>
+          <h3><span>9:00 – 11:45 pm</span> Social dancing with DJ music</h3>
+        </div>
+        <details>
+          <summary>
+            Admission, location and parking
+          </summary>
+          <p>$15 general admission or $10 for students with ID. Pay at the door with cash, credit card or Apple Pay. We don’t accept Venmo.</p>
+          <p><a href="faq.shtml#location">First United Methodist Church</a>, upstairs Fellowship Hall, 625 Hamilton Avenue at Byron Street, Palo Alto. <a href="faq.shtml#parking">Parking information</a></p>
+        </details>
+      </article>
 
-<h3>7:15 &ndash; 8:00 pm Class I: TBD</h3>
+      <article class="event-card" id="2027-05-21">
+        <h2>
+          <span class="calendar" aria-hidden="true"><span>May</span>21</span>
+          <time datetime="2027-05-21">Friday, May 21, 2027</time>
+          <span class="event-title">Friday Night Waltz</span>
+        </h2>
+        <p>Doors open at 7:00 pm. Please arrive 15 minutes before class to avoid the rush.</p>
+        <div class="program">
+          <h3><span>7:15 – 8:00 pm</span> First class</h3>
+          <h3><span>8:00 – 9:00 pm</span> Intermediate class</h3>
+          <h3><span>9:00 – 11:45 pm</span> Social dancing with DJ music</h3>
+        </div>
+        <details>
+          <summary>
+            Admission, location and parking
+          </summary>
+          <p>$15 general admission or $10 for students with ID. Pay at the door with cash, credit card or Apple Pay. We don’t accept Venmo.</p>
+          <p><a href="faq.shtml#location">First United Methodist Church</a>, upstairs Fellowship Hall, 625 Hamilton Avenue at Byron Street, Palo Alto. <a href="faq.shtml#parking">Parking information</a></p>
+        </details>
+      </article>
 
-<h3>8:00 &ndash; 9:00 pm Class II: TBD</h3>
+      <article class="event-card" id="2027-05-28">
+        <h2>
+          <span class="calendar" aria-hidden="true"><span>May</span>28</span>
+          <time datetime="2027-05-28">Friday, May 28, 2027</time>
+          <span class="event-title">Friday Night Waltz</span>
+        </h2>
+        <p>Doors open at 7:00 pm. Please arrive 15 minutes before class to avoid the rush.</p>
+        <div class="program">
+          <h3><span>7:15 – 8:00 pm</span> First class</h3>
+          <h3><span>8:00 – 9:00 pm</span> Intermediate class</h3>
+          <h3><span>9:00 – 11:45 pm</span> Social dancing with DJ music</h3>
+        </div>
+        <details>
+          <summary>
+            Admission, location and parking
+          </summary>
+          <p>$15 general admission or $10 for students with ID. Pay at the door with cash, credit card or Apple Pay. We don’t accept Venmo.</p>
+          <p><a href="faq.shtml#location">First United Methodist Church</a>, upstairs Fellowship Hall, 625 Hamilton Avenue at Byron Street, Palo Alto. <a href="faq.shtml#parking">Parking information</a></p>
+        </details>
+      </article>
 
-<h3>9:00 &ndash; 11:45 pm Caroline Vurlumis is DJing tonight.</h3>
-<div class="teacher-entry">
-  <img class="teacher-pic" src="images/caroline_200.jpg" alt="Caroline Vurlumis" width="200">
-  <div class="teacher-content">
-    <p>Caroline has been dancing for years and started her dance journey with Irish step dancing and attending Victorian balls to avoid those awkward middle and high-school dances! Caroline is a co-organizer of East Bay Waltz’s monthly dance in Berkeley and enjoys teaching and DJing. She both follows and leads so ask her for a dance for a waltz, west coast swing, fusion, any Latin dance, or a mix of them all!</p>
-  </div>
-</div>
+      <article class="event-card" id="2027-06-04">
+        <h2>
+          <span class="calendar" aria-hidden="true"><span>Jun</span>4</span>
+          <time datetime="2027-06-04">Friday, June 4, 2027</time>
+          <span class="event-title">Friday Night Waltz</span>
+        </h2>
+        <p>Doors open at 7:00 pm. Please arrive 15 minutes before class to avoid the rush.</p>
+        <div class="program">
+          <h3><span>7:15 – 8:00 pm</span> First class</h3>
+          <h3><span>8:00 – 9:00 pm</span> Intermediate class</h3>
+          <h3><span>9:00 – 11:45 pm</span> Social dancing with DJ music</h3>
+        </div>
+        <details>
+          <summary>
+            Admission, location and parking
+          </summary>
+          <p>$15 general admission or $10 for students with ID. Pay at the door with cash, credit card or Apple Pay. We don’t accept Venmo.</p>
+          <p><a href="faq.shtml#location">First United Methodist Church</a>, upstairs Fellowship Hall, 625 Hamilton Avenue at Byron Street, Palo Alto. <a href="faq.shtml#parking">Parking information</a></p>
+        </details>
+      </article>
 
-  <!--#include file="include/extra.htm" -->
-</article>
-<article class="event-card" id="2027-02-26">
-<h2>
-  <time class="event-date" datetime="2027-02-26">Friday, February 26, 2027</time>
-  <span class="event-title">Hustle Night</span>
-</h2>
-<div class="teacher-entry">
-  <img class="teacher-pic" src="images/brandon_200.jpg" alt="Brandon Hoang" width="200">
-  <div class="teacher-content">
-    <p>Brandon is a former collegiate Dancesport competitor specializing in International Latin who competed at various competitions throughout California. He is also a social dance instructor and performer for FanimeCon's&nbsp;Black &amp; White Ball, North America's largest anime convention ball event, and has volunteered with them since 2013. He is experienced in most ballroom and nightclub partner dances and loves to share what he knows. Currently, he is working to grow the Latin Hustle community in the Bay Area and has participated in various global Latin Hustle events representing the Bay Area. His love for house, funk, and R&amp;B drives his love of all things Latin Hustle!</p> <p>Outside of dance, Brandon is a full-time Engineer and part-time professional photographer specializing in weddings, portraiture, and events.</p>
-  </div>
-</div>
+      <article class="event-card" id="2027-06-11">
+        <h2>
+          <span class="calendar" aria-hidden="true"><span>Jun</span>11</span>
+          <time datetime="2027-06-11">Friday, June 11, 2027</time>
+          <span class="event-title">Friday Night Waltz</span>
+        </h2>
+        <p>Doors open at 7:00 pm. Please arrive 15 minutes before class to avoid the rush.</p>
+        <div class="program">
+          <h3><span>7:15 – 8:00 pm</span> First class</h3>
+          <h3><span>8:00 – 9:00 pm</span> Intermediate class</h3>
+          <h3><span>9:00 – 11:45 pm</span> Social dancing with DJ music</h3>
+        </div>
+        <details>
+          <summary>
+            Admission, location and parking
+          </summary>
+          <p>$15 general admission or $10 for students with ID. Pay at the door with cash, credit card or Apple Pay. We don’t accept Venmo.</p>
+          <p><a href="faq.shtml#location">First United Methodist Church</a>, upstairs Fellowship Hall, 625 Hamilton Avenue at Byron Street, Palo Alto. <a href="faq.shtml#parking">Parking information</a></p>
+        </details>
+      </article>
 
-<div class="teacher-entry">
-  <img class="teacher-pic" src="images/mirabel_200.jpg" alt="Mirabel Miscala" width="200">
-  <div class="teacher-content">
-    <p>Mirabel began her dance journey as a competitor and Latin ballroom coach for San Jose State University's Ballroom Dancesport team, participating in collegiate competitions throughout the Bay Area. She is currently a social dance instructor and performer for FanimeCon's Black & White Ball, North America's largest anime convention ball event, and has volunteered with them since 2010. Mirabel loves teaching the joy of dance to newcomers and advanced dancers alike, and has a love for high-energy dances, like swing—and especially the Latin Hustle. In the 1970s, her aunt was in the first generation of dancers who taught and danced in the era of hustle, and trained and danced alongside the great original hustle dancers in New York; this dance runs in the family! Outside of dance, Mirabel moonlights as an on-camera actress and filmmaker, and is a teacher and coach for aspiring actors at a local studio in the South Bay.</p>
-  </div>
-</div>
+      <article class="event-card" id="2027-06-18">
+        <h2>
+          <span class="calendar" aria-hidden="true"><span>Jun</span>18</span>
+          <time datetime="2027-06-18">Friday, June 18, 2027</time>
+          <span class="event-title">Friday Night Waltz</span>
+        </h2>
+        <p>Doors open at 7:00 pm. Please arrive 15 minutes before class to avoid the rush.</p>
+        <div class="program">
+          <h3><span>7:15 – 8:00 pm</span> First class</h3>
+          <h3><span>8:00 – 9:00 pm</span> Intermediate class</h3>
+          <h3><span>9:00 – 11:45 pm</span> Social dancing with DJ music</h3>
+        </div>
+        <details>
+          <summary>
+            Admission, location and parking
+          </summary>
+          <p>$15 general admission or $10 for students with ID. Pay at the door with cash, credit card or Apple Pay. We don’t accept Venmo.</p>
+          <p><a href="faq.shtml#location">First United Methodist Church</a>, upstairs Fellowship Hall, 625 Hamilton Avenue at Byron Street, Palo Alto. <a href="faq.shtml#parking">Parking information</a></p>
+        </details>
+      </article>
 
-<h3>7:15 &ndash; 8:00 pm Class I: TBD</h3>
+      <article class="event-card" id="2027-06-25">
+        <h2>
+          <span class="calendar" aria-hidden="true"><span>Jun</span>25</span>
+          <time datetime="2027-06-25">Friday, June 25, 2027</time>
+          <span class="event-title">Friday Night Waltz</span>
+        </h2>
+        <p>Doors open at 7:00 pm. Please arrive 15 minutes before class to avoid the rush.</p>
+        <div class="program">
+          <h3><span>7:15 – 8:00 pm</span> First class</h3>
+          <h3><span>8:00 – 9:00 pm</span> Intermediate class</h3>
+          <h3><span>9:00 – 11:45 pm</span> Social dancing with DJ music</h3>
+        </div>
+        <details>
+          <summary>
+            Admission, location and parking
+          </summary>
+          <p>$15 general admission or $10 for students with ID. Pay at the door with cash, credit card or Apple Pay. We don’t accept Venmo.</p>
+          <p><a href="faq.shtml#location">First United Methodist Church</a>, upstairs Fellowship Hall, 625 Hamilton Avenue at Byron Street, Palo Alto. <a href="faq.shtml#parking">Parking information</a></p>
+        </details>
+      </article>
 
-<h3>8:00 &ndash; 9:00 pm Class II: TBD</h3>
+      <article class="event-card" id="2027-07-02">
+        <h2>
+          <span class="calendar" aria-hidden="true"><span>Jul</span>2</span>
+          <time datetime="2027-07-02">Friday, July 2, 2027</time>
+          <span class="event-title">Friday Night Waltz</span>
+        </h2>
+        <p>Doors open at 7:00 pm. Please arrive 15 minutes before class to avoid the rush.</p>
+        <div class="program">
+          <h3><span>7:15 – 8:00 pm</span> First class</h3>
+          <h3><span>8:00 – 9:00 pm</span> Intermediate class</h3>
+          <h3><span>9:00 – 11:45 pm</span> Social dancing with DJ music</h3>
+        </div>
+        <details>
+          <summary>
+            Admission, location and parking
+          </summary>
+          <p>$15 general admission or $10 for students with ID. Pay at the door with cash, credit card or Apple Pay. We don’t accept Venmo.</p>
+          <p><a href="faq.shtml#location">First United Methodist Church</a>, upstairs Fellowship Hall, 625 Hamilton Avenue at Byron Street, Palo Alto. <a href="faq.shtml#parking">Parking information</a></p>
+        </details>
+      </article>
 
-<h3>9:00 &ndash; 11:45 pm John Bauer is DJing tonight.</h3>
-<div class="teacher-entry">
-  <img class="teacher-pic" src="images/john%20bauer_200.jpg" alt="John Bauer" width="200">
-  <div class="teacher-content">
-    <p>John Bauer has been at Friday Night Waltz since the very beginning. When he's not dancing, John enjoys Dance Dance Revolution, working at Stanford NLP, and driving his kids to the rink.</p>
-  </div>
-</div>
+      <article class="event-card" id="2027-07-09">
+        <h2>
+          <span class="calendar" aria-hidden="true"><span>Jul</span>9</span>
+          <time datetime="2027-07-09">Friday, July 9, 2027</time>
+          <span class="event-title">Friday Night Waltz</span>
+        </h2>
+        <p>Doors open at 7:00 pm. Please arrive 15 minutes before class to avoid the rush.</p>
+        <div class="program">
+          <h3><span>7:15 – 8:00 pm</span> First class</h3>
+          <h3><span>8:00 – 9:00 pm</span> Intermediate class</h3>
+          <h3><span>9:00 – 11:45 pm</span> Social dancing with DJ music</h3>
+        </div>
+        <details>
+          <summary>
+            Admission, location and parking
+          </summary>
+          <p>$15 general admission or $10 for students with ID. Pay at the door with cash, credit card or Apple Pay. We don’t accept Venmo.</p>
+          <p><a href="faq.shtml#location">First United Methodist Church</a>, upstairs Fellowship Hall, 625 Hamilton Avenue at Byron Street, Palo Alto. <a href="faq.shtml#parking">Parking information</a></p>
+        </details>
+      </article>
 
-  <!--#include file="include/extra.htm" -->
-</article>
-<article class="event-card" id="2027-03-05">
-<h2>
-  <time class="event-date" datetime="2027-03-05">Friday, March 5, 2027</time>
-  <span class="event-title">Movie Music</span>
-</h2>
-<div class="teacher-entry">
-  <img class="teacher-pic" src="images/richardpowershead.jpg" alt="Richard Powers" width="200">
-  <div class="teacher-content">
-    <p>Richard Powers is one of the world's foremost experts in American social dance, noted for his choreographies for dozens of stage productions
-    and films, and his workshops around the world. Richard has taught dance in Paris, London, Rome, Venice, Spoleto, Prague, Vienna, Geneva, Seville, Edinburgh,
-    St. Petersburg, Krakow, Moscow, Kirov, Kyoto and Tokyo, including 22 workshops in Russia, 29 in France, and 28 in Japan. He has been researching and
-    reconstructing historic social dances for almost fifty years, and is currently a full-time instructor at Stanford's Dance Division. Selected
-    by the Centennial Issue of Stanford Magazine as one of Stanford University's most notable graduates of its first century, Richard was also
-    awarded the Lloyd W. Dinkelspiel Award for distinctive and exceptional contributions to education at Stanford University.</p>
-  </div>
-</div>
+      <article class="event-card" id="2027-07-16">
+        <h2>
+          <span class="calendar" aria-hidden="true"><span>Jul</span>16</span>
+          <time datetime="2027-07-16">Friday, July 16, 2027</time>
+          <span class="event-title">Bastille Day Waltz Ball</span>
+        </h2>
+        <p>Doors open at 7:00 pm. Please arrive 15 minutes before class to avoid the rush.</p>
+        <div class="program">
+          <h3><span>7:15 – 8:00 pm</span> First class</h3>
+          <h3><span>8:00 – 9:00 pm</span> Intermediate class</h3>
+          <h3><span>9:00 – 11:45 pm</span> Social dancing with DJ music</h3>
+        </div>
+        <details>
+          <summary>
+            Admission, location and parking
+          </summary>
+          <p>$15 general admission or $10 for students with ID. Pay at the door with cash, credit card or Apple Pay. We don’t accept Venmo.</p>
+          <p><a href="faq.shtml#location">First United Methodist Church</a>, upstairs Fellowship Hall, 625 Hamilton Avenue at Byron Street, Palo Alto. <a href="faq.shtml#parking">Parking information</a></p>
+        </details>
+      </article>
 
-<h3>7:15 &ndash; 8:00 pm Class I: TBD</h3>
+      <article class="event-card" id="2027-07-23">
+        <h2>
+          <span class="calendar" aria-hidden="true"><span>Jul</span>23</span>
+          <time datetime="2027-07-23">Friday, July 23, 2027</time>
+          <span class="event-title">Friday Night Waltz</span>
+        </h2>
+        <p>Doors open at 7:00 pm. Please arrive 15 minutes before class to avoid the rush.</p>
+        <div class="program">
+          <h3><span>7:15 – 8:00 pm</span> First class</h3>
+          <h3><span>8:00 – 9:00 pm</span> Intermediate class</h3>
+          <h3><span>9:00 – 11:45 pm</span> Social dancing with DJ music</h3>
+        </div>
+        <details>
+          <summary>
+            Admission, location and parking
+          </summary>
+          <p>$15 general admission or $10 for students with ID. Pay at the door with cash, credit card or Apple Pay. We don’t accept Venmo.</p>
+          <p><a href="faq.shtml#location">First United Methodist Church</a>, upstairs Fellowship Hall, 625 Hamilton Avenue at Byron Street, Palo Alto. <a href="faq.shtml#parking">Parking information</a></p>
+        </details>
+      </article>
 
-<h3>8:00 &ndash; 9:00 pm Class II: TBD</h3>
+      <article class="event-card" id="2027-07-30">
+        <h2>
+          <span class="calendar" aria-hidden="true"><span>Jul</span>30</span>
+          <time datetime="2027-07-30">Friday, July 30, 2027</time>
+          <span class="event-title">Friday Night Waltz</span>
+        </h2>
+        <p>Doors open at 7:00 pm. Please arrive 15 minutes before class to avoid the rush.</p>
+        <div class="program">
+          <h3><span>7:15 – 8:00 pm</span> First class</h3>
+          <h3><span>8:00 – 9:00 pm</span> Intermediate class</h3>
+          <h3><span>9:00 – 11:45 pm</span> Social dancing with DJ music</h3>
+        </div>
+        <details>
+          <summary>
+            Admission, location and parking
+          </summary>
+          <p>$15 general admission or $10 for students with ID. Pay at the door with cash, credit card or Apple Pay. We don’t accept Venmo.</p>
+          <p><a href="faq.shtml#location">First United Methodist Church</a>, upstairs Fellowship Hall, 625 Hamilton Avenue at Byron Street, Palo Alto. <a href="faq.shtml#parking">Parking information</a></p>
+        </details>
+      </article>
 
-<h3>9:00 &ndash; 11:45 pm Richard Powers is DJing tonight.</h3>
-<div class="teacher-entry">
-  <img class="teacher-pic" src="images/RichardPowers.jpg" alt="Richard Powers DJing" width="200">
-  <div class="teacher-content">
-    
-  </div>
-</div>
+      <article class="event-card" id="2027-08-06">
+        <h2>
+          <span class="calendar" aria-hidden="true"><span>Aug</span>6</span>
+          <time datetime="2027-08-06">Friday, August 6, 2027</time>
+          <span class="event-title">Friday Night Waltz</span>
+        </h2>
+        <p>Doors open at 7:00 pm. Please arrive 15 minutes before class to avoid the rush.</p>
+        <div class="program">
+          <h3><span>7:15 – 8:00 pm</span> First class</h3>
+          <h3><span>8:00 – 9:00 pm</span> Intermediate class</h3>
+          <h3><span>9:00 – 11:45 pm</span> Social dancing with DJ music</h3>
+        </div>
+        <details>
+          <summary>
+            Admission, location and parking
+          </summary>
+          <p>$15 general admission or $10 for students with ID. Pay at the door with cash, credit card or Apple Pay. We don’t accept Venmo.</p>
+          <p><a href="faq.shtml#location">First United Methodist Church</a>, upstairs Fellowship Hall, 625 Hamilton Avenue at Byron Street, Palo Alto. <a href="faq.shtml#parking">Parking information</a></p>
+        </details>
+      </article>
 
-  <!--#include file="include/extra.htm" -->
-</article>
-<article class="event-card" id="2027-03-12">
-<h2>
-  <time class="event-date" datetime="2027-03-12">Friday, March 12, 2027</time>
-  <span class="event-title">Cross-step Waltz with Sharon and Jordan</span>
-</h2>
-<div class="teacher-entry">
-  <img class="teacher-pic" src="images/sharon_and_jordan_200.jpg" alt="Sharon and Jordan" width="200">
-  <div class="teacher-content">
-    <p>Sharon and Jordan have been practicing and teaching social dance for the better part of a decade. They primarily focus on Waltz, Swing, Blues, and Fusion. Social dance is all about connection and enjoyment and they strive to prove true their motto that not only can anyone dance, but we can all have a great time doing it.</p>
-  </div>
-</div>
+      <article class="event-card" id="2027-08-13">
+        <h2>
+          <span class="calendar" aria-hidden="true"><span>Aug</span>13</span>
+          <time datetime="2027-08-13">Friday, August 13, 2027</time>
+          <span class="event-title">Friday the 13th Theme Night (possible)</span>
+        </h2>
+        <p>Doors open at 7:00 pm. Please arrive 15 minutes before class to avoid the rush.</p>
+        <div class="program">
+          <h3><span>7:15 – 8:00 pm</span> First class</h3>
+          <h3><span>8:00 – 9:00 pm</span> Intermediate class</h3>
+          <h3><span>9:00 – 11:45 pm</span> Social dancing with DJ music</h3>
+        </div>
+        <details>
+          <summary>
+            Admission, location and parking
+          </summary>
+          <p>$15 general admission or $10 for students with ID. Pay at the door with cash, credit card or Apple Pay. We don’t accept Venmo.</p>
+          <p><a href="faq.shtml#location">First United Methodist Church</a>, upstairs Fellowship Hall, 625 Hamilton Avenue at Byron Street, Palo Alto. <a href="faq.shtml#parking">Parking information</a></p>
+        </details>
+      </article>
 
-<h3>7:15 &ndash; 8:00 pm Class I: Cross-step waltz and variations</h3>
-<h3>8:00 &ndash; 9:00 pm Class II: Cross-step waltz mixer and Tokyo Polka!</h3>
+      <article class="event-card" id="2027-08-20">
+        <h2>
+          <span class="calendar" aria-hidden="true"><span>Aug</span>20</span>
+          <time datetime="2027-08-20">Friday, August 20, 2027</time>
+          <span class="event-title">Friday Night Waltz</span>
+        </h2>
+        <p>Doors open at 7:00 pm. Please arrive 15 minutes before class to avoid the rush.</p>
+        <div class="program">
+          <h3><span>7:15 – 8:00 pm</span> First class</h3>
+          <h3><span>8:00 – 9:00 pm</span> Intermediate class</h3>
+          <h3><span>9:00 – 11:45 pm</span> Social dancing with DJ music</h3>
+        </div>
+        <details>
+          <summary>
+            Admission, location and parking
+          </summary>
+          <p>$15 general admission or $10 for students with ID. Pay at the door with cash, credit card or Apple Pay. We don’t accept Venmo.</p>
+          <p><a href="faq.shtml#location">First United Methodist Church</a>, upstairs Fellowship Hall, 625 Hamilton Avenue at Byron Street, Palo Alto. <a href="faq.shtml#parking">Parking information</a></p>
+        </details>
+      </article>
 
-<h3>9:00 &ndash; 11:45 pm  TBD is DJing tonight.</h3>
-<div class="teacher-entry">
-  <img class="teacher-pic" src="images/Missing_photo.svg.png" alt="No DJ yet" width="200">
-  <div class="teacher-content">
-    <p></p>
-  </div>
-</div>
-</article>
-<article class="event-card" id="2027-03-19">
-<h2>
-  <time class="event-date" datetime="2027-03-19">Friday, March 19, 2027</time>
-  <span class="event-title">Disney Night!</span>
-</h2>
+      <article class="event-card" id="2027-08-27">
+        <h2>
+          <span class="calendar" aria-hidden="true"><span>Aug</span>27</span>
+          <time datetime="2027-08-27">Friday, August 27, 2027</time>
+          <span class="event-title">Friday Night Waltz</span>
+        </h2>
+        <p>Doors open at 7:00 pm. Please arrive 15 minutes before class to avoid the rush.</p>
+        <div class="program">
+          <h3><span>7:15 – 8:00 pm</span> First class</h3>
+          <h3><span>8:00 – 9:00 pm</span> Intermediate class</h3>
+          <h3><span>9:00 – 11:45 pm</span> Social dancing with DJ music</h3>
+        </div>
+        <details>
+          <summary>
+            Admission, location and parking
+          </summary>
+          <p>$15 general admission or $10 for students with ID. Pay at the door with cash, credit card or Apple Pay. We don’t accept Venmo.</p>
+          <p><a href="faq.shtml#location">First United Methodist Church</a>, upstairs Fellowship Hall, 625 Hamilton Avenue at Byron Street, Palo Alto. <a href="faq.shtml#parking">Parking information</a></p>
+        </details>
+      </article>
 
-    <p>Peggy is a longtime Friday Night Waltz dancer and teacher. Peggy is the founder of Santa Cruz Waltz & Swing, and has taught Waltz, Swing and Ballroom dancing since 2010 in Santa Cruz and in India, Uganda, China, Korea and Japan.</p>
+      <article class="event-card" id="2027-09-03">
+        <h2>
+          <span class="calendar" aria-hidden="true"><span>Sep</span>3</span>
+          <time datetime="2027-09-03">Friday, September 3, 2027</time>
+          <span class="event-title">Friday Night Waltz</span>
+        </h2>
+        <p>Doors open at 7:00 pm. Please arrive 15 minutes before class to avoid the rush.</p>
+        <div class="program">
+          <h3><span>7:15 – 8:00 pm</span> First class</h3>
+          <h3><span>8:00 – 9:00 pm</span> Intermediate class</h3>
+          <h3><span>9:00 – 11:45 pm</span> Social dancing with DJ music</h3>
+        </div>
+        <details>
+          <summary>
+            Admission, location and parking
+          </summary>
+          <p>$15 general admission or $10 for students with ID. Pay at the door with cash, credit card or Apple Pay. We don’t accept Venmo.</p>
+          <p><a href="faq.shtml#location">First United Methodist Church</a>, upstairs Fellowship Hall, 625 Hamilton Avenue at Byron Street, Palo Alto. <a href="faq.shtml#parking">Parking information</a></p>
+        </details>
+      </article>
 
-<div class="teacher-entry">
-  <img class="teacher-pic" src="images/peggy_200.jpg" alt="Peggy Pollard" width="200">
-  <div class="teacher-content">
-<h3>7:15 &ndash; 8:00 pm Class I: </h3> 
- 
-<h3>8:00 &ndash; 9:00 pm Class II: </h3>
-  </div>
-</div>
+      <article class="event-card" id="2027-09-10">
+        <h2>
+          <span class="calendar" aria-hidden="true"><span>Sep</span>10</span>
+          <time datetime="2027-09-10">Friday, September 10, 2027</time>
+          <span class="event-title">Friday Night Waltz</span>
+        </h2>
+        <p>Doors open at 7:00 pm. Please arrive 15 minutes before class to avoid the rush.</p>
+        <div class="program">
+          <h3><span>7:15 – 8:00 pm</span> First class</h3>
+          <h3><span>8:00 – 9:00 pm</span> Intermediate class</h3>
+          <h3><span>9:00 – 11:45 pm</span> Social dancing with DJ music</h3>
+        </div>
+        <details>
+          <summary>
+            Admission, location and parking
+          </summary>
+          <p>$15 general admission or $10 for students with ID. Pay at the door with cash, credit card or Apple Pay. We don’t accept Venmo.</p>
+          <p><a href="faq.shtml#location">First United Methodist Church</a>, upstairs Fellowship Hall, 625 Hamilton Avenue at Byron Street, Palo Alto. <a href="faq.shtml#parking">Parking information</a></p>
+        </details>
+      </article>
 
+      <article class="event-card" id="2027-09-17">
+        <h2>
+          <span class="calendar" aria-hidden="true"><span>Sep</span>17</span>
+          <time datetime="2027-09-17">Friday, September 17, 2027</time>
+          <span class="event-title">Friday Night Waltz</span>
+        </h2>
+        <p>Doors open at 7:00 pm. Please arrive 15 minutes before class to avoid the rush.</p>
+        <div class="program">
+          <h3><span>7:15 – 8:00 pm</span> First class</h3>
+          <h3><span>8:00 – 9:00 pm</span> Intermediate class</h3>
+          <h3><span>9:00 – 11:45 pm</span> Social dancing with DJ music</h3>
+        </div>
+        <details>
+          <summary>
+            Admission, location and parking
+          </summary>
+          <p>$15 general admission or $10 for students with ID. Pay at the door with cash, credit card or Apple Pay. We don’t accept Venmo.</p>
+          <p><a href="faq.shtml#location">First United Methodist Church</a>, upstairs Fellowship Hall, 625 Hamilton Avenue at Byron Street, Palo Alto. <a href="faq.shtml#parking">Parking information</a></p>
+        </details>
+      </article>
 
-<h3>9:00 - 11:45 pm Jason Anderson is DJing tonight.</h3>
-<div class="teacher-entry">
-  <img class="teacher-pic" src="images/jason_200.jpg" alt="Jason Anderson" width="200">
-  <div class="teacher-content">
-    <p>Jason is one of the most popular DJs at Friday Night Waltz. He is responsible for several of our most popular theme nights, like tonight. He also is an excellent dancer, performing with The Academy of Danse Libre.</p>
-  </div>
-</div>
+      <article class="event-card" id="2027-09-24">
+        <h2>
+          <span class="calendar" aria-hidden="true"><span>Sep</span>24</span>
+          <time datetime="2027-09-24">Friday, September 24, 2027</time>
+          <span class="event-title">Friday Night Waltz</span>
+        </h2>
+        <p>Doors open at 7:00 pm. Please arrive 15 minutes before class to avoid the rush.</p>
+        <div class="program">
+          <h3><span>7:15 – 8:00 pm</span> First class</h3>
+          <h3><span>8:00 – 9:00 pm</span> Intermediate class</h3>
+          <h3><span>9:00 – 11:45 pm</span> Social dancing with DJ music</h3>
+        </div>
+        <details>
+          <summary>
+            Admission, location and parking
+          </summary>
+          <p>$15 general admission or $10 for students with ID. Pay at the door with cash, credit card or Apple Pay. We don’t accept Venmo.</p>
+          <p><a href="faq.shtml#location">First United Methodist Church</a>, upstairs Fellowship Hall, 625 Hamilton Avenue at Byron Street, Palo Alto. <a href="faq.shtml#parking">Parking information</a></p>
+        </details>
+      </article>
 
-  <!--#include file="include/extra.htm" -->
-</article>
-<article class="event-card" id="2027-03-26">
-<h2>
-  <time class="event-date" datetime="2027-03-26">Friday, March 26, 2027</time>
-  <span class="event-title">Argentine Tango with Karn Verma</span>
-</h2>
-<div class="teacher-entry">
-  <img class="teacher-pic" src="images/karn_verma_200.jpg" alt="Karn Verma" width="200">
-  <div class="teacher-content">
-    <p>Karn Verma is a passionate dance instructor specializing in Argentine tango and Cross Step Waltz. His journey began at the age of seven, inspired by Michael Jackson, and later expanded during his studies at Stanford University, where he explored various social dances with Richard Powers' classes. After performing Salsa and Bachata with a Los Angeles-based company, he discovered Argentine tango in 2015, deepening his expertise with training in Buenos Aires and Rome under Pablo Veron. Karn has taught at Stanford's Bechtel International Center, Friday Night Waltz in Palo Alto, Jikoji Zen Center, and the Oshman Family JCC.</p> <p>In 2022, Karn founded Feeling Flow, a dance school dedicated to fostering connection and mindfulness through movement. His teaching integrates meditation, focusing on authenticity, flow, and musicality. With a strong emphasis on community building, he has introduced innovative events like live music milongas and structured tango series featuring experienced local instructors. Beyond dance, Karn is also involved in technology and healthcare innovation while practicing Zen and hosting Japanese tea ceremonies.</p>
-  </div>
-</div>
+      <article class="event-card" id="2027-10-01">
+        <h2>
+          <span class="calendar" aria-hidden="true"><span>Oct</span>1</span>
+          <time datetime="2027-10-01">Friday, October 1, 2027</time>
+          <span class="event-title">Friday Night Waltz</span>
+        </h2>
+        <p>Doors open at 7:00 pm. Please arrive 15 minutes before class to avoid the rush.</p>
+        <div class="program">
+          <h3><span>7:15 – 8:00 pm</span> First class</h3>
+          <h3><span>8:00 – 9:00 pm</span> Intermediate class</h3>
+          <h3><span>9:00 – 11:45 pm</span> Social dancing with DJ music</h3>
+        </div>
+        <details>
+          <summary>
+            Admission, location and parking
+          </summary>
+          <p>$15 general admission or $10 for students with ID. Pay at the door with cash, credit card or Apple Pay. We don’t accept Venmo.</p>
+          <p><a href="faq.shtml#location">First United Methodist Church</a>, upstairs Fellowship Hall, 625 Hamilton Avenue at Byron Street, Palo Alto. <a href="faq.shtml#parking">Parking information</a></p>
+        </details>
+      </article>
 
-<h3>7:15 &ndash; 8:00 pm Class I: TBD</h3>
+      <article class="event-card" id="2027-10-08">
+        <h2>
+          <span class="calendar" aria-hidden="true"><span>Oct</span>8</span>
+          <time datetime="2027-10-08">Friday, October 8, 2027</time>
+          <span class="event-title">Friday Night Waltz</span>
+        </h2>
+        <p>Doors open at 7:00 pm. Please arrive 15 minutes before class to avoid the rush.</p>
+        <div class="program">
+          <h3><span>7:15 – 8:00 pm</span> First class</h3>
+          <h3><span>8:00 – 9:00 pm</span> Intermediate class</h3>
+          <h3><span>9:00 – 11:45 pm</span> Social dancing with DJ music</h3>
+        </div>
+        <details>
+          <summary>
+            Admission, location and parking
+          </summary>
+          <p>$15 general admission or $10 for students with ID. Pay at the door with cash, credit card or Apple Pay. We don’t accept Venmo.</p>
+          <p><a href="faq.shtml#location">First United Methodist Church</a>, upstairs Fellowship Hall, 625 Hamilton Avenue at Byron Street, Palo Alto. <a href="faq.shtml#parking">Parking information</a></p>
+        </details>
+      </article>
 
-<h3>8:00 &ndash; 9:00 pm Class II: TBD</h3>
+      <article class="event-card" id="2027-10-15">
+        <h2>
+          <span class="calendar" aria-hidden="true"><span>Oct</span>15</span>
+          <time datetime="2027-10-15">Friday, October 15, 2027</time>
+          <span class="event-title">Friday Night Waltz</span>
+        </h2>
+        <p>Doors open at 7:00 pm. Please arrive 15 minutes before class to avoid the rush.</p>
+        <div class="program">
+          <h3><span>7:15 – 8:00 pm</span> First class</h3>
+          <h3><span>8:00 – 9:00 pm</span> Intermediate class</h3>
+          <h3><span>9:00 – 11:45 pm</span> Social dancing with DJ music</h3>
+        </div>
+        <details>
+          <summary>
+            Admission, location and parking
+          </summary>
+          <p>$15 general admission or $10 for students with ID. Pay at the door with cash, credit card or Apple Pay. We don’t accept Venmo.</p>
+          <p><a href="faq.shtml#location">First United Methodist Church</a>, upstairs Fellowship Hall, 625 Hamilton Avenue at Byron Street, Palo Alto. <a href="faq.shtml#parking">Parking information</a></p>
+        </details>
+      </article>
 
-<h3>9:00 &ndash; 11:45 pm Social dancing</h3>
+      <article class="event-card" id="2027-10-22">
+        <h2>
+          <span class="calendar" aria-hidden="true"><span>Oct</span>22</span>
+          <time datetime="2027-10-22">Friday, October 22, 2027</time>
+          <span class="event-title">Friday Night Waltz</span>
+        </h2>
+        <p>Doors open at 7:00 pm. Please arrive 15 minutes before class to avoid the rush.</p>
+        <div class="program">
+          <h3><span>7:15 – 8:00 pm</span> First class</h3>
+          <h3><span>8:00 – 9:00 pm</span> Intermediate class</h3>
+          <h3><span>9:00 – 11:45 pm</span> Social dancing with DJ music</h3>
+        </div>
+        <details>
+          <summary>
+            Admission, location and parking
+          </summary>
+          <p>$15 general admission or $10 for students with ID. Pay at the door with cash, credit card or Apple Pay. We don’t accept Venmo.</p>
+          <p><a href="faq.shtml#location">First United Methodist Church</a>, upstairs Fellowship Hall, 625 Hamilton Avenue at Byron Street, Palo Alto. <a href="faq.shtml#parking">Parking information</a></p>
+        </details>
+      </article>
 
-  <!--#include file="include/extra.htm" -->
-</article>
-<article class="event-card" id="2027-04-02">
-<h2>
-  <time class="event-date" datetime="2027-04-02">Friday, April 2, 2027</time>
-  <span class="event-title">Odd Ball</span>
-</h2>
-<div class="teacher-entry">
-  <img class="teacher-pic" src="images/richardpowershead.jpg" alt="Richard Powers" width="200">
-  <div class="teacher-content">
-    <p>Richard Powers is one of the world's foremost experts in American social dance, noted for his choreographies for dozens of stage productions
-    and films, and his workshops around the world. Richard has taught dance in Paris, London, Rome, Venice, Spoleto, Prague, Vienna, Geneva, Seville, Edinburgh,
-    St. Petersburg, Krakow, Moscow, Kirov, Kyoto and Tokyo, including 22 workshops in Russia, 29 in France, and 28 in Japan. He has been researching and
-    reconstructing historic social dances for almost fifty years, and is currently a full-time instructor at Stanford's Dance Division. Selected
-    by the Centennial Issue of Stanford Magazine as one of Stanford University's most notable graduates of its first century, Richard was also
-    awarded the Lloyd W. Dinkelspiel Award for distinctive and exceptional contributions to education at Stanford University.</p>
-  </div>
-</div>
+      <article class="event-card" id="2027-10-29">
+        <h2>
+          <span class="calendar" aria-hidden="true"><span>Oct</span>29</span>
+          <time datetime="2027-10-29">Friday, October 29, 2027</time>
+          <span class="event-title">Friday Night Waltz</span>
+        </h2>
+        <p>Doors open at 7:00 pm. Please arrive 15 minutes before class to avoid the rush.</p>
+        <div class="program">
+          <h3><span>7:15 – 8:00 pm</span> First class</h3>
+          <h3><span>8:00 – 9:00 pm</span> Intermediate class</h3>
+          <h3><span>9:00 – 11:45 pm</span> Social dancing with DJ music</h3>
+        </div>
+        <details>
+          <summary>
+            Admission, location and parking
+          </summary>
+          <p>$15 general admission or $10 for students with ID. Pay at the door with cash, credit card or Apple Pay. We don’t accept Venmo.</p>
+          <p><a href="faq.shtml#location">First United Methodist Church</a>, upstairs Fellowship Hall, 625 Hamilton Avenue at Byron Street, Palo Alto. <a href="faq.shtml#parking">Parking information</a></p>
+        </details>
+      </article>
 
-<h3>7:15 &ndash; 8:00 pm Class I: TBD</h3>
+      <article class="event-card" id="2027-11-05">
+        <h2>
+          <span class="calendar" aria-hidden="true"><span>Nov</span>5</span>
+          <time datetime="2027-11-05">Friday, November 5, 2027</time>
+          <span class="event-title">Friday Night Waltz</span>
+        </h2>
+        <p>Doors open at 7:00 pm. Please arrive 15 minutes before class to avoid the rush.</p>
+        <div class="program">
+          <h3><span>7:15 – 8:00 pm</span> First class</h3>
+          <h3><span>8:00 – 9:00 pm</span> Intermediate class</h3>
+          <h3><span>9:00 – 11:45 pm</span> Social dancing with DJ music</h3>
+        </div>
+        <details>
+          <summary>
+            Admission, location and parking
+          </summary>
+          <p>$15 general admission or $10 for students with ID. Pay at the door with cash, credit card or Apple Pay. We don’t accept Venmo.</p>
+          <p><a href="faq.shtml#location">First United Methodist Church</a>, upstairs Fellowship Hall, 625 Hamilton Avenue at Byron Street, Palo Alto. <a href="faq.shtml#parking">Parking information</a></p>
+        </details>
+      </article>
 
-<h3>8:00 &ndash; 9:00 pm Class II: TBD</h3>
+      <article class="event-card" id="2027-11-12">
+        <h2>
+          <span class="calendar" aria-hidden="true"><span>Nov</span>12</span>
+          <time datetime="2027-11-12">Friday, November 12, 2027</time>
+          <span class="event-title">Friday Night Waltz</span>
+        </h2>
+        <p>Doors open at 7:00 pm. Please arrive 15 minutes before class to avoid the rush.</p>
+        <div class="program">
+          <h3><span>7:15 – 8:00 pm</span> First class</h3>
+          <h3><span>8:00 – 9:00 pm</span> Intermediate class</h3>
+          <h3><span>9:00 – 11:45 pm</span> Social dancing with DJ music</h3>
+        </div>
+        <details>
+          <summary>
+            Admission, location and parking
+          </summary>
+          <p>$15 general admission or $10 for students with ID. Pay at the door with cash, credit card or Apple Pay. We don’t accept Venmo.</p>
+          <p><a href="faq.shtml#location">First United Methodist Church</a>, upstairs Fellowship Hall, 625 Hamilton Avenue at Byron Street, Palo Alto. <a href="faq.shtml#parking">Parking information</a></p>
+        </details>
+      </article>
 
-<h3>9:00 &ndash; 11:45 pm Richard Powers is DJing tonight.</h3>
-<div class="teacher-entry">
-  <img class="teacher-pic" src="images/RichardPowers.jpg" alt="Richard Powers DJing" width="200">
-  <div class="teacher-content">
-    
-  </div>
-</div>
+      <article class="event-card" id="2027-11-19">
+        <h2>
+          <span class="calendar" aria-hidden="true"><span>Nov</span>19</span>
+          <time datetime="2027-11-19">Friday, November 19, 2027</time>
+          <span class="event-title">Friday Night Waltz</span>
+        </h2>
+        <p>Doors open at 7:00 pm. Please arrive 15 minutes before class to avoid the rush.</p>
+        <div class="program">
+          <h3><span>7:15 – 8:00 pm</span> First class</h3>
+          <h3><span>8:00 – 9:00 pm</span> Intermediate class</h3>
+          <h3><span>9:00 – 11:45 pm</span> Social dancing with DJ music</h3>
+        </div>
+        <details>
+          <summary>
+            Admission, location and parking
+          </summary>
+          <p>$15 general admission or $10 for students with ID. Pay at the door with cash, credit card or Apple Pay. We don’t accept Venmo.</p>
+          <p><a href="faq.shtml#location">First United Methodist Church</a>, upstairs Fellowship Hall, 625 Hamilton Avenue at Byron Street, Palo Alto. <a href="faq.shtml#parking">Parking information</a></p>
+        </details>
+      </article>
 
-  <!--#include file="include/extra.htm" -->
-</article>
-<article class="event-card" id="2027-04-09">
-<h2>
-  <time class="event-date" datetime="2027-04-09">Friday, April 9, 2027</time>
-</h2>
-  <!--#include file="include/times.htm" -->
-  <!--#include file="include/extra.htm" -->
-</article>
-<article class="event-card" id="2027-04-16">
-<h2>
-  <time class="event-date" datetime="2027-04-16">Friday, April 16, 2027</time>
-</h2>
-  <!--#include file="include/times.htm" -->
-  <!--#include file="include/extra.htm" -->
-</article>
-<article class="event-card" id="2027-04-23">
-<h2>
-  <time class="event-date" datetime="2027-04-23">Friday, April 23, 2027</time>
-  <span class="event-title">Anime and Fantasy</span>
-</h2>
-<div class="teacher-entry">
-  <img class="teacher-pic" src="images/richardpowershead.jpg" alt="Richard Powers" width="200">
-  <div class="teacher-content">
-    <p>Richard Powers is one of the world's foremost experts in American social dance, noted for his choreographies for dozens of stage productions
-    and films, and his workshops around the world. Richard has taught dance in Paris, London, Rome, Venice, Spoleto, Prague, Vienna, Geneva, Seville, Edinburgh,
-    St. Petersburg, Krakow, Moscow, Kirov, Kyoto and Tokyo, including 22 workshops in Russia, 29 in France, and 28 in Japan. He has been researching and
-    reconstructing historic social dances for almost fifty years, and is currently a full-time instructor at Stanford's Dance Division. Selected
-    by the Centennial Issue of Stanford Magazine as one of Stanford University's most notable graduates of its first century, Richard was also
-    awarded the Lloyd W. Dinkelspiel Award for distinctive and exceptional contributions to education at Stanford University.</p>
-  </div>
-</div>
+      <article class="event-card" id="2027-11-26">
+        <h2>
+          <span class="calendar" aria-hidden="true"><span>Nov</span>26</span>
+          <time datetime="2027-11-26">Friday, November 26, 2027</time>
+          <span class="event-title">Closed Thanksgiving</span>
+        </h2>
+      </article>
 
-<h3>7:15 &ndash; 8:00 pm Class I: TBD</h3>
+      <article class="event-card" id="2027-12-03">
+        <h2>
+          <span class="calendar" aria-hidden="true"><span>Dec</span>3</span>
+          <time datetime="2027-12-03">Friday, December 3, 2027</time>
+          <span class="event-title">Friday Night Waltz</span>
+        </h2>
+        <p>Doors open at 7:00 pm. Please arrive 15 minutes before class to avoid the rush.</p>
+        <div class="program">
+          <h3><span>7:15 – 8:00 pm</span> First class</h3>
+          <h3><span>8:00 – 9:00 pm</span> Intermediate class</h3>
+          <h3><span>9:00 – 11:45 pm</span> Social dancing with DJ music</h3>
+        </div>
+        <details>
+          <summary>
+            Admission, location and parking
+          </summary>
+          <p>$15 general admission or $10 for students with ID. Pay at the door with cash, credit card or Apple Pay. We don’t accept Venmo.</p>
+          <p><a href="faq.shtml#location">First United Methodist Church</a>, upstairs Fellowship Hall, 625 Hamilton Avenue at Byron Street, Palo Alto. <a href="faq.shtml#parking">Parking information</a></p>
+        </details>
+      </article>
 
-<h3>8:00 &ndash; 9:00 pm Class II: TBD</h3>
+      <article class="event-card" id="2027-12-10">
+        <h2>
+          <span class="calendar" aria-hidden="true"><span>Dec</span>10</span>
+          <time datetime="2027-12-10">Friday, December 10, 2027</time>
+          <span class="event-title">Friday Night Waltz</span>
+        </h2>
+        <p>Doors open at 7:00 pm. Please arrive 15 minutes before class to avoid the rush.</p>
+        <div class="program">
+          <h3><span>7:15 – 8:00 pm</span> First class</h3>
+          <h3><span>8:00 – 9:00 pm</span> Intermediate class</h3>
+          <h3><span>9:00 – 11:45 pm</span> Social dancing with DJ music</h3>
+        </div>
+        <details>
+          <summary>
+            Admission, location and parking
+          </summary>
+          <p>$15 general admission or $10 for students with ID. Pay at the door with cash, credit card or Apple Pay. We don’t accept Venmo.</p>
+          <p><a href="faq.shtml#location">First United Methodist Church</a>, upstairs Fellowship Hall, 625 Hamilton Avenue at Byron Street, Palo Alto. <a href="faq.shtml#parking">Parking information</a></p>
+        </details>
+      </article>
 
-<h3>9:00 &ndash; 11:45 pm Richard Powers is DJing tonight.</h3>
-<div class="teacher-entry">
-  <img class="teacher-pic" src="images/RichardPowers.jpg" alt="Richard Powers DJing" width="200">
-  <div class="teacher-content">
-    
-  </div>
-</div>
+      <article class="event-card" id="2027-12-17">
+        <h2>
+          <span class="calendar" aria-hidden="true"><span>Dec</span>17</span>
+          <time datetime="2027-12-17">Friday, December 17, 2027</time>
+          <span class="event-title">Friday Night Waltz</span>
+        </h2>
+        <p>Doors open at 7:00 pm. Please arrive 15 minutes before class to avoid the rush.</p>
+        <div class="program">
+          <h3><span>7:15 – 8:00 pm</span> First class</h3>
+          <h3><span>8:00 – 9:00 pm</span> Intermediate class</h3>
+          <h3><span>9:00 – 11:45 pm</span> Social dancing with DJ music</h3>
+        </div>
+        <details>
+          <summary>
+            Admission, location and parking
+          </summary>
+          <p>$15 general admission or $10 for students with ID. Pay at the door with cash, credit card or Apple Pay. We don’t accept Venmo.</p>
+          <p><a href="faq.shtml#location">First United Methodist Church</a>, upstairs Fellowship Hall, 625 Hamilton Avenue at Byron Street, Palo Alto. <a href="faq.shtml#parking">Parking information</a></p>
+        </details>
+      </article>
 
-  <!--#include file="include/extra.htm" -->
-</article>
-<article class="event-card" id="2027-04-30">
-<h2>
-  <time class="event-date" datetime="2027-04-30">Friday, April 30, 2027</time>
-</h2>
-  <!--#include file="include/times.htm" -->
-  <!--#include file="include/extra.htm" -->
-</article>
-<article class="event-card" id="2027-05-07">
-<h2>
-  <time class="event-date" datetime="2027-05-07">Friday, May 7, 2027</time>
-</h2>
-  <!--#include file="include/times.htm" -->
-  <!--#include file="include/extra.htm" -->
-</article>
-<article class="event-card" id="2027-05-14">
-<h2>
-  <time class="event-date" datetime="2027-05-14">Friday, May 14, 2027</time>
-</h2>
-  <!--#include file="include/times.htm" -->
-  <!--#include file="include/extra.htm" -->
-</article>
-<article class="event-card" id="2027-05-21">
-<h2>
-  <time class="event-date" datetime="2027-05-21">Friday, May 21, 2027</time>
-</h2>
-  <!--#include file="include/times.htm" -->
-  <!--#include file="include/extra.htm" -->
-</article>
-<article class="event-card" id="2027-05-28">
-<h2>
-  <time class="event-date" datetime="2027-05-28">Friday, May 28, 2027</time>
-</h2>
-  <!--#include file="include/times.htm" -->
-  <!--#include file="include/extra.htm" -->
-</article>
-<article class="event-card" id="2027-06-04">
-<h2>
-  <time class="event-date" datetime="2027-06-04">Friday, June 4, 2027</time>
-</h2>
-  <!--#include file="include/times.htm" -->
-  <!--#include file="include/extra.htm" -->
-</article>
-<article class="event-card" id="2027-06-11">
-<h2>
-  <time class="event-date" datetime="2027-06-11">Friday, June 11, 2027</time>
-</h2>
-  <!--#include file="include/times.htm" -->
-  <!--#include file="include/extra.htm" -->
-</article>
-<article class="event-card" id="2027-06-18">
-<h2>
-  <time class="event-date" datetime="2027-06-18">Friday, June 18, 2027</time>
-</h2>
-  <!--#include file="include/times.htm" -->
-  <!--#include file="include/extra.htm" -->
-</article>
-<article class="event-card" id="2027-06-25">
-<h2>
-  <time class="event-date" datetime="2027-06-25">Friday, June 25, 2027</time>
-</h2>
-  <!--#include file="include/times.htm" -->
-  <!--#include file="include/extra.htm" -->
-</article>
-<article class="event-card" id="2027-07-02">
-<h2>
-  <time class="event-date" datetime="2027-07-02">Friday, July 2, 2027</time>
-</h2>
-  <!--#include file="include/times.htm" -->
-  <!--#include file="include/extra.htm" -->
-</article>
-<article class="event-card" id="2027-07-09">
-<h2>
-  <time class="event-date" datetime="2027-07-09">Friday, July 9, 2027</time>
-</h2>
-  <!--#include file="include/times.htm" -->
-  <!--#include file="include/extra.htm" -->
-</article>
-<article class="event-card" id="2027-07-16">
-<h2>
-  <time class="event-date" datetime="2027-07-16">Friday, July 16, 2027</time>
-  <span class="event-title">Bastille Day Waltz Ball</span>
-</h2>
-  <!--#include file="include/times.htm" -->
-  <!--#include file="include/extra.htm" -->
-</article>
-<article class="event-card" id="2027-07-23">
-<h2>
-  <time class="event-date" datetime="2027-07-23">Friday, July 23, 2027</time>
-</h2>
-  <!--#include file="include/times.htm" -->
-  <!--#include file="include/extra.htm" -->
-</article>
-<article class="event-card" id="2027-07-30">
-<h2>
-  <time class="event-date" datetime="2027-07-30">Friday, July 30, 2027</time>
-</h2>
-  <!--#include file="include/times.htm" -->
-  <!--#include file="include/extra.htm" -->
-</article>
-<article class="event-card" id="2027-08-06">
-<h2>
-  <time class="event-date" datetime="2027-08-06">Friday, August 6, 2027</time>
-</h2>
-  <!--#include file="include/times.htm" -->
-  <!--#include file="include/extra.htm" -->
-</article>
-<article class="event-card" id="2027-08-13">
-<h2>
-  <time class="event-date" datetime="2027-08-13">Friday, August 13, 2027</time>
-  <span class="event-title">Friday the 13th Theme Night (possible)</span>
-</h2>
-  <!--#include file="include/times.htm" -->
-  <!--#include file="include/extra.htm" -->
-</article>
-<article class="event-card" id="2027-08-20">
-<h2>
-  <time class="event-date" datetime="2027-08-20">Friday, August 20, 2027</time>
-</h2>
-  <!--#include file="include/times.htm" -->
-  <!--#include file="include/extra.htm" -->
-</article>
-<article class="event-card" id="2027-08-27">
-<h2>
-  <time class="event-date" datetime="2027-08-27">Friday, August 27, 2027</time>
-</h2>
-  <!--#include file="include/times.htm" -->
-  <!--#include file="include/extra.htm" -->
-</article>
-<article class="event-card" id="2027-09-03">
-<h2>
-  <time class="event-date" datetime="2027-09-03">Friday, September 3, 2027</time>
-</h2>
-  <!--#include file="include/times.htm" -->
-  <!--#include file="include/extra.htm" -->
-</article>
-<article class="event-card" id="2027-09-10">
-<h2>
-  <time class="event-date" datetime="2027-09-10">Friday, September 10, 2027</time>
-</h2>
-  <!--#include file="include/times.htm" -->
-  <!--#include file="include/extra.htm" -->
-</article>
-<article class="event-card" id="2027-09-17">
-<h2>
-  <time class="event-date" datetime="2027-09-17">Friday, September 17, 2027</time>
-</h2>
-  <!--#include file="include/times.htm" -->
-  <!--#include file="include/extra.htm" -->
-</article>
-<article class="event-card" id="2027-09-24">
-<h2>
-  <time class="event-date" datetime="2027-09-24">Friday, September 24, 2027</time>
-</h2>
-  <!--#include file="include/times.htm" -->
-  <!--#include file="include/extra.htm" -->
-</article>
-<article class="event-card" id="2027-10-01">
-<h2>
-  <time class="event-date" datetime="2027-10-01">Friday, October 1, 2027</time>
-</h2>
-  <!--#include file="include/times.htm" -->
-  <!--#include file="include/extra.htm" -->
-</article>
-<article class="event-card" id="2027-10-08">
-<h2>
-  <time class="event-date" datetime="2027-10-08">Friday, October 8, 2027</time>
-</h2>
-  <!--#include file="include/times.htm" -->
-  <!--#include file="include/extra.htm" -->
-</article>
-<article class="event-card" id="2027-10-15">
-<h2>
-  <time class="event-date" datetime="2027-10-15">Friday, October 15, 2027</time>
-</h2>
-  <!--#include file="include/times.htm" -->
-  <!--#include file="include/extra.htm" -->
-</article>
-<article class="event-card" id="2027-10-22">
-<h2>
-  <time class="event-date" datetime="2027-10-22">Friday, October 22, 2027</time>
-</h2>
-  <!--#include file="include/times.htm" -->
-  <!--#include file="include/extra.htm" -->
-</article>
-<article class="event-card" id="2027-10-29">
-<h2>
-  <time class="event-date" datetime="2027-10-29">Friday, October 29, 2027</time>
-</h2>
-  <!--#include file="include/times.htm" -->
-  <!--#include file="include/extra.htm" -->
-</article>
-<article class="event-card" id="2027-11-05">
-<h2>
-  <time class="event-date" datetime="2027-11-05">Friday, November 5, 2027</time>
-</h2>
-  <!--#include file="include/times.htm" -->
-  <!--#include file="include/extra.htm" -->
-</article>
-<article class="event-card" id="2027-11-12">
-<h2>
-  <time class="event-date" datetime="2027-11-12">Friday, November 12, 2027</time>
-</h2>
-  <!--#include file="include/times.htm" -->
-  <!--#include file="include/extra.htm" -->
-</article>
-<article class="event-card" id="2027-11-19">
-<h2>
-  <time class="event-date" datetime="2027-11-19">Friday, November 19, 2027</time>
-</h2>
-  <!--#include file="include/times.htm" -->
-  <!--#include file="include/extra.htm" -->
-</article>
-<article class="event-card" id="2027-11-26">
-<h2>
-  <time class="event-date" datetime="2027-11-26">Friday, November 26, 2027</time>
-  <span class="event-title">Closed Thanksgiving</span>
-</h2>
-</article>
-<article class="event-card" id="2027-12-03">
-<h2>
-  <time class="event-date" datetime="2027-12-03">Friday, December 3, 2027</time>
-</h2>
-  <!--#include file="include/times.htm" -->
-  <!--#include file="include/extra.htm" -->
-</article>
-<article class="event-card" id="2027-12-10">
-<h2>
-  <time class="event-date" datetime="2027-12-10">Friday, December 10, 2027</time>
-</h2>
-  <!--#include file="include/times.htm" -->
-  <!--#include file="include/extra.htm" -->
-</article>
-<article class="event-card" id="2027-12-17">
-<h2>
-  <time class="event-date" datetime="2027-12-17">Friday, December 17, 2027</time>
-</h2>
-  <!--#include file="include/times.htm" -->
-  <!--#include file="include/extra.htm" -->
-</article>
-<article class="event-card" id="2027-12-24">
-<h2>
-  <time class="event-date" datetime="2027-12-24">Friday, December 24, 2027</time>
-  <span class="event-title">closed</span>
-</h2>
-</article>
-<article class="event-card" id="2027-12-31">
-<h2>
-  <time class="event-date" datetime="2027-12-31">Friday, December 31, 2027</time>
-  <span class="event-title">Closed</span>
-</h2>
-</article>
-<p>Copyright 2001-2027 <span style="color:red">Scott Gamble</span></p>
-<p>-----------------</p>
-</section>
-</body>
+      <article class="event-card" id="2027-12-24">
+        <h2>
+          <span class="calendar" aria-hidden="true"><span>Dec</span>24</span>
+          <time datetime="2027-12-24">Friday, December 24, 2027</time>
+          <span class="event-title">Closed</span>
+        </h2>
+      </article>
+
+      <article class="event-card" id="2027-12-31">
+        <h2>
+          <span class="calendar" aria-hidden="true"><span>Dec</span>31</span>
+          <time datetime="2027-12-31">Friday, December 31, 2027</time>
+          <span class="event-title">Closed</span>
+        </h2>
+      </article>
+      <h2>Past Dance</h2>
+
+      <article class="event-card" id="2026-12-11">
+        <h2>
+          <span class="calendar" aria-hidden="true"><span>Dec</span>11</span>
+          <time datetime="2026-12-11">Friday, December 11, 2026</time>
+          <span class="event-title">Richard Powers: FNW Holiday Dance Party</span>
+        </h2>
+        <img src="holiday_ball_2026.jpg" alt="Cheerful holiday photo" style="display: block; margin-bottom: 20px; max-width: 100%; height: auto;">
+        <div class="program">
+          <h3><span>7:15 – 9:00 pm</span> Concurrent classes</h3>
+          <p>These classes will occur concurrently in different rooms.</p>
+          <h4>Intermediate/Advanced Cross-Step Waltz Variations with Richard Powers</h4>
+          <p><b>Prerequisites</b>: Already knowing the basic cross-step waltz step</p>
+          <p>Learn intermediate/advanced Cross-Step Waltz Variations that Richard has not taught at FNW since before the pandemic. Tired of leading or following the same cross-step figures? Get ready for fresh, new moves. Some are graceful and flowing, some are flashy, some whimsical, some surprising. You'll love them!</p>
+          <h4>Beginning Cross-Step Waltz with Sharon and Jordan</h4>
+          <p><b>Prerequisites</b>: No previous waltz or social dance experience needed.</p>
+          <p>Cross-step waltz is the easiest waltz to learn and is one of the primary waltz styles done at Friday Night Waltz.</p>
+          <h3><span>9:00 – 11:45 pm</span> Social dancing with DJ Richard Powers</h3>
+        </div>
+        <details>
+          <summary>
+            About Richard, Sharon, and Jordan
+          </summary>
+          <div class="teacher-entry">
+            <img class="teacher-pic" src="images/richardpowershead.jpg" alt="Richard Powers" width="200" loading="lazy">
+            <div class="teacher-content">
+              <h3>Richard Powers</h3>
+              <p>Richard is acknowledged as the world's foremost expert in cross-step waltz, developing and naming it thirty years ago. Today he is busy teaching cross-step waltz workshops around the world. Learn cross-step waltz variations from the source!</p>
+            </div>
+          </div>
+          <div class="teacher-entry">
+            <img class="teacher-pic" src="images/sharon_and_jordan_200.jpg" alt="Sharon and Jordan" width="200" loading="lazy">
+            <div class="teacher-content">
+              <h3>Sharon and Jordan</h3>
+              <p>
+                Sharon and Jordan have been practicing and teaching social dance for the better part of a decade. They primarily focus on Waltz, Swing, Blues, and Fusion. Social dance is all about connection and enjoyment and they strive to prove true their motto that not only can anyone dance, but we can all have a great time doing it.</p>
+            </div>
+          </div>
+        </details>
+        <details>
+          <summary>
+            Admission, location and parking
+          </summary>
+          <p>$15 general admission or $10 for students with ID. Pay at the door with cash, credit card or Apple Pay. We don’t accept Venmo.</p>
+          <p><a href="faq.shtml#location">First United Methodist Church</a>, upstairs Fellowship Hall, 625 Hamilton Avenue at Byron Street, Palo Alto. <a href="faq.shtml#parking">Parking information</a></p>
+        </details>
+      </article>
+      <footer>
+        Copyright 2001–2027 Scott Gamble · <a href="mailto:info@FridayNightWaltz.com">info@FridayNightWaltz.com</a> · <a href="#main">Back to top ↑</a>
+      </footer>
+    </main>
+  </body>
 </html>

@@ -1,36 +1,37 @@
 <!DOCTYPE html>
 <html lang="en">
-<head>
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <head>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="icon" href="favicon.svg" type="image/svg+xml">
     <meta charset="utf-8">
+    <title>Friday Night Waltz</title>
+    <style>
+      #navbar { margin-bottom: 8px; }
+    </style>
+    <link rel="stylesheet" href="style.css">
+  </head>
 
-<title>Friday Night Waltz</title>
-<link rel = "stylesheet"
-   type = "text/css"
-   href = "fnw.css">
+  <body class="scott">
+    <!--#include file="header.html" -->
 
-<style>
-#navbar { margin-bottom: 8px; }
-</style>
-</head>
-<body>
-<!--#include file="top_nav_bar.shtml" -->
-<section id="main">
-<article class="event-card">
-<div>Scott Gamble, co-director of Friday Night Waltz, passed away November 9th, 2026.<BR>
-<br>
- &nbsp; &nbsp; &nbsp; &nbsp;  &nbsp; &nbsp; &nbsp; &nbsp;  &nbsp; &nbsp; &nbsp; &nbsp;  &nbsp; &nbsp; &nbsp; &nbsp;<img src="images/Scott.G.png" width="610" height="766">
-<p>
-<div>
-Scott's kindness and generosity helped develop FNW into a thriving dance community for a quarter century. Scott was also a valuable resource for the Bay Area dance community, in many ways.<br> 
-<br>
-</div>
-<BR>
-<p>
-</div>
-</article>
-<p>Copyright 2001-2026 Scott Gamble</p>
-</section>
-</body>
+    <section id="main">
+
+      <article class="event-card">
+        <h1>Scott Gamble</h1>
+        <div>
+          Scott Gamble, co-director of Friday Night Waltz, passed away November 9th, 2026.<BR>
+          <br>
+          <img alt="Scott Gamble" src="images/Scott.G.png" width="610" height="766">
+          <p>
+          <div>
+            Scott's kindness and generosity helped develop FNW into a thriving dance community for a quarter century. Scott was also a valuable resource for the Bay Area dance community, in many ways.<br>
+            <br>
+          </div>
+          <BR>
+          <p>
+        </div>
+      </article>
+      <p>Copyright 2001-2026 Scott Gamble</p>
+    </section>
+  </body>
 </html>

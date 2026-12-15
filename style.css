@@ -1,0 +1,252 @@
+:root {
+  --ink: #372544;
+  --plum: #67418a;
+  --line: #e6dfea;
+  --card-shadow: 0 3px 12px #3725440a, 0 1px 3px #37254408;
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  background: #f8f6f9;
+  color: #36323b;
+  font: 1.0625rem/1.55 Arial, Helvetica, sans-serif;
+  overflow-wrap: anywhere;
+}
+img { max-width: 100%; height: auto; border-radius: 7px; }
+iframe { max-width: 100%; }
+a, summary { color: var(--plum); text-underline-offset: .2em; }
+a:hover, summary:hover { color: #953969; text-decoration: underline; }
+:focus-visible { outline: 3px solid #cc8427; outline-offset: 3px; }
+h1, h2 { margin: 0; font: normal 2rem/1.2 Georgia, serif; color: var(--ink); }
+h3 { font-size: 1.16rem; color: var(--ink); }
+p { margin: .7em 0; }
+summary { cursor: pointer; font-weight: bold; }
+[id] { scroll-margin-top: 1rem; }
+#main, .mast nav, .dance_list, .guide {
+  width: min(69rem, 92%);
+  margin: 1.5rem auto 4rem;
+}
+
+/* Navigation */
+.mast { background: #302039; }
+.mast nav, .brand, #links { display: flex; align-items: center; }
+.mast nav { margin-block: 0; justify-content: space-between; min-height: 4.5rem; }
+.mast a { color: white; text-decoration: none; }
+.brand { gap: .7rem; font: italic 2rem Georgia, serif; }
+.brand svg { width: 1.85rem; color: #edcd98; }
+#links { gap: clamp(1rem, 3vw, 2.6rem); font-size: 1rem; }
+#links a { padding: .75rem 0; }
+#links a:is(:hover, [aria-current]) { color: #ffdfa4; text-decoration: underline; text-underline-offset: .5em; }
+.menu { display: none; }
+
+/* Video strip */
+.video-thumbnails, .gallery #main > div {
+  display: grid;
+  grid-template-columns: repeat(4,minmax(0,1fr));
+  gap: 1rem;
+  margin: 1.25rem 0 1.5rem;
+}
+.video-link {
+  position: relative;
+  display: grid;
+  place-items: center;
+  aspect-ratio: 16/9;
+  border-radius: 10px;
+  overflow: hidden;
+  background: #352a3b;
+  color: white;
+  box-shadow: var(--card-shadow);
+}
+.video-link img { position: absolute; width: 100%; height: 100%; object-fit: cover; }
+.video-link::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  background: linear-gradient(#1607220d, #16072220 45%, #110716e8);
+}
+.video-link::after {
+  content: "";
+  z-index: 1;
+  width: 2.6rem;
+  aspect-ratio: 1;
+  border: 1.5px solid white;
+  border-radius: 50%;
+  background: #160c2399 center / 38% no-repeat url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath fill='white' d='M3 0 16 8 3 16Z'/%3E%3C/svg%3E");
+}
+.video-link:hover::after { background-color: var(--plum); }
+.video-title {
+  position: absolute;
+  z-index: 1;
+  bottom: .8rem;
+  text-align: center;
+  color: white;
+  font: bold .93rem/1.2 Arial, sans-serif;
+  text-shadow: 0 1px 4px #000;
+}
+
+/* Welcome and schedule */
+.welcome, .event-card, .faq-card, .people .teacher-entry {
+  background: white;
+  border: 1px solid var(--line);
+  border-radius: 13px;
+  box-shadow: var(--card-shadow);
+  padding: 1.7rem 2rem;
+  margin-bottom: 1.25rem;
+}
+.welcome {
+  display: flex;
+  align-items: center;
+  gap: 2rem;
+  padding: 1.25rem 2.25rem 1.25rem 1.5rem;
+  background: linear-gradient(105deg,#eee7f5,#faf8fc 44%,#fff);
+}
+.welcome-photo { flex: none; width: 30%; cursor: zoom-in; }
+.welcome-photo img { display: block; width: 100%; }
+.welcome h1 { color: #503168; font-size: clamp(1.8rem,3vw,2.35rem); }
+.welcome p { margin: .6rem 0 .9rem; }
+.social, .social a { display: flex; align-items: center; }
+.social { gap: .5rem 1.6rem; flex-wrap: wrap; }
+.social a { gap: .5rem; font-size: .97rem; font-weight: bold; text-decoration: none; }
+.social a:hover { text-decoration: underline; }
+.social svg { width: 1.25rem; }
+.schedule { position: relative; display: flex; align-items: center; gap: 1.3rem; margin: 2rem 0 1rem; }
+.schedule::before { content: ""; order: 1; flex: 1; height: 1px; background: #d9cfe0; }
+.schedule details { order: 2; font-size: .95rem; }
+.schedule summary { list-style: none; }
+.schedule summary::-webkit-details-marker { display: none; }
+.schedule summary::after {
+  content: "";
+  display: inline-block;
+  width: .45em; height: .45em;
+  margin: 0 .25rem .2rem .65rem;
+  border: solid currentColor;
+  border-width: 0 2px 2px 0;
+  transform: rotate(45deg);
+}
+.schedule details[open] summary::after { transform: rotate(225deg); margin-bottom: 0; }
+.schedule details div {
+  position: absolute;
+  z-index: 2;
+  right: 0;
+  top: 100%;
+  width: 12rem;
+  max-height: 50vh;
+  overflow: auto;
+  background: white;
+  border: 1px solid var(--line);
+  box-shadow: 0 5px 20px #27183c22;
+  border-radius: 10px;
+}
+.schedule a { display: block; padding: .55rem 1rem; }
+.schedule a:hover { background: #f4eff8; }
+.event-card > h2 {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  align-items: center;
+  gap: .2rem 1.3rem;
+  margin-bottom: 1.25rem;
+}
+.event-card > h2:last-child { margin-bottom: 0; }
+.calendar {
+  grid-row: span 2;
+  width: 4.4rem;
+  text-align: center;
+  border-radius: 9px;
+  overflow: hidden;
+  box-shadow: inset 0 0 0 1px #dbd0e4;
+  font: bold 2rem/1.45 Georgia, serif;
+  color: #4f3368;
+}
+.calendar span {
+  display: block;
+  background: var(--plum);
+  color: white;
+  font: bold .82rem/2 Arial, sans-serif;
+  letter-spacing: .12em;
+  text-transform: uppercase;
+}
+.event-card time { font: bold 1rem/1.35 Arial, sans-serif; color: var(--plum); align-self: end; }
+.event-title { align-self: start; }
+.byline span::before { content: "  ·  "; white-space: pre; }
+.byline { margin: 0; font-weight: bold; }
+.program { margin-bottom: 1rem; }
+.program h3 { margin: 1rem 0 .2rem; }
+.program span { display: inline-block; width: 9.4rem; color: var(--plum); font-size: 1rem; }
+.program > p { margin: 0 0 1rem 9.7rem; }
+.program blockquote {
+  margin: 1rem 2rem 1rem 11.7rem;
+  padding-left: 1rem;
+  border-left: 3px solid var(--plum);
+  font-style: italic;
+}
+.event-card details, .history details { border-top: 1px solid var(--line); padding: .85rem 0; }
+.event-card .teacher-entry { margin: 1.2rem 0 .4rem; }
+.event-card .teacher-pic { width: min(30%, 8rem); margin-right: 1rem; }
+.event-card .teacher-content h3 { margin-bottom: .35rem; }
+.event-card .teacher-content p { margin: 0; }
+.event-card details:last-child { padding-bottom: 0; }
+footer { text-align: center; font-size: .95rem; }
+
+/* Interior pages */
+.teacher-entry { display: flow-root; margin-bottom: 1rem; }
+.teacher-pic { float: left; width: min(30%,11rem); margin: 0 1.5rem .5rem 0; }
+.teacher-content > :first-child { margin-top: 0; }
+.faq-card summary h2, .people h1 { font-size: 1.5rem; }
+#corner-photo { float: right; width: min(32%, 14rem); margin: 0 0 1rem 1.5rem; }
+.history h2 { clear: both; margin: 2rem 0 1rem; }
+.history details div { padding: 1rem; }
+.scott .event-card { text-align: center; }
+.scott h1 { margin-bottom: 1rem; }
+.scott img { max-width: min(100%, 25rem); }
+.guide img, .dance_list img { width: min(30%, 12rem); }
+
+@media (max-width: 53rem) {
+  .mast nav { flex-wrap: wrap; min-height: 3.8rem; }
+  .brand { font-size: clamp(1.25rem,5.4vw,1.75rem); gap: .35rem; }
+  .brand svg { width: 1.3rem; }
+  .menu:not([hidden]) {
+    display: block;
+    font: inherit;
+    font-size: .94rem;
+    background: transparent;
+    color: white;
+    border: none;
+    padding: .8rem 0 .8rem .35rem;
+    cursor: pointer;
+  }
+  #links { width: 100%; flex-direction: column; align-items: stretch; gap: 0; }
+  #links a { border-top: 1px solid #ffffff30; }
+  .menu:not([hidden])[aria-expanded="false"] + #links { display: none; }
+  .video-thumbnails, .gallery #main > div { grid-template-columns: repeat(2,minmax(0,1fr)); gap: .75rem; }
+  .welcome { gap: 1rem; padding: 1.25rem; }
+  .program span { display: block; }
+  .program > p { margin-left: 0; }
+  .program blockquote { margin-left: 1rem; }
+}
+@media (max-width: 38rem) {
+  body { font-size: 1rem; }
+  #main, .guide, .dance_list { margin-top: 1rem; }
+  .video-thumbnails, .gallery #main > div { gap: .6rem; margin: 1rem 0; }
+  .video-title { bottom: .45rem; font-size: clamp(.66rem,3vw,.85rem); }
+  .video-link::after { width: 1.8rem; margin-bottom: .75rem; }
+  .welcome, .event-card, .faq-card, .people .teacher-entry { display: flow-root; padding: 1rem; }
+  .welcome-photo { float: left; width: 23%; margin: 0 .8rem .25rem 0; }
+  .welcome h1 { font-size: 1.65rem; }
+  .welcome p { clear: both; padding-top: .35rem; }
+  .social { gap: .5rem 1rem; }
+  .social a { font-size: .85rem; gap: .3rem; }
+  .social svg { width: 1rem; }
+  .schedule { flex-wrap: wrap; gap: .5rem; margin-top: 1.5rem; }
+  .schedule details { font-size: .82rem; margin-left: auto; }
+  .schedule h2 { font-size: clamp(1.25rem,5.6vw,1.6rem); }
+  .event-card > h2 { font-size: 1.5rem; column-gap: .8rem; }
+  .event-card time { font-size: .84rem; }
+  .calendar { width: 3.2rem; font-size: 1.5rem; }
+  .calendar span { font-size: .7rem; }
+  .byline span { display: block; }
+  .byline span::before { content: none; }
+
+  .teacher-pic { margin-right: .8rem; }
+  .text-wrapper { overflow: visible; }
+}
