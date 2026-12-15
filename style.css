@@ -219,7 +219,8 @@ footer { text-align: center; font-size: .95rem; }
   #links a { border-top: 1px solid #ffffff30; }
   .menu:not([hidden])[aria-expanded="false"] + #links { display: none; }
   .video-thumbnails, .gallery #main > div { grid-template-columns: repeat(2,minmax(0,1fr)); gap: .75rem; }
-  .welcome { gap: 1rem; padding: 1.25rem; }
+  .welcome { flex-direction: column; align-items: stretch; gap: 1rem; padding: 1.25rem; }
+  .welcome-photo { width: 100%; }
   .program span { display: block; }
   .program > p { margin-left: 0; }
   .program blockquote { margin-left: 1rem; }
@@ -230,10 +231,9 @@ footer { text-align: center; font-size: .95rem; }
   .video-thumbnails, .gallery #main > div { gap: .6rem; margin: 1rem 0; }
   .video-title { bottom: .45rem; font-size: clamp(.66rem,3vw,.85rem); }
   .video-link::after { width: 1.8rem; margin-bottom: .75rem; }
-  .welcome, .event-card, .faq-card, .people .teacher-entry { display: flow-root; padding: 1rem; }
-  .welcome-photo { float: left; width: 23%; margin: 0 .8rem .25rem 0; }
+  .welcome { padding: 1rem; }
+  .event-card, .faq-card, .people .teacher-entry { display: flow-root; padding: 1rem; }
   .welcome h1 { font-size: 1.65rem; }
-  .welcome p { clear: both; padding-top: .35rem; }
   .social { gap: .5rem 1rem; }
   .social a { font-size: .85rem; gap: .3rem; }
   .social svg { width: 1rem; }
