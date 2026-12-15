@@ -13,6 +13,21 @@
 
 <style>
 #navbar { margin-bottom: 8px; }
+[id="2027-01-08"] .program { margin-bottom: 1rem; }
+[id="2027-01-08"] .program h3 { margin: 1rem 0 .2rem; }
+[id="2027-01-08"] .program span { display: inline-block; width: 9.4rem; color: #67418a; font-size: 1rem; }
+[id="2027-01-08"] .program > p { margin: 0 0 1rem 9.7rem; }
+[id="2027-01-08"] .program blockquote {
+  margin: 1rem 2rem 1rem 11.7rem;
+  padding-left: 1rem;
+  border-left: 3px solid #67418a;
+  font-style: italic;
+}
+@media (max-width: 53rem) {
+  [id="2027-01-08"] .program span { display: block; }
+  [id="2027-01-08"] .program > p { margin-left: 0; }
+  [id="2027-01-08"] .program blockquote { margin-left: 1rem; }
+}
 </style>
 </head>
 <body>
@@ -90,11 +105,23 @@ The world’s most popular rotary waltz mixer, perfect for fending off winter ch
   </div>
 </div>
 
-<h3>7:15 &ndash; 8:00 pm Class I: TBD</h3>
+<div class="program">
+<h3><span>7:15 – 9:00 pm</span>Richard's Once a Year introduction to Waltz!</h3>
+<p>THE BEST INTRODUCTION TO WALTZING, from basics to soaring!  Learn everything in less than two hours, from the waltz fundamentals to smoother and more enjoyable waltzing.  This the ideal way to ramp up your waltzing for Friday Night Waltz, and also for the Stanford Viennese Ball coming up soon.</p>
 
-<h3>8:00 &ndash; 9:00 pm Class II: TBD</h3>
+<p>This is the original waltz, also known as Rotary Waltz and Natural Turn Waltz, and is the most widely known waltz in the world.</p>
+
+<blockquote>
+  <p>Never have I moved so lightly. To hold the most adorable creature in one's arms and fly around with her like the wind, so that everything around us fades away.</p>
+</blockquote>
+<p>— Goethe</p>
+
+<p>If you already waltz, come for dozens of pointers to make your waltzing even better, and also to help beginners be successful. If you're a beginner, please arrive at 7:15pm for the first steps. Richard teaches Introductory Waltz at Friday Night Waltz only once a year. Don't miss this class!</p>
+</div>
 
 <h3>9:00 &ndash; 11:45 pm Richard Powers is DJing tonight.</h3>
+<p>Dance Party will feature Richard's all-time favorite dance music for waltz, swing, tango, cross-step waltz, bachata, West Coast Swing, cha cha, BNP, salsa, Tokyo Polka, Lindy, NC2S, Romany Polka, hustle, Shim Sham, and more!</p>
+
 <div class="teacher-entry">
   <img class="teacher-pic" src="images/RichardPowers.jpg" alt="Richard Powers DJing" width="200">
   <div class="teacher-content">
