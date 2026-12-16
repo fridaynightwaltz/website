@@ -13,4 +13,6 @@
     </div>
   </nav>
 </header>
-<script src="menu.js" defer></script>
+<!-- Collapse mobile navigation before the page below it is rendered. -->
+<script>document.querySelector('.mast .menu').hidden = false;</script>
+<script src="menu.js" defer onerror="document.querySelector('.mast .menu').hidden = true"></script>

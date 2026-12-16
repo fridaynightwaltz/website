@@ -5,6 +5,7 @@
     <link rel="icon" href="favicon.svg" type="image/svg+xml">
     <meta charset="utf-8">
     <title>Friday Night Waltz</title>
+    <meta name="description" content="Come to Friday Night Waltz in Palo Alto for dancing and lessons in waltz, polka, tango, swing, salsa, line dances and mixers. All ages welcome. No partner needed.">
     <link rel="stylesheet" href="style.css">
   </head>
 
@@ -32,7 +33,7 @@
 
       <section class="welcome">
         <a class="welcome-photo" href="images/richard_and_rocky.jpg" target="_blank" rel="noopener" aria-label="View the full-size photo of Richard and Rocky at Friday Night Waltz (opens in a new tab)">
-          <img src="images/richard_and_rocky_640.jpg" width="640" height="360" alt="Richard and Rocky at Friday Night Waltz">
+          <img src="images/richard_and_rocky_640.jpg" width="640" height="360" fetchpriority="high" alt="Richard and Rocky at Friday Night Waltz">
         </a>
         <div>
           <h1>Welcome to Friday Night Waltz</h1>

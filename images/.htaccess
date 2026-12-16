@@ -1,0 +1,4 @@
+<FilesMatch "(?i)\.(avif|gif|jpe?g|png|svg|webp)$">
+    ExpiresActive On
+    ExpiresDefault "access plus 3 days"
+</FilesMatch>
