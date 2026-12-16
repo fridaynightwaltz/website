@@ -13,19 +13,19 @@
     <main id="main">
       <div class="video-thumbnails">
         <a class="video-link" href="https://www.youtube.com/watch?v=SBs-VsiUFIw">
-          <img src="images/xstep.jpg" width="320" height="180" alt="Watch Cross Step Waltz Mixer on YouTube">
+          <img src="images/xstep_thumb.jpg" width="768" height="432" alt="Watch Cross Step Waltz Mixer on YouTube">
           <span class="video-title" aria-hidden="true">Cross-Step Waltz Mixer</span>
         </a>
         <a class="video-link" href="https://www.youtube.com/watch?v=LJ4-GqrXvMc">
-          <img src="images/chaos_mixer.jpg" width="320" height="180" alt="Watch Chaos Mixer on YouTube">
+          <img src="images/chaos_mixer_thumb.jpg" width="768" height="432" alt="Watch Chaos Mixer on YouTube">
           <span class="video-title" aria-hidden="true">Chaos Mixer</span>
         </a>
         <a class="video-link" href="https://www.youtube.com/watch?v=H_P1tOhgHHE">
-          <img src="images/bnp.jpg" width="320" height="180" alt="Watch Bohemian National Polka, at Friday Night Waltz, Palo Alto, CA, Sept 2009 on YouTube">
+          <img src="images/bnp_thumb.jpg" width="768" height="432" alt="Watch Bohemian National Polka, at Friday Night Waltz, Palo Alto, CA, Sept 2009 on YouTube">
           <span class="video-title" aria-hidden="true">Bohemian National Polka</span>
         </a>
         <a class="video-link" href="https://www.youtube.com/watch?v=S97T3hqlSnA">
-          <img src="images/FNWPhotoClippedSm.jpg" width="320" height="180" alt="Watch Rotary Waltz Mixer on YouTube">
+          <img src="images/FNWPhotoClippedSm_thumb.jpg" width="400" height="225" alt="Watch Rotary Waltz Mixer on YouTube">
           <span class="video-title" aria-hidden="true">Rotary Waltz Mixer</span>
         </a>
       </div>
@@ -1399,54 +1399,6 @@
           <time datetime="2027-12-31">Friday, December 31, 2027</time>
           <span class="event-title">Closed</span>
         </h2>
-      </article>
-      <h2>Past Dance</h2>
-
-      <article class="event-card" id="2026-12-11">
-        <h2>
-          <span class="calendar" aria-hidden="true"><span>Dec</span>11</span>
-          <time datetime="2026-12-11">Friday, December 11, 2026</time>
-          <span class="event-title">Richard Powers: FNW Holiday Dance Party</span>
-        </h2>
-        <img src="holiday_ball_2026.jpg" alt="Cheerful holiday photo" style="display: block; margin-bottom: 20px; max-width: 100%; height: auto;">
-        <div class="program">
-          <h3><span>7:15 – 9:00 pm</span> Concurrent classes</h3>
-          <p>These classes will occur concurrently in different rooms.</p>
-          <h4>Intermediate/Advanced Cross-Step Waltz Variations with Richard Powers</h4>
-          <p><b>Prerequisites</b>: Already knowing the basic cross-step waltz step</p>
-          <p>Learn intermediate/advanced Cross-Step Waltz Variations that Richard has not taught at FNW since before the pandemic. Tired of leading or following the same cross-step figures? Get ready for fresh, new moves. Some are graceful and flowing, some are flashy, some whimsical, some surprising. You'll love them!</p>
-          <h4>Beginning Cross-Step Waltz with Sharon and Jordan</h4>
-          <p><b>Prerequisites</b>: No previous waltz or social dance experience needed.</p>
-          <p>Cross-step waltz is the easiest waltz to learn and is one of the primary waltz styles done at Friday Night Waltz.</p>
-          <h3><span>9:00 – 11:45 pm</span> Social dancing with DJ Richard Powers</h3>
-        </div>
-        <details>
-          <summary>
-            About Richard, Sharon, and Jordan
-          </summary>
-          <div class="teacher-entry">
-            <img class="teacher-pic" src="images/richardpowershead.jpg" alt="Richard Powers" width="200" loading="lazy">
-            <div class="teacher-content">
-              <h3>Richard Powers</h3>
-              <p>Richard is acknowledged as the world's foremost expert in cross-step waltz, developing and naming it thirty years ago. Today he is busy teaching cross-step waltz workshops around the world. Learn cross-step waltz variations from the source!</p>
-            </div>
-          </div>
-          <div class="teacher-entry">
-            <img class="teacher-pic" src="images/sharon_and_jordan_200.jpg" alt="Sharon and Jordan" width="200" loading="lazy">
-            <div class="teacher-content">
-              <h3>Sharon and Jordan</h3>
-              <p>
-                Sharon and Jordan have been practicing and teaching social dance for the better part of a decade. They primarily focus on Waltz, Swing, Blues, and Fusion. Social dance is all about connection and enjoyment and they strive to prove true their motto that not only can anyone dance, but we can all have a great time doing it.</p>
-            </div>
-          </div>
-        </details>
-        <details>
-          <summary>
-            Admission, location and parking
-          </summary>
-          <p>$15 general admission or $10 for students with ID. Pay at the door with cash, credit card or Apple Pay. We don’t accept Venmo.</p>
-          <p><a href="faq.shtml#location">First United Methodist Church</a>, upstairs Fellowship Hall, 625 Hamilton Avenue at Byron Street, Palo Alto. <a href="faq.shtml#parking">Parking information</a></p>
-        </details>
       </article>
       <footer>
         Copyright 2001–2027 Scott Gamble · <a href="mailto:info@FridayNightWaltz.com">info@FridayNightWaltz.com</a> · <a href="#main">Back to top ↑</a>
