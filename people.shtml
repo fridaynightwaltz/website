@@ -5,6 +5,7 @@
     <link rel="icon" href="favicon.svg" type="image/svg+xml">
     <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
     <title>Friday Night Waltz People</title>
+    <meta name="description" content="The people that make Friday Night Waltz happen.">
     <style>
       .teacher-entry {
           background: #fff;
@@ -59,7 +60,6 @@
         <img width="200" height="238" alt="richard powers head picture only.jpg" class="teacher-pic" src="images/richard_200.jpg">
         <div class="teacher-content">
           <h1>Richard Powers</h1>
-          <p><a href="http://richardpowers.com"></a>
           <p>Richard Powers is one of the world's foremost experts in American social dance, noted for his choreographies for dozens of stage productions
             and films, and his workshops around the world. Richard has taught dance in Paris, London, Rome, Venice, Spoleto, Prague, Vienna, Geneva, Seville, Edinburgh,
             St. Petersburg, Krakow, Moscow, Kirov, Kyoto and Tokyo, including 22 workshops in Russia, 29 in France, and 28 in Japan. He has been researching and
