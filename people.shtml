@@ -71,6 +71,26 @@
             <a href="https://www.amazon.com/Book-Mixers-Easy-Teach-Getting-Acquainted/dp/B0BQ9R28MP">The Book of Mixers: 100 Easy-Teach Dances for Getting Acquainted</a>.
         </div>
       </div>
+      <div class="teacher-entry">
+        <a id="alannah"></a>
+        <img width="200" height="200" loading="lazy" alt="Alannah" class="teacher-pic" src="images/alannah_200.webp">
+        <div class="teacher-content">
+          <h1>Alannah</h1>
+          Alannah has been a dancer since the age of four, starting in ballet and soon transitioning to theatrical dance, and eventually into social   dancing! Since she was introduced to Friday Night Waltz at the age of 15, she has become an active part of the Bay Area social dance scene. At   Friday Night Waltz, she has taken on roles as an assistant manager, DJ,   and teacher in introductory waltz! Alannah is enthusiastic about helping   newcomers to the social dance community and is happy to give &quot;pop-up&quot;   lessons, even on nights when she is not officially teaching.
+        </div>
+      </div>
+      <p><p>
+      <div class="teacher-entry">
+        <a id="amelia"></a>
+        <img width="200" height="200" loading="lazy" alt="amelia" class="teacher-pic" src="images/amelia%20thomas_200.webp">
+        <div class="teacher-content">
+          <h1>Amelia Thomas</h1>
+          Amelia has been dancing since 2013. Her first ballroom dance was a Peers Ball - one night, and she was hooked.
+          Friday Night Waltz became her dance home, and she attended FNW regularly, first taking classes, then assisting, and then
+          moving to co-teaching at Friday Night Waltz and at the Gaskell Ball.
+        </div>
+      </div>
+      <p>
       <hr>
       <div class="teacher-entry">
         <a id="danse_libre"></a>
@@ -124,26 +144,6 @@
         </div>
       </div>
       <p>
-      <p>
-      <div class="teacher-entry">
-        <a id="alannah"></a>
-        <img width="200" height="200" loading="lazy" alt="Alannah" class="teacher-pic" src="images/alannah_200.webp">
-        <div class="teacher-content">
-          <h1>Alannah</h1>
-          Alannah has been a dancer since the age of four, starting in ballet and soon transitioning to theatrical dance, and eventually into social   dancing! Since she was introduced to Friday Night Waltz at the age of 15, she has become an active part of the Bay Area social dance scene. At   Friday Night Waltz, she has taken on roles as an assistant manager, DJ,   and teacher in introductory waltz! Alannah is enthusiastic about helping   newcomers to the social dance community and is happy to give &quot;pop-up&quot;   lessons, even on nights when she is not officially teaching.
-        </div>
-      </div>
-      <p><p>
-      <div class="teacher-entry">
-        <a id="amelia"></a>
-        <img width="200" height="200" loading="lazy" alt="amelia" class="teacher-pic" src="images/amelia%20thomas_200.webp">
-        <div class="teacher-content">
-          <h1>Amelia Thomas</h1>
-          Amelia has been dancing since 2013. Her first ballroom dance was a Peers Ball - one night, and she was hooked.
-          Friday Night Waltz became her dance home, and she attended FNW regularly, first taking classes, then assisting, and then
-          moving to co-teaching at Friday Night Waltz and at the Gaskell Ball.
-        </div>
-      </div>
       <p>
       <div class="teacher-entry">
         <a id="angela"></a>
